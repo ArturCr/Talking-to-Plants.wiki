@@ -1,5 +1,6 @@
 Index:
 * [Welcome Page](https://github.com/ArturCr/Talking-to-Plants/wiki)
+* [Template***](https://github.com/ArturCr/Talking-to-Plants/wiki/Template-***)
 * [Proposed System Architecture](https://github.com/ArturCr/Talking-to-Plants/wiki/Proposed-System-Architecture)
 * [Plant Physiology](https://github.com/ArturCr/Talking-to-Plants/wiki/Plant-Physiology)
 * [Camera Module](https://github.com/ArturCr/Talking-to-Plants/wiki/Camera-Module)
