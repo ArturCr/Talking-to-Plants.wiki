@@ -1,6 +1,6 @@
 ## 1. Overview
 * Overview of topic 
-* Describe the inter-relationship with other parts of the project (refer to high level diagram)
+* Describe the inter-relationship with other parts of the project (refer to [system diagram](https://github.com/ArturCr/Talking-to-Plants/wiki/Proposed-System-Architecture#system-diagram))
 * Dictionary and Key Words: most relevant concepts (optional)
 ## 2. System Constraints
 * Expand on general task specific constraints (bandwidth, power consumption....)
