@@ -4,3 +4,4 @@ Index:
 * [Plant Physiology](https://github.com/ArturCr/Talking-to-Plants/wiki/Plant-Physiology)
 * [Novelty](https://github.com/ArturCr/Talking-to-Plants/wiki/Novelty)
 * [Camera Module](https://github.com/ArturCr/Talking-to-Plants/wiki/Camera-Module)
+* [GNSS](https://github.com/ArturCr/Talking-to-Plants/wiki/GNSS)
