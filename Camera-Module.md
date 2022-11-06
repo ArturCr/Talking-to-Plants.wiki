@@ -56,9 +56,11 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 <body lang=EN-GB style='tab-interval:36.0pt'>
 <!--StartFragment-->
+
 Option | Option Specifications | Why was it chosen as a contender? | To what degree does it satisfy the general constraints? | Where to buy? Price?   (optional) | Documentation?   Good/Lacking? | Any additional advantages/disadvantages/comments? | Interface with the overall system
 -- | -- | -- | -- | -- | -- | -- | --
   |   |   |   |   |   |   |  
+
 <!--EndFragment-->
 </body>
 
