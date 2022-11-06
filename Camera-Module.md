@@ -65,7 +65,7 @@ Interface with the overall system | **MIPI CSI** while with a rasberry processor
 
 
 ## 6. Testing
-* CAM1 while connected to a rasberry pi has been able to capture images and a qualitatise analysis concluded the results were very promising. [Guide to reproduce results](https://github.com/ArturCr/Talking-to-Plants/wiki/Configure-OV2311-camera-with-raspberry-pi#configure-ov2311-camera-with-raspberry-pi), further improvents are required: 
+* CAM1 while connected to a rasberry pi has been able to capture images and a qualitatise analysis concluded the results were very promising. [Guide to reproduce results Configure OV2311 camera with raspberry pi](https://github.com/ArturCr/Talking-to-Plants/wiki/Configure-OV2311-camera-with-raspberry-pi#configure-ov2311-camera-with-raspberry-pi), further improvents are required: 
 > 1. Mechanical mount for camera 
 > 2. Image extration form rasberry pi 
 > 3. Set up documentation with pictures
