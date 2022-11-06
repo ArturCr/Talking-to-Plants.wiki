@@ -51,9 +51,16 @@ Minimum exposure time| 1 row period (11.3us at the resolution of 1600×1300 on R
 
 
 
-Option | Option Specifications | Why was it chosen as a contender? | To what degree does it satisfy the general constraints? | Where to buy? Price?   (optional) | Documentation?   Good/Lacking? | Any additional advantages/disadvantages/comments? | Interface with the overall system
--- | -- | -- | -- | -- | -- | -- | --
- CAM1 | ? | It is a global shuter camera that we can swiftly interface with for the first prototype (it was readily available) | ... | [Arducam distributers($100)](https://www.uctronics.com/https-www-uctronics-com-index-php-arducam-ov2311-mipi-2mp-global-shutter-mono-camera-module-html-2267.html) + Amazon... | [Github](https://github.com/ArduCAM/MIPI_Camera/tree/master/RPI)👍 [Datasheet](https://www.uctronics.com/download/Amazon/B0322_OV2311_Global_Shutter_UVC_Camera_Datasheet.pdf)👎  | ... | **MIPI CSI** while with a rasberry processor
+Option  | CAM1
+-- | --
+Option Specifications | ?
+Why was it chosen as a contender? | It is a global shuter camera that we can swiftly interface with for the first prototype (it was readily available)
+To what degree does it satisfy the general constraints? | ...
+Where to buy? Price?   (if aplicable) | [Arducam distributers($100)](https://www.uctronics.com/https-www-uctronics-com-index-php-arducam-ov2311-mipi-2mp-global-shutter-mono-camera-module-html-2267.html) + Amazon... 
+Documentation?   Good/Lacking? | [Github](https://github.com/ArduCAM/MIPI_Camera/tree/master/RPI)👍 [Datasheet](https://www.uctronics.com/download/Amazon/B0322_OV2311_Global_Shutter_UVC_Camera_Datasheet.pdf)👎  
+Any additional advantages/disadvantages/comments? | ... 
+Interface with the overall system | **MIPI CSI** while with a rasberry processor
+
 
 
 
