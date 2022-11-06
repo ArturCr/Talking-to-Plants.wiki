@@ -6,24 +6,22 @@
 * Expand on general task specific constraints (bandwidth, power consumption....)
 ## 3. Analysis
 
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:w="urn:schemas-microsoft-com:office:word"
-xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<body lang=EN-GB style='tab-interval:36.0pt'>
-<!--StartFragment-->
-
 Option | Option Specifications | Why was it chosen as a contender? | To what degree does it satisfy the general constraints? | Where to buy? Price?   (optional) | Documentation?   Good/Lacking? | Any additional advantages/disadvantages/comments? | Interface with the overall system
 -- | -- | -- | -- | -- | -- | -- | --
   |   |   |   |   |   |   |  
 
+or
 
+Option | …
+-- | --
+Option Specifications | …
+Why was it chosen as a contender? | 
+To what degree does it satisfy the general constraints? | 
+Where to buy? Price?   (if aplicable) | 
+Documentation?   Good/Lacking? | 
+Any additional advantages/disadvantages/comments? | 
+Interface with the overall system | 
 
-<!--EndFragment-->
-</body>
-
-</html>
 
 * To produce a table (as per above)- copy and paste from Excel
 * Figures/diagrams/ tables/ graphs + comments
