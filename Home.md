@@ -6,6 +6,4 @@ Welcome to the Talking-to-Plants wiki!
 ### Knowledge Base
 [One Drive References](https://livemanchesterac-my.sharepoint.com/personal/marton_gonczy_student_manchester_ac_uk/_layouts/15/onedrive.aspx?ga=1&id=%2Fpersonal%2Fmarton%5Fgonczy%5Fstudent%5Fmanchester%5Fac%5Fuk%2FDocuments%2F4th%20Year%20Team%20Project%2FKnowledge%20Base)
 
-### Subsystems Analysis
-![image](https://user-images.githubusercontent.com/35133970/200349776-f37816a3-842d-4790-97f2-09fa9522785e.png)
 
