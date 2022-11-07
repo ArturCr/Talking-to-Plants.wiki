@@ -3,3 +3,4 @@
 # Phone app
 # Battery aware behaviour
 # Fall detection
+# Co2 measure
