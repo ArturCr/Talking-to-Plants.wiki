@@ -11,5 +11,9 @@ Index:
 * [GNSS](https://github.com/ArturCr/Talking-to-Plants/wiki/GNSS)
 * [Novelty](https://github.com/ArturCr/Talking-to-Plants/wiki/Novelty)
 * [Sony Spresense Projects and Documentation](https://github.com/ArturCr/Talking-to-Plants/wiki/Sony-Spresense-Projects-and-Documentation)
+
+* Prototypes:
+> * [Prototype #1](https://github.com/ArturCr/Talking-to-Plants/wiki/Prototype-%231)
+
 * Guides:
 > * [Configure OV2311 camera with raspberry pi](https://github.com/ArturCr/Talking-to-Plants/wiki/Configure-OV2311-camera-with-raspberry-pi#configure-ov2311-camera-with-raspberry-pi)
