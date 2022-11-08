@@ -1,3 +1,35 @@
 ## Device and subsystem breakdown
 
 ![image](https://user-images.githubusercontent.com/35133970/200349626-2a61bbe0-628b-4565-8291-fae1c4f4f093.png)
+
+### A.Image Capture
+A raspberry pi has been configured and the camera available has been installed. It curretly only outputs the image localy (HTMI cable connected to raspberry pi and a disply required).
+
+{place image example here...}
+
++A SPI raspberry interface with an ESP is still missing
+
++An image compression compatible with a [2KB/s](https://gitlab.com/painlessMesh/painlessMesh/-/issues/242) is important 
+
++LED work is required inclusion ordering the missing components. 
+
+### B.Processing and complession
+...
+
+### C.IoT
+All 5 ESP's have been boatloaded and have a limited version of Painlessmesh running (Wifi_feather_mesh_v2).
+
+* Wifi_feather_mesh_v1 implemented an OTA(over the air firmaware update script) but requires a button/switch to switch between update and running.
+
+* Wifi_feather_mesh_v2 implemens a simple verssion of painless mesh and has resulted in 2 node communication. For more nodes a battery interface is required, a painless mesh OTA exist and should be attempted to hopefully increse the life expectancy of the micro USB ports but it might require SD acess (from spresence or 3rd party module) 
+
+
+-Expect node speeds with painless mesh of [2KB/s](https://gitlab.com/painlessMesh/painlessMesh/-/issues/242)
+
++A Breadboard setup is urgently required and a PCB design is advised to allow for swifter iterations
+
+
+
+
+### D. Spresense
+Progress in this section has been difficult and thus a move to use Arduino SDK has been spearheaded by Flavia
