@@ -20,7 +20,7 @@ Tool used: [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.htm
 ## 5. Follow [ArduCAM github](https://github.com/ArduCAM) instructions at:
 [https://github.com/ArduCAM/MIPI_Camera/tree/master/RPI](https://github.com/ArduCAM/MIPI_Camera/tree/master/RPI)
 
-**!Make sure to run the provided demo even if some erros are displayed as some refere to other cameras**
+**!Make sure to run the provided demo even if some errors are displayed as some are in reference to other cameras**
 
 ## Others
 * This process is estimated to take 1:30 to 2:00 (due to the long waits for things to download)
