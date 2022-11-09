@@ -1,6 +1,14 @@
 ## Device and subsystem breakdown
 
 ![image](https://user-images.githubusercontent.com/35133970/200349626-2a61bbe0-628b-4565-8291-fae1c4f4f093.png)
+1. OV1267
+2. …
+3. RP2040+DAC+(amp?)
+4. Raspberry pi 3
+5. ESP32 
+6. Sony Spresence
+7. Sony extension board
+
 
 ### A.Image Capture
 A raspberry pi has been configured and the camera available has been installed. It curretly only outputs the image localy (HTMI cable connected to raspberry pi and a disply required).
