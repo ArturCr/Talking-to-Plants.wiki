@@ -20,18 +20,18 @@ A raspberry pi has been configured and the camera available has been installed. 
 
 +LED work is required including ordering the missing components. [#61](https://github.com/ArturCr/Talking-to-Plants/issues/61)
 
-### B.Processing and complession
+### B.Processing and compression
 ...
 
 ### C.IoT
-All 5 ESP's have been boatloaded and have a limited version of Painlessmesh running (Wifi_feather_mesh_v2).
+All 5 ESP's have been bootloaded and have a limited version of Painlessmesh running (Wifi_feather_mesh_v2).
 
-* Wifi_feather_mesh_v1 implemented an OTA(over the air firmaware update script) but requires a button/switch to switch between update and running.
+* Wifi_feather_mesh_v1 implemented an OTA(over-the-air firmware update script) but requires a button/switch to switch between update and running.
 
-* Wifi_feather_mesh_v2 implemens a simple verssion of painless mesh and has resulted in 2 node communication. For more nodes a battery interface is required, a painless mesh OTA exist and should be attempted to hopefully increse the life expectancy of the micro USB ports but it might require SD acess (from spresence or 3rd party module) 
+* Wifi_feather_mesh_v2 implements a simple version of painless mesh and has resulted in 2-node communication. For more nodes a battery interface is required, a painless mesh OTA exist and should be attempted to hopefully increase the life expectancy of the micro USB ports but it might require SD access (from spresence or 3rd party module) 
 
 
--Expect node speeds with painless mesh of [2KB/s](https://gitlab.com/painlessMesh/painlessMesh/-/issues/242)
+-Expect node speeds with painless mesh is [2KB/s](https://gitlab.com/painlessMesh/painlessMesh/-/issues/242)
 
 +A Breadboard setup is urgently required and a PCB design is advised to allow for swifter iterations
 
