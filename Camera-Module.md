@@ -59,15 +59,15 @@ To what degree does it satisfy the general constraints? | ...
 Where to buy? Price?   (if aplicable) | [Arducam distributers($100)](https://www.uctronics.com/https-www-uctronics-com-index-php-arducam-ov2311-mipi-2mp-global-shutter-mono-camera-module-html-2267.html) + Amazon... 
 Documentation?   Good/Lacking? | [Github](https://github.com/ArduCAM/MIPI_Camera/tree/master/RPI)👍 [Datasheet](https://www.uctronics.com/download/Amazon/B0322_OV2311_Global_Shutter_UVC_Camera_Datasheet.pdf)👎  
 Any additional advantages/disadvantages/comments? | ... 
-Interface with the overall system | **MIPI CSI** while with a rasberry processor
+Interface with the overall system | **MIPI CSI** while with a raspberry processor
 
 
 
 
 ## 6. Testing
-* CAM1 while connected to a rasberry pi has been able to capture images and a qualitatise analysis concluded the results were very promising. [Guide to reproduce results Configure OV2311 camera with raspberry pi](https://github.com/ArturCr/Talking-to-Plants/wiki/Configure-OV2311-camera-with-raspberry-pi#configure-ov2311-camera-with-raspberry-pi), further improvents are required: 
+* CAM1 while connected to a raspberry pi has been able to capture images and a qualitatise analysis concluded the results were very promising. [Guide to reproduce results Configure OV2311 camera with raspberry pi](https://github.com/ArturCr/Talking-to-Plants/wiki/Configure-OV2311-camera-with-raspberry-pi#configure-ov2311-camera-with-raspberry-pi), further improvents are required: 
 > 1. Mechanical mount for camera 
-> 2. Image extration form rasberry pi 
+> 2. Image extration form raspberry pi 
 > 3. Set up documentation with pictures
 
 Provide the full details of any implementation, testing, experiments (refer to above options if more than one was tested)
