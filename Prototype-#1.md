@@ -1,4 +1,4 @@
-## Device and subsystem breakdown
+> ## Device and subsystem breakdown
 
 ![image](https://user-images.githubusercontent.com/35133970/200349626-2a61bbe0-628b-4565-8291-fae1c4f4f093.png)
 1. OV1267
@@ -9,9 +9,8 @@
 6. Sony Spresence
 7. Sony extension board
 
-
 ### A.Image Capture
-A raspberry pi has been configured and the camera available has been installed. It curretly only outputs the image localy (HTMI cable connected to raspberry pi and a disply required).
+A raspberry pi has been configured and the camera available has been installed. It currently only outputs the image locally (HDMI cable connected to raspberry pi and a display required).
 
 {place image example here...}
 
@@ -19,7 +18,7 @@ A raspberry pi has been configured and the camera available has been installed. 
 
 +An image compression compatible with a [2KB/s](https://gitlab.com/painlessMesh/painlessMesh/-/issues/242) is important 
 
-+LED work is required inclusion ordering the missing components. 
++LED work is required including ordering the missing components. [#61](https://github.com/ArturCr/Talking-to-Plants/issues/61)
 
 ### B.Processing and complession
 ...
