@@ -5,3 +5,5 @@
 Date | 1 | 2 | 3 | 4 | 5 | 6 | 7 (cloud) | 8 | 9
 --- | --- | --- | --- | --- | --- | --- | --- | --- | ---  
 07/11/2022 | OV2311 | | RP2040+DAC+(amp?) | Raspberry pi 3 | ESP32 | Sony Spresence | | Sony extension board
+
+#4 to 7 already connected
