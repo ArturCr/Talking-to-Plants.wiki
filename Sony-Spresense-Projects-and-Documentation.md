@@ -37,15 +37,10 @@ $ bash install-tools.sh
 ```rb
 $ git clone --recursive https://github.com/sonydevworld/spresense.git
 ```
-* Finally, download the bootloader for the Spresense. This will first require cd (changing directory) to `~/spresense/sdk`
-```rb
-$ cd spresense/sdk
-```
 
 
 
-
-### 1.3 Pre-requisites
+### 1.3.1 Pre-requisites
 * Before coding with the Spresense, run the code below to activate all installed tools.
 ```rb
 $ source ~/spresenseenv/setup
@@ -61,3 +56,19 @@ $ dmesg | grep "cp21.*attached"
 [12220.625979] usb 1-1: cp210x converter now attached to ttyUSB0
 ```
 * So for the next command, to  `/dev/ttyUSB0`
+
+
+
+### 1.3.1 Bootloader Download
+* Finally, download the bootloader for the Spresense. This will first require cd (changing directory) to `~/spresense/sdk`
+```rb
+$ cd spresense/sdk
+$ tools/config.py examples/hello
+```
+* The error message `WARNING: New loader vX.Y.Z is required, please download and install.` would provide a link to download the bootloader. Save this into your `~/Downloads` folder.
+
+* Flash the bootloader into your Spresense board, and then try the example program again!
+```rb
+$ tools/flash.sh -e <<Downloaded zip file>>
+$ tools/config.py examples/hello
+```
