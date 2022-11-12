@@ -34,6 +34,7 @@ $ bash install-tools.sh
 ```rb
 $ git clone --recursive https://github.com/sonydevworld/spresense.git
 ```
+### 1.3 Pre-requisites
 
 
 
