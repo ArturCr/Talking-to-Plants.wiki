@@ -1,7 +1,7 @@
 # Projects using Sony Spresense
 ## 1. Linux (Ubuntu 16.04 or later)
 ### 1.1 Version
-The project currently utilises SDKv2.3. The difference between earlier versions is when running the command **after** installation, follow the [git](https://github.com/sonydevworld/spresense) for more!
+The project currently utilises SDKv2.3. The difference between earlier versions is when running the following command **after** installation, follow the [git](https://github.com/sonydevworld/spresense) for more!
 
 ```rb
 $ arm-none-eabi-gcc -v
@@ -17,3 +17,12 @@ $ arm-none-eabi-gcc -v
 ```rb
 $ sudo apt install screen git wget
 ```
+
+| Package  | Description                           |
+|:--------:|:-------------------------------------:|
+| screen   | Display Nutt-Shell command-line       |
+| git      | Cloning from Spresense git repository |
+| wget     | Downloading additional files          |
+
+
+
