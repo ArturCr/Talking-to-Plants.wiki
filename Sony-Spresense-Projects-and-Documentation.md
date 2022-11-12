@@ -142,11 +142,12 @@ $ make
 $ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
 $ minicom -D /dev/ttyUSB0 -b 115200
 ```
-* To wake up the Spresence when in [Deep Sleep](https://developer.sony.com/develop/spresense/docs/sdk_developer_guide_en.html#_sleep_mode) mode: set an alarm with enough time, and put the Spresense to the given mode shown below:
+* The options for the `wdog` command are as follows,
 
 | Option  | Description                                                                                            |
 |:-------:|:------------------------------------------------------------------------------------------------------:|
 | -d      | Clear WDT by calling ioctl(fd, WDIOC_KEEPALIVE, 0) with ping-delay [msec]                              |
 | -p      | Clears WDT for specified time [msec]                                                                   |
 | -t      | Sets WDT by calling ioctl(fd, WDIOC_SETTIMEOUT, (unsigned long)wdog.timeout) with ping-delay [msec]    |
-  
+
+> **_NOTE:_**  By default, the `wdog` command is set to 2 seconds, and continues to be cleared at a cycle of 500 msec for 5 seconds. The system then reboots without clearing the watchdog timer.
