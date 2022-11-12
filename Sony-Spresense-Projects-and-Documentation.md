@@ -133,7 +133,7 @@ nsh> date -s "Dec 1 23:34:56 2022"
 ```
 > **_NOTE:_**  This will be stored during Deep/Cold Sleep and when rebooting. However, the RTC timer is cleared when power is cut or the `reset` button pressed.
 
-## 2.3 Watchdog
+## 2.3 Watchdog Timer
 Build the defconfig shown below and flash to the Spresense:
 ```rb
 $ cd spresense/sdk
@@ -143,3 +143,10 @@ $ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
 $ minicom -D /dev/ttyUSB0 -b 115200
 ```
 * To wake up the Spresence when in [Deep Sleep](https://developer.sony.com/develop/spresense/docs/sdk_developer_guide_en.html#_sleep_mode) mode: set an alarm with enough time, and put the Spresense to the given mode shown below:
+
+| Option  | Description                                                                                            |
+|:-------:|:------------------------------------------------------------------------------------------------------:|
+| -d      | Clear WDT by calling ioctl(fd, WDIOC_KEEPALIVE, 0) with ping-delay [msec]                              |
+| -p      | Clears WDT for specified time [msec]                                                                   |
+| -t      | Sets WDT by calling ioctl(fd, WDIOC_SETTIMEOUT, (unsigned long)wdog.timeout) with ping-delay [msec]    |
+  
