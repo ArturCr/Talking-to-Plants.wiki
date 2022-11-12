@@ -7,9 +7,13 @@ The project currently utilises SDKv2.3. The difference between earlier versions 
 $ arm-none-eabi-gcc -v
 ```
 
-| SDK version | GNU Arm Toolchain version |
-| ------------- | ------------- |
-SDKv2.3 or later|gcc-arm-none-eabi-9-2019-q4-major
-SDK v2.2 or earlier|gcc-arm-none-eabi-7-2018-q2-update
+| SDK version          | GNU Arm Toolchain version          |
+| -------------------  |:----------------------------------:|
+| SDKv2.3 or later     | gcc-arm-none-eabi-9-2019-q4-major  |
+| SDK v2.2 or earlier  | gcc-arm-none-eabi-7-2018-q2-update |
 
 ### 1.2 Download and Installation
+* You will first need some packages using Debians' Advanced Packaging Tool (apt) command:
+```rb
+$ sudo apt install screen git wget
+```
