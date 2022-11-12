@@ -98,4 +98,11 @@ Two forms of examples exist in the current [git](https://github.com/sonydevworld
 | ~/spresense/examples          | examples in the Spresense SDK    |
 | ~/spresense/sdk/apps/examples | original NuttX applications      |
 
+* All predefined predefined configurations (defconfig) can be listed using, and more than one defconfig may be built:
+```rb
+$ tools/config.py -l
+$ tools/config.py device/sdcard feature/wifi
+```
+
+
 ## 2.2 RTC & Power-Modes
