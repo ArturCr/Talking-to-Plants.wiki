@@ -59,8 +59,8 @@ $ dmesg | grep "cp21.*attached"
 
 
 
-### 1.3.1 Bootloader Download
-* Finally, download the bootloader for the Spresense. This will first require cd (changing directory) to `~/spresense/sdk`
+### 1.3.2 Bootloader Download
+* Finally, download the bootloader for the Spresense. This will first require cd (changing directory) to `~/spresense/sdk` and trying to set the initial config for the Spresense board
 ```rb
 $ cd spresense/sdk
 $ tools/config.py examples/hello
@@ -71,4 +71,16 @@ $ tools/config.py examples/hello
 ```rb
 $ tools/flash.sh -e <<Downloaded zip file>>
 $ tools/config.py examples/hello
+```
+
+### 1.4 Example Programs
+* Example programs are stored within `~/spresense/sdk/apps/examples`. Try setting the config for the Spresense board again.
+```rb
+$ tools/config.py examples/hello
+$ make
+```
+* The above will produce an `nuttx.spk` file that can be flashed into the Spresense. The output can be displayed using the `screen` command with the USB directory and at a 115200 baud rate
+```rb
+$ tools/flash.sh -c /dev/ttyUSB0 nuttx.spk
+$ screen /dev/ttyUSB0 115200
 ```
