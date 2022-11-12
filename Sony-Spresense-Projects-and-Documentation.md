@@ -114,7 +114,7 @@ $ make
 $ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
 $ minicom -D /dev/ttyUSB0 -b 115200
 ```
-*To wake up the Spresence when in [Deep Sleep](https://developer.sony.com/develop/spresense/docs/sdk_developer_guide_en.html#_sleep_mode) mode: set an alarm with enough time, and put the Spresense to the given mode shown below:
+* To wake up the Spresence when in [Deep Sleep](https://developer.sony.com/develop/spresense/docs/sdk_developer_guide_en.html#_sleep_mode) mode: set an alarm with enough time, and put the Spresense to the given mode shown below:
 | Mode          | Description       | Command       |
 |:-------------:|:-----------------:|:-------------:|
 | Deep Sleep    | #PLEASE INSERT    | poweroff      |
@@ -126,3 +126,8 @@ nsh> alarm 10
 nsh> poweroff
 ```
 > **_NOTE:_**  Write the command `poweroff` **before** the timer expires!
+* The date and time may be set using the command below,
+```rb
+nsh> date -s "Dec 1 23:34:56 2022"
+```
+> **_NOTE:_**  This will be stored during Deep/Cold Sleep and when rebooting. However, the RTC timer is cleared when power is cut or the `reset` button pressed.
