@@ -13,7 +13,8 @@ $ arm-none-eabi-gcc -v
 | SDK v2.2 or earlier  | gcc-arm-none-eabi-7-2018-q2-update |
 
 ### 1.2 Download and Installation
-* You will first need some packages using Debians' Advanced Packaging Tool (apt) command:
+Notice: These instructions are referenced from Sony's [detailed guide](https://developer.sony.com/develop/spresense/docs/sdk_set_up_en.html) for installing SDK. Ensure you have an ethernet or Wi-Fi connection using (wpa_supplicant/dhcpcd or equivalent) setup. 
+* First, you will first need some packages using Debians' Advanced Packaging Tool (apt) command:
 ```rb
 $ sudo apt install screen git wget
 ```
@@ -23,6 +24,17 @@ $ sudo apt install screen git wget
 | screen   | Display Nutt-Shell command-line       |
 | git      | Cloning from Spresense git repository |
 | wget     | Downloading additional files          |
+
+* Next, download Spresense Development Tools
+```rb
+$ wget https://raw.githubusercontent.com/sonydevworld/spresense/master/install-tools.sh
+$ bash install-tools.sh
+```
+* Clone the Spresense SDK with submodule
+```rb
+$ wget https://raw.githubusercontent.com/sonydevworld/spresense/master/install-tools.sh
+$ bash install-tools.sh
+```
 
 
 
