@@ -154,3 +154,17 @@ $ minicom -D /dev/ttyUSB0 -b 115200
 nsh> wdog
 ```
 > **_NOTE:_**  By default, the `wdog` command is set to 2 seconds, and continues to be cleared at a cycle of 500 msec for 5 seconds. The system then reboots without clearing the watchdog timer.
+
+## 2.4 ADC
+Build the defconfig shown below and flash to the Spresense:
+```rb
+$ cd spresense/sdk
+$ tools/config.py examples/adc_monitor
+$ make
+$ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
+$ minicom -D /dev/ttyUSB0 -b 115200
+```
+| Option  | Description                                                                                            |
+|:-------:|:------------------------------------------------------------------------------------------------------:|
+| -p      | #INSERT                              |
+| -n      | #INSERT                                                                   |
