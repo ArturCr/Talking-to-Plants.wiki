@@ -118,4 +118,11 @@ $ minicom -D /dev/ttyUSB0 -b 115200
 | Mode          | Description       | Command       |
 |:-------------:|:-----------------:|:-------------:|
 | Deep Sleep    | #PLEASE INSERT    | poweroff      |
-| Cold Sleep    | #PLEASE INSERT    | poweroff 1    |      
+| Cold Sleep    | #PLEASE INSERT    | poweroff 1    |
+
+```rb
+nsh> alarm 10
+..
+nsh> poweroff
+```
+> **_NOTE:_**  Write the command `poweroff` **before** the timer expires!
