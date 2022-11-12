@@ -84,3 +84,7 @@ $ make
 $ tools/flash.sh -c /dev/ttyUSB0 nuttx.spk
 $ screen /dev/ttyUSB0 115200
 ```
+* Clean configs and rerun `nuttx.spk` with other examples!
+```rb
+$ make clean
+```
