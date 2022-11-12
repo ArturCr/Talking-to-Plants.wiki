@@ -30,10 +30,9 @@ $ sudo apt install screen git wget
 $ wget https://raw.githubusercontent.com/sonydevworld/spresense/master/install-tools.sh
 $ bash install-tools.sh
 ```
-* Clone the Spresense SDK with submodule
+* Finally, Clone the Spresense SDK with submodule. The `recursive` option ensures all subdirectories are copied.
 ```rb
-$ wget https://raw.githubusercontent.com/sonydevworld/spresense/master/install-tools.sh
-$ bash install-tools.sh
+$ git clone --recursive https://github.com/sonydevworld/spresense.git
 ```
 
 
