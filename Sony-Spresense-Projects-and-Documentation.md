@@ -70,7 +70,7 @@ $ tools/config.py examples/hello
 * Flash the bootloader into your Spresense board, and then try the example program again!
 ```rb
 $ tools/flash.sh -e <<Downloaded zip file>>
-$ tools/config.py examples/hello
+$ tools/flash.sh -l /home/user/spresense/firmware/spresense -c /dev/ttyUSB0
 ```
 
 ### 1.4 Example Programs
