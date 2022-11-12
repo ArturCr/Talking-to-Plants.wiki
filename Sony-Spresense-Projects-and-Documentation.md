@@ -1,5 +1,5 @@
 # Projects using Sony Spresense
-> ## Initialisation
+> ## Installation 
 ## 1. Linux (Ubuntu 16.04 or later)
 ### 1.1 Version
 The project currently utilises SDKv2.3. The difference between earlier versions is when running the following command **after** installation, follow the [git](https://github.com/sonydevworld/spresense) for more!
@@ -89,11 +89,13 @@ $ screen /dev/ttyUSB0 115200
 ```rb
 $ make clean
 ```
-> ## Initialisation
-# 2. Commands
+> ## Spresense Coding
+## 2.1 Examples
 Two forms of examples exist in the current [git](https://github.com/sonydevworld/spresense) repository: 
 
 | Directory                     | Description                      |
 |:-----------------------------:|:--------------------------------:|
 | ~/spresense/examples          | examples in the Spresense SDK    |
 | ~/spresense/sdk/apps/examples | original NuttX applications      |
+
+## 2.2 RTC & Power-Modes
