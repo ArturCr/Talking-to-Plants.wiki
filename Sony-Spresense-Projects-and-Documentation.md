@@ -150,4 +150,7 @@ $ minicom -D /dev/ttyUSB0 -b 115200
 | -p      | Clears WDT for specified time [msec]                                                                   |
 | -t      | Sets WDT by calling ioctl(fd, WDIOC_SETTIMEOUT, (unsigned long)wdog.timeout) with ping-delay [msec]    |
 
+```rb
+nsh> wdog
+```
 > **_NOTE:_**  By default, the `wdog` command is set to 2 seconds, and continues to be cleared at a cycle of 500 msec for 5 seconds. The system then reboots without clearing the watchdog timer.
