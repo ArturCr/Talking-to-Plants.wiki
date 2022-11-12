@@ -105,4 +105,17 @@ $ tools/config.py device/sdcard feature/wifi
 ```
 
 
-## 2.2 RTC & Power-Modes
+## 2.2 RTC (real-time clock) & Power-Modes
+Build the defconfig shown below and flash to the Spresense:
+```rb
+$ cd spresense/sdk
+$ tools/config.py examples/alarm
+$ make
+$ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
+$ minicom -D /dev/ttyUSB0 -b 115200
+```
+*To wake up the Spresence when in Deep Sleep mode: set an alarm with enough time, and put the Spresense to the given mode shown below:
+| Mode          | Description       | Command       |
+|:-------------:|:-----------------:|:-------------:|
+| Deep Sleep    | #PLEASE INSERT    | poweroff      |
+| Cold Sleep    | #PLEASE INSERT    | poweroff 1    |      
