@@ -39,4 +39,8 @@ Before coding with the Spresense, run the code below to activate all installed t
 ```rb
 $ source ~/spresenseenv/setup
 ```
+Next, connect the Spresense to your device via USB and allow for the '<user>' to join the 'dialout' group which permits full and direct access to serial ports.
+```rb
+$ sudo usermod -a -G dialout <user-name>
+```
 
