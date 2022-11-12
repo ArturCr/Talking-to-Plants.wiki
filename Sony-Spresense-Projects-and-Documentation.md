@@ -35,6 +35,8 @@ $ bash install-tools.sh
 $ git clone --recursive https://github.com/sonydevworld/spresense.git
 ```
 ### 1.3 Pre-requisites
-
-
+Before coding with the Spresense, run the code below to activate all installed tools.
+```rb
+$ source ~/spresenseenv/setup
+```
 
