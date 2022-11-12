@@ -115,6 +115,7 @@ $ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
 $ minicom -D /dev/ttyUSB0 -b 115200
 ```
 * To wake up the Spresence when in [Deep Sleep](https://developer.sony.com/develop/spresense/docs/sdk_developer_guide_en.html#_sleep_mode) mode: set an alarm with enough time, and put the Spresense to the given mode shown below:
+
 | Mode          | Description       | Command       |
 |:-------------:|:-----------------:|:-------------:|
 | Deep Sleep    | #PLEASE INSERT    | poweroff      |
