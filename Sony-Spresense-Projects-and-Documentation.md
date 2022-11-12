@@ -12,6 +12,9 @@ $ arm-none-eabi-gcc -v
 | SDKv2.3 or later     | gcc-arm-none-eabi-9-2019-q4-major  |
 | SDK v2.2 or earlier  | gcc-arm-none-eabi-7-2018-q2-update |
 
+
+
+
 ### 1.2 Download and Installation
 Notice: These instructions are referenced from Sony's [detailed guide](https://developer.sony.com/develop/spresense/docs/sdk_set_up_en.html) for installing SDK. Ensure you have an ethernet or Wi-Fi connection using (wpa_supplicant/dhcpcd or equivalent) setup. 
 * First, you will first need some packages using Debians' Advanced Packaging Tool (apt) command:
@@ -30,17 +33,31 @@ $ sudo apt install screen git wget
 $ wget https://raw.githubusercontent.com/sonydevworld/spresense/master/install-tools.sh
 $ bash install-tools.sh
 ```
-* Finally, Clone the Spresense SDK with submodule. The `recursive` option ensures all subdirectories are copied.
+* Clone the Spresense SDK with submodule. The `recursive` option ensures all subdirectories are copied.
 ```rb
 $ git clone --recursive https://github.com/sonydevworld/spresense.git
 ```
+* Finally, download the bootloader for the Spresense. This will first require cd (changing directory) to `~/spresense/sdk`
+```rb
+$ cd spresense/sdk
+```
+
+
+
+
 ### 1.3 Pre-requisites
-Before coding with the Spresense, run the code below to activate all installed tools.
+* Before coding with the Spresense, run the code below to activate all installed tools.
 ```rb
 $ source ~/spresenseenv/setup
 ```
-Next, connect the Spresense to your device via USB and allow for the `<user>` to join the `dialout` group which permits full and direct access to serial ports.
+* Next, connect the Spresense to your device via USB and allow for the `<user>` to join the `dialout` group which permits full and direct access to serial ports.
 ```rb
 $ sudo usermod -a -G dialout <user-name>
 ```
-
+  
+* To ensure the USB connection, determine the tty (teletype) directory used. The example below uses `/dev/ttyUSB0`
+```rb
+$ dmesg | grep "cp21.*attached"
+[12220.625979] usb 1-1: cp210x converter now attached to ttyUSB0
+```
+* So for the next command, to  `/dev/ttyUSB0`
