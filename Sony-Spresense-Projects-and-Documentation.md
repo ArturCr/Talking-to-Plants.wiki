@@ -304,4 +304,8 @@ nsh> audio_recorder
 > **_NOTE:_**  Audio recordings will be saved in `/mnt/sd0/REC`
 
 ### 2.7.1 Digital Signal Processing
-First enable `[Use Preprocess]` within '[Examples] -> [Audio recorder example]'
+First enable `[Use Preprocess]` within '[Examples] -> [Audio recorder example]' and update the `nuttx.spk` file using:
+```rb
+$ make
+```  
+* The binary file `PREPROC` within `spresense/examples/audio_recorder/worker/src` may then be edited, and will be need to transferred to `/mnt/sd0/BIN` within the SD-card.
