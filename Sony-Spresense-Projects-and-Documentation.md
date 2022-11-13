@@ -295,7 +295,7 @@ $ minicom -D /dev/ttyUSB0 -b 115200 -s
 #define DSPBIN_PATH "/mnt/sd0/BIN"
 #define DSPBIN_PATH "/mnt/spif/BIN"
 ```  
-> **_NOTE:_**  The SD card will be automatically read in the Nutt-Shell environment, and common Linux commands will persist!
+> **_NOTE:_**  The [SD card](https://forum.developer.sony.com/topic/101/camera-app-cannot-detect-sd-card/4) will be automatically read in the Nutt-Shell environment, and common Linux commands will persist!
 
 * To record audio and the digital signal may be [customised](https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_appendix_customize_audio_signal_process_2), 
 ```rb
