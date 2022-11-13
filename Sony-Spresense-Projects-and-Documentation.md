@@ -195,3 +195,12 @@ $ minicom -D /dev/ttyUSB0 -b 115200
 nsh> adc_monitor -p /dev/hpadc0 -n 10
 ```
 > **_NOTE:_**  The Sampling Frequency is changed in Sensor Control Unit (SCU) clock mode within SDK config menu
+
+The High-Performance ADC clock is calculated by dividing the source clock by fixed values below. The sampling frequency is calculated by dividing the HPADC clock by 2. n is changed within [SDK configuration](https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_hpadc_high_performance_adc):  
+```rb
+System Type -> CXD56xx Package Configuration -> Peripheral Support ->
+  ADC -> HPADC0 -> Coefficient of sampling frequency (CONFIG_CXD56_HPADC0_FREQ)
+  ADC -> HPADC1 -> Coefficient of sampling frequency (CONFIG_CXD56_HPADC1_FREQ)
+```
+
+![image](https://user-images.githubusercontent.com/44328357/201528933-e05eaa56-faaa-44b0-b600-c8838b6ba67f.png)
