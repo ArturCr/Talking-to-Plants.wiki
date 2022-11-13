@@ -289,9 +289,11 @@ $ minicom -D /dev/ttyUSB0 -b 115200 -s
 ```  
 > **_NOTE:_**  The SD card will be automatically read in the Nutt-Shell environment, and common Linux commands will persist!
 
-* To record audio and may be , 
+* To record audio and the digital signal may be [customised](https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_appendix_customize_audio_signal_process_2), 
 ```rb
 nsh> audio_recorder
 ```  
 > **_NOTE:_**  Audio recordings will be saved in `/mnt/sd0/REC`
 
+### 2.7.1 Digital Signal Processing
+First enable `[Use Preprocess]`
