@@ -190,6 +190,7 @@ $ minicom -D /dev/ttyUSB0 -b 115200
   </tr>
 </table>
 
+### 2.4.1 High Performance ADC
 * The following would take 10 measurements of High Performance-ADC-0:  
 ```rb
 nsh> adc_monitor -p /dev/hpadc0 -n 10
@@ -201,6 +202,18 @@ The High-Performance ADC clock is calculated by dividing the source clock by fix
 System Type -> CXD56xx Package Configuration -> Peripheral Support ->
   ADC -> HPADC0 -> Coefficient of sampling frequency (CONFIG_CXD56_HPADC0_FREQ)
   ADC -> HPADC1 -> Coefficient of sampling frequency (CONFIG_CXD56_HPADC1_FREQ)
-```
+```  
+![image](https://user-images.githubusercontent.com/44328357/201528933-e05eaa56-faaa-44b0-b600-c8838b6ba67f.png) 
 
-![image](https://user-images.githubusercontent.com/44328357/201528933-e05eaa56-faaa-44b0-b600-c8838b6ba67f.png)
+### 2.4.1 Low Power ADC
+This ADC operates on low-power rather than high performance and operates **ONLY** on the RTC. [Additional configurations](https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_lpadc_low_power_adc) are available with more channels present. 
+```rb
+System Type -> CXD56xx Package Configuration -> Peripheral Support ->
+  ADC -> LPADC0 -> Coefficient of sampling frequency (CONFIG_CXD56_LPADC0_FREQ)
+  ADC -> LPADC1 -> Coefficient of sampling frequency (CONFIG_CXD56_LPADC1_FREQ)
+  ADC -> LPADC2 -> Coefficient of sampling frequency (CONFIG_CXD56_LPADC2_FREQ)
+  ADC -> LPADC3 -> Coefficient of sampling frequency (CONFIG_CXD56_LPADC3_FREQ)
+```   
+![image](https://user-images.githubusercontent.com/44328357/201529447-75fb71fd-e733-49de-a760-904e7509ce02.png)  
+
+
