@@ -164,10 +164,10 @@ $ make
 $ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
 $ minicom -D /dev/ttyUSB0 -b 115200
 ```
-| Option  | Description                                            |
-|:-------:|:------------------------------------------------------:|
-| -p      | Specify ADC, /dev/lpadc[0-3] or /dev/hpadc[0-1]        |
-| -n      | Specify the number of measurements.                    |
+| Option  | Description                                                                                 |
+|:-------:|:-------------------------------------------------------------------------------------------:|
+| -p      | Specify ADC, (Low-Performance) /dev/lpadc[0-3] or (High-Performance) /dev/hpadc[0-1]        |
+| -n      | Specify the number of measurements.                                                         |
 
 <table>
   <tr>
@@ -189,7 +189,9 @@ $ minicom -D /dev/ttyUSB0 -b 115200
     <td>/dev/hpadc1</td>
   </tr>
 </table>
-* The following would take 10 measurements of HP-ADC-0
+
+* The following would take 10 measurements of High Performance-ADC-0:  
 ```rb
 nsh> adc_monitor -p /dev/hpadc0 -n 10
 ```
+> **_NOTE:_**  The Sampling Frequency is changed in Sensor Control Unit (SCU) clock mode within SDK config menu
