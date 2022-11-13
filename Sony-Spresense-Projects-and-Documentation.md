@@ -164,7 +164,28 @@ $ make
 $ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
 $ minicom -D /dev/ttyUSB0 -b 115200
 ```
-| Option  | Description                                                                                            |
-|:-------:|:------------------------------------------------------------------------------------------------------:|
-| -p      | #INSERT                              |
-| -n      | #INSERT                                                                   |
+| Option  | Description                                            |
+|:-------:|:------------------------------------------------------:|
+| -p      | Specify ADC, /dev/lpadc[0-3] or /dev/hpadc[0-1]        |
+| -n      | Specify the number of measurements.                    |
+
+<table>
+  <tr>
+    <th>Pin number</th>
+    <td>A0</td>
+    <td>A1</td>
+    <td>A2</td>
+    <td>A3</td>
+    <td>A4</td>
+    <td>A5</td>
+  </tr>
+  <tr>
+    <th>/dev file</th>
+    <td>/dev/lpadc0</td>
+    <td>/dev/lpadc1</td>
+    <td>/dev/lpadc2</td>
+    <td>/dev/lpadc3</td>
+    <td>/dev/hpadc0</td>
+    <td>/dev/hpadc1</td>
+  </tr>
+</table>
