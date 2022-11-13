@@ -189,3 +189,7 @@ $ minicom -D /dev/ttyUSB0 -b 115200
     <td>/dev/hpadc1</td>
   </tr>
 </table>
+* The following would take 10 measurements of HP-ADC-0
+```rb
+nsh> adc_monitor -p /dev/hpadc0 -n 10
+```
