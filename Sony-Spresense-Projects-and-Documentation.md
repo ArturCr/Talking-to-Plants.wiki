@@ -274,14 +274,22 @@ nsh> gnss
 Build the defconfig shown below and flash to the Spresense:
 ```rb
 $ cd spresense/sdk
-$ tools/config.py examples/audio_player
+$ tools/config.py examples/audio_recorder
 $ make
 $ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
 $ minicom -D /dev/ttyUSB0 -b 115200 -s
 ```  
-* Positioning from GPS would be available using,
-```rb
-nsh> gnss
+> **_NOTE:_**  The [DSP binary](https://developer.sony.com/develop/spresense/docs/sdk_developer_guide_en.html#_audio_player) needed for encoding needs to be placed in the SD-card `/mnt/sd0/BIN` or SPI-Flash `/mnt/spif/BIN`.
+
+* Load from the SD Card by specifying the DSP Binary path
+```cpp
+#define DSPBIN_PATH "/mnt/sd0/BIN"
+#define DSPBIN_PATH "/mnt/spif/BIN"
 ```  
-> **_NOTE:_**  GPS longitude/latitude will be displayed with clear satellite view, else you may receive `No Positioning Data`
+
+* To record audio, 
+```rb
+nsh> audio_recorder
+```  
+> **_NOTE:_**  Audio recordings will be saved in `/mnt/sd0/REC`
 
