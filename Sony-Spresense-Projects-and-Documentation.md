@@ -240,21 +240,17 @@ nsh> pwm -p /dev/pwm1 -f 2000 -d 30 -t 10
 
 <table>
   <tr>
-    <th>Pin number</th>
-    <td>A0</td>
-    <td>A1</td>
-    <td>A2</td>
-    <td>A3</td>
-    <td>A4</td>
-    <td>A5</td>
+    <th>Clock</th>
+    <td>SCU32K RTC</td>
+    <td>RCOSC</td>
+    <td>XOSC</td>
   </tr>
   <tr>
-    <th>/dev file</th>
-    <td>/dev/lpadc0</td>
-    <td>/dev/lpadc1</td>
-    <td>/dev/lpadc2</td>
-    <td>/dev/lpadc3</td>
-    <td>/dev/hpadc0</td>
-    <td>/dev/hpadc1</td>
+    <th>Frequency</th>
+    <td>32.768kHz</td>
+    <td>8.2MHz</td>
+    <td>13MHz</td>
   </tr>
-</table>
+</table>  
+> **_NOTE:_**  Configurations exist for the [PWM clock](https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_pwm_frequency_and_duty_ratio) and are dictated by the [GPIO Specification](https://developer.sony.com/develop/spresense/docs/sdk_developer_guide_en.html#_gpiopin_specification).
+
