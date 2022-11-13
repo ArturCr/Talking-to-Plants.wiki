@@ -104,6 +104,14 @@ $ tools/config.py -l
 $ tools/config.py device/sdcard feature/wifi
 ```
 
+### 2.1.1 SDK Menu Config
+* To edit configs from the NuttX/x86_64 Configuration, enter:
+```rb
+$ tools/config.py -m
+```
+* Proceed to `Applucation Configurations` and then `Spresense SDK`
+> **_NOTE:_**  NuttX may need to be [configured](https://nuttx.apache.org/docs/latest/quickstart/compiling.html) for the Spresense board
+
 
 ## 2.2 RTC (real-time clock) & Power-Modes
 Build the defconfig shown below and flash to the Spresense:
