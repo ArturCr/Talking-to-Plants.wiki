@@ -216,4 +216,45 @@ System Type -> CXD56xx Package Configuration -> Peripheral Support ->
 ```   
 ![image](https://user-images.githubusercontent.com/44328357/201529447-75fb71fd-e733-49de-a760-904e7509ce02.png)  
 
+## 2.5 Pulse-Width Modulation
+Build the defconfig shown below and flash to the Spresense:
+```rb
+$ cd spresense/sdk
+$ tools/config.py examples/pwm
+$ make
+$ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
+$ minicom -D /dev/ttyUSB0 -b 115200
+```  
+* The following outputs a 2000 Hz PWM signal with a 30% duty cycle to PWM1 for 10 seconds
+```rb
+nsh> pwm -p /dev/pwm1 -f 2000 -d 30 -t 10
+```
+> **_NOTE:_**  The PWM frequency depends on the Sensor Control Unit (SCU) clock mode  
 
+| Option  | Description                                        |
+|:-------:|:--------------------------------------------------:|
+| -p      | Specify 1 of 3 PWM pins using /dev/pwm[0-3]        |
+| -f      | Set PWM <frequency> [Hz].                          |
+| -d      | Set <duty> ratio from 1-99                         |
+| -t      | Output the PWM signal for duration t               |
+
+<table>
+  <tr>
+    <th>Pin number</th>
+    <td>A0</td>
+    <td>A1</td>
+    <td>A2</td>
+    <td>A3</td>
+    <td>A4</td>
+    <td>A5</td>
+  </tr>
+  <tr>
+    <th>/dev file</th>
+    <td>/dev/lpadc0</td>
+    <td>/dev/lpadc1</td>
+    <td>/dev/lpadc2</td>
+    <td>/dev/lpadc3</td>
+    <td>/dev/hpadc0</td>
+    <td>/dev/hpadc1</td>
+  </tr>
+</table>
