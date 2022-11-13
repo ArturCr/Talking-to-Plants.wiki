@@ -252,5 +252,36 @@ nsh> pwm -p /dev/pwm1 -f 2000 -d 30 -t 10
     <td>13MHz</td>
   </tr>
 </table>  
+
 > **_NOTE:_**  Configurations exist for the [PWM clock](https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_pwm_frequency_and_duty_ratio) and are dictated by the [GPIO Specification](https://developer.sony.com/develop/spresense/docs/sdk_developer_guide_en.html#_gpiopin_specification).
+
+## 2.6 GPS
+Build the defconfig shown below and flash to the Spresense:
+```rb
+$ cd spresense/sdk
+$ tools/config.py examples/gnss
+$ make
+$ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
+$ minicom -D /dev/ttyUSB0 -b 115200 -s
+```  
+* Positioning from GPS would be available using,
+```rb
+nsh> gnss
+```  
+> **_NOTE:_**  [GPS longitude/latitude](https://developer.sony.com/develop/spresense/docs/sdk_developer_guide_en.html#_gnss) will be displayed with clear satellite view, else you may receive `No Positioning Data`
+
+## 2.7 Audio
+Build the defconfig shown below and flash to the Spresense:
+```rb
+$ cd spresense/sdk
+$ tools/config.py examples/audio_player
+$ make
+$ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
+$ minicom -D /dev/ttyUSB0 -b 115200 -s
+```  
+* Positioning from GPS would be available using,
+```rb
+nsh> gnss
+```  
+> **_NOTE:_**  GPS longitude/latitude will be displayed with clear satellite view, else you may receive `No Positioning Data`
 
