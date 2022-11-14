@@ -3,7 +3,7 @@
 ![image](https://user-images.githubusercontent.com/35133970/200349626-2a61bbe0-628b-4565-8291-fae1c4f4f093.png)
 1. OV1267
 2. 150283DS73103 (LED)
-3. RP2040+DAC+(amp?)
+3. RP2040+DAC+opamp
 4. Raspberry pi 3
 5. ESP32 
 6. Sony Spresence
