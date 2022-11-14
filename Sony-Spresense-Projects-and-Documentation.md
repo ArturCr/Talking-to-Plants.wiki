@@ -309,3 +309,6 @@ First enable `[Use Preprocess]` within '[Examples] -> [Audio recorder example]' 
 $ make
 ```  
 * The binary file `PREPROC` within `spresense/examples/audio_recorder/worker/src` may then be edited, and will be need to transferred to `/mnt/sd0/BIN` within the SD-card. [#ADD IN](https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_system_usbmsc)
+
+## 2.8 Machine Learning
+TensorFlow on microcontrollers requires reducing [code-bloat](https://www.tensorflow.org/lite/microcontrollers/build_convert/)
