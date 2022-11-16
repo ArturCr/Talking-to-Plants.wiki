@@ -337,3 +337,13 @@ $ minicom -D /dev/ttyUSB0 -b 115200 -s
 | camera_bkgd.c       | Implements utility functions to control NX (NuttX Graphics System)    |
 | camera_fileutil.c   | Implements utility functions that saves data from image sensor        |
 
+### 2.9.1 MultiWebcam Sample Application
+IDY Spresense Wi-Fi Addon Board iS110B may send JPEG to a connected Wi-Fi device. There are two modes:
+* 1-to-1 communication using Motion JPEG over HTTP transfer protocol
+* 1-to-Many communication to retrieve image data (from many devices) using proprietary transfer protocols
+  
+Sampling based on:
+* Spresense camera (V4L2 like I/F)
+* multi pthread programming
+* socket programming
+* Tiny HTTP server
