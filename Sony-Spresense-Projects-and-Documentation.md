@@ -380,3 +380,25 @@ Requires both the Spresense main board and a JPEG file.
 ```rb
 nsh> jpeg_decode <filename>
 ```
+
+## 2.11 LTE Tutorial
+Build the defconfig shown below and flash to the Spresense:
+```rb
+$ cd spresense/sdk
+$ tools/config.py examples/lte_http_get
+$ make
+$ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
+$ minicom -D /dev/ttyUSB0 -b 115200
+```  
+> **_NOTE:_**  LTE version `RK_03_00_00_00_00_04121_001` means that the TLS communication API may (not work)[https://developer.sony.com/develop/spresense/downloads/lte_downloads/lte_updatenote_rk_03]
+
+The following would require:
+* Spresense Main Board
+* Spresense LTE Extension Board
+* SIM card
+* microSD card
+
+
+```rb
+nsh> 
+```
