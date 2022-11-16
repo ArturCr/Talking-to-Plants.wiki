@@ -353,4 +353,13 @@ Requires the following hardware:
 * Spresense camera board
 * IDY Wi-Fi Add-on Board iS110B
 
+| File/Folder             | Description                                                           |
+|:-----------------------:|:---------------------------------------------------------------------:|
+| multiwebcam_main.c      | #INSERT                                            |
+| multiwebcam_server.c    | #INSERT    |
+| multiwebcam_threads.c   | #INSERT        |
+| multiwebcam_util.c      | #INSERT        |
+| startup_script/init.rc  | #INSERT        |
+| host/                   | #INSERT        |
+
 ##
