@@ -362,4 +362,6 @@ Requires the following hardware:
 | startup_script/init.rc  | #INSERT        |
 | host/                   | #INSERT        |
 
+![image](https://user-images.githubusercontent.com/44328357/202222974-b62e3997-4cbc-4b3d-8474-e33b72eb1540.png)
+
 ##
