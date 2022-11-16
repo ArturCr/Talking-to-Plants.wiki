@@ -312,3 +312,27 @@ $ make
 
 ## 2.8 Machine Learning
 TensorFlow on microcontrollers requires reducing [code-bloat](https://www.tensorflow.org/lite/microcontrollers/build_convert/)
+### 2.8.1 Code location
+* tf_example NuttShell command: `examples/tf_example`
+* Code for using Spresense’s camera and Audio functions: `externals/tensorflow`
+* hello_world of TensorFlow LM: `externals/tensorflow/tensorflow-{Git SHA-1}/tensorflow/lite/micro/examples/hello_world`
+* micro_speech of TensorFlow LM: `externals/tensorflow/tensorflow-{Git SHA-1}/tensorflow/lite/micro/examples/micro_speech`
+* person_detection of TensorFlow LM: `externals/tensorflow/tensorflow-{Git SHA-1}/tensorflow/lite/micro/examples/person_detection`
+
+## 2.9 Camera Tutorial
+Build the defconfig shown below and flash to the Spresense:
+```rb
+$ cd spresense/sdk
+$ tools/config.py examples/audio_recorder
+$ make
+$ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
+$ minicom -D /dev/ttyUSB0 -b 115200 -s
+```  
+> **_NOTE:_**  The [DSP binary](https://developer.sony.com/develop/spresense/docs/sdk_developer_guide_en.html#_audio_player) needed for encoding needs to be placed in the SD-card `/mnt/sd0/BIN` or SPI-Flash `/mnt/spif/BIN`.
+
+| File/Folder         | Description                                                           |
+|:-------------------:|:---------------------------------------------------------------------:|
+| camera_main.c       | Implements main() function                                            |
+| camera_bkgd.c       | Implements utility functions to control NX (NuttX Graphics System)    |
+| camera_fileutil.c   | Implements utility functions that saves data from image sensor        |
+
