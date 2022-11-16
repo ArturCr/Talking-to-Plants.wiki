@@ -40,8 +40,19 @@ All 5 ESP's have been bootloaded and have a limited version of Painlessmesh runn
 
 ### D. Spresense
 * The board was bootloaded using Arduino SDK (requires download of Arduino IDE and these [steps](https://developer.sony.com/develop/spresense/docs/arduino_set_up_en.html#_installation_through_arduino_ide_board_manager))
-* Board connected through USB to laptop. If the board does not show up as a PORT then check USB cable (the cable itslef must be both a charging and a data cable)
+* Board connected through USB to a laptop. If the board does not show up as a PORT then check USB cable (the cable itself must be both a charging and a data cable)
 
 ![image](https://user-images.githubusercontent.com/55638247/201211534-18600a76-4744-48d0-9719-cbde3c84b2fe.png)
 
 * SD card inserted- if SD card storage exceeds 32 GB then it will likely NOT be formatted in FAT32. Sony Spresense SW can only handle FAT32 format, so the format of the SD card must be changed- follow these [steps](https://4ddig.tenorshare.com/sd-card/format-sd-card-to-fat32-in-windows-10.html#:~:text=FAT%20is%20the%20acronym%20for,require%20or%20support%20FAT32%20exclusively.)
+
+
+
+
+
+## Tasks breakdown to achieve prototype one
+
+###A
+###
+
+
