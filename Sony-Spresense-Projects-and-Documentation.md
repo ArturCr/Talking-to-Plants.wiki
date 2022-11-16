@@ -347,3 +347,10 @@ Sampling based on:
 * multi pthread programming
 * socket programming
 * Tiny HTTP server
+
+Requires the following hardware:
+* Spresense main board
+* Spresense camera board
+* IDY Wi-Fi Add-on Board iS110B
+
+##
