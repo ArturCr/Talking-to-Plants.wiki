@@ -369,7 +369,7 @@ Requires the following hardware:
 Build the defconfig shown below and flash to the Spresense:
 ```rb
 $ cd spresense/sdk
-$ tools/config.py examples/jpeg_decoder
+$ tools/config.py examples/jpeg_decode
 $ make
 $ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
 $ minicom -D /dev/ttyUSB0 -b 115200
