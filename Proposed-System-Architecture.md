@@ -8,9 +8,9 @@ Date | 07/11/2022
 1 | OV2311
 2 | 150283DS73103 (LED)
 3 | RP2040+DAC+(amp?)
-4 | Raspberry pi 3
+4 | Sony Spresence + Extension board
 5 | ESP32
-6 | Sony Spresence
+6 | Sony Spresence + LTE-M module
 7 (cloud) |  
 8 | Sony extension board
 9 |  
