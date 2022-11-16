@@ -52,7 +52,16 @@ All 5 ESP's have been bootloaded and have a limited version of Painlessmesh runn
 
 ## Tasks breakdown to achieve prototype one
 
-###A
-###
+### A
+### B
+
+Interface USB camera to Raspberry pi and get data out
+> Output camera output as an image (.JPEG/.PNG/...) in a known location (All Content in a known folder)
+> > Conver image to binary data file [compression is being addressed by .JPEG]
+
+Send and receive data UART between Raspberry pi and ESP32
+
+### C
+### D
 
 
