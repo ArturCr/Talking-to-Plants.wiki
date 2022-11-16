@@ -323,12 +323,13 @@ TensorFlow on microcontrollers requires reducing [code-bloat](https://www.tensor
 Build the defconfig shown below and flash to the Spresense:
 ```rb
 $ cd spresense/sdk
-$ tools/config.py examples/audio_recorder
+$ make distclean
+$ tools/config.py examples/camera
 $ make
 $ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
 $ minicom -D /dev/ttyUSB0 -b 115200 -s
 ```  
-> **_NOTE:_**  The [DSP binary](https://developer.sony.com/develop/spresense/docs/sdk_developer_guide_en.html#_audio_player) needed for encoding needs to be placed in the SD-card `/mnt/sd0/BIN` or SPI-Flash `/mnt/spif/BIN`.
+> **_NOTE:_**  Default `camera` would produce 10 frames, a continuous image would require `camera 0` 
 
 | File/Folder         | Description                                                           |
 |:-------------------:|:---------------------------------------------------------------------:|
