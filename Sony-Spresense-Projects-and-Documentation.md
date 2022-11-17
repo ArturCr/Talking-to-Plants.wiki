@@ -411,4 +411,6 @@ Application Configuration -> Spresense SDK -> Examples -> HTTP Get method using 
 ```rb
 nsh> lte_http_get <url>
 ```
-> **_NOTE:_**  UTL must start with `http://` or `https://` else `http://example.com/index.html` will be utilised
+> **_NOTE:_**  UTL must start with `http://` or `https://` else `http://example.com/index.html` will be utilised. Possible implications for outdated (LTE firmware)[https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_lte_tutorials]
+
+
