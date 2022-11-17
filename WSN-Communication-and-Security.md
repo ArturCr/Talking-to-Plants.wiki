@@ -2,8 +2,8 @@
 # Communication Protocols
 
 # Spresense Compatibility
-## 1 LTE Extension Board
-## 2 LTE Implementation
+## 1. LTE Extension Board
+## 2. LTE Implementation
 ### 2.1 LTE_HTTP_GET
 Build the defconfig shown below and flash to the Spresense:
 ```rb
@@ -133,3 +133,9 @@ nsh> lte_mqtt topicname <options>
 | --publish <message>   | <message> to publish, `subscribe` if not specified        |
 
 > **_NOTE:_**  Spresense does not support `localhost` for `--host`
+
+* Connecting to an MQTT Broker and subscribe to a topic-name, displaying the message on the serial port.
+* A different operation is used to publish the message (`mosquitto-clients` etc.)
+```rb
+nsh> lte_mqtt /test --host test.mosquitto.org 
+```
