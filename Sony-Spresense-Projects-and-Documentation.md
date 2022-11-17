@@ -396,7 +396,7 @@ $ minicom -D /dev/ttyUSB0 -b 115200
 The following would require:
 * Spresense Main Board
 * Spresense LTE Extension Board
-* (SIM card)[https://developer.sony.com/develop/spresense/specifications/spresense-lte-sim-list/]
+* [SIM card](https://developer.sony.com/develop/spresense/specifications/spresense-lte-sim-list/)
 * microSD card
 
 Set Access Point Name (APN) parameter depending on the SIM used  
