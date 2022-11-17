@@ -15,3 +15,4 @@ Index:
 > * [Prototype #1](https://github.com/ArturCr/Talking-to-Plants/wiki/Prototype-%231)
 * Guides:
 > * [Configure OV2311 camera with raspberry pi](https://github.com/ArturCr/Talking-to-Plants/wiki/Configure-OV2311-camera-with-raspberry-pi#configure-ov2311-camera-with-raspberry-pi)
+> *[Rasperry-pi-USB-image-capture](https://github.com/ArturCr/Talking-to-Plants/wiki/Rasperry-pi-USB-image-capture)
