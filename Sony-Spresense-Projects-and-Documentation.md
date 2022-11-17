@@ -382,6 +382,7 @@ nsh> jpeg_decode <filename>
 ```
 
 ## 2.11 LTE Tutorial
+### 2.11.1 LTE_HTTP_GET
 Build the defconfig shown below and flash to the Spresense:
 ```rb
 $ cd spresense/sdk
@@ -413,4 +414,24 @@ nsh> lte_http_get <url>
 ```
 > **_NOTE:_**  UTL must start with `http://` or `https://` else `http://example.com/index.html` will be utilised. Possible implications for outdated (LTE firmware)[https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_lte_tutorials]
 
+* HTTP post-method using `wget_post` for data posting. Outputing the downloaded file to the serial terminal and not to `+`. This can be saved to a file by modifying the `app_wget_cb()` function
+```cpp
+wget_post(url, "Hello Spresense world!!", g_app_iobuffer, APP_IOBUFFER_LEN, app_wget_cb, NULL);
+``` 
 
+```cpp
+static void app_wget_cb(FAR char **buffer, int offset, int datend, FAR int *buflen, FAR void *arg)
+{
+  int fd;
+  fd = open("/mnt/spif/index.html", (O_WRONLY | O_APPEND));
+  if ((fd < 0) && (errno == ENOENT))
+  {
+    fd = open("/mnt/spif/index.html", (O_CREAT | O_WRONLY), 0666);
+  }
+  /* Write HTTP data to local file */
+  
+  (void)write(fd, &((*buffer)[offset]), datend - offset);
+
+  close(fd);
+}
+``` 
