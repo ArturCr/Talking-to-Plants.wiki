@@ -363,7 +363,7 @@ Requires the following hardware:
 | host/                   | #INSERT        |
 
 ![image](https://user-images.githubusercontent.com/44328357/202222974-b62e3997-4cbc-4b3d-8474-e33b72eb1540.png)
-> **_NOTE:_**  Additional information is found in the (developers guide)[https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_camera_thread]
+> **_NOTE:_**  Additional information is found in the [developers guide](https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_camera_thread)
 
 ## 2.10 JPEG Decoder
 Build the defconfig shown below and flash to the Spresense:
@@ -391,7 +391,7 @@ $ make
 $ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
 $ minicom -D /dev/ttyUSB0 -b 115200
 ```  
-> **_NOTE:_**  LTE version `RK_03_00_00_00_00_04121_001` means that the TLS communication API may (not work)[https://developer.sony.com/develop/spresense/downloads/lte_downloads/lte_updatenote_rk_03]
+> **_NOTE:_**  LTE version `RK_03_00_00_00_00_04121_001` means that the TLS communication API may [not work](https://developer.sony.com/develop/spresense/downloads/lte_downloads/lte_updatenote_rk_03)
 
 The following would require:
 * Spresense Main Board
@@ -412,7 +412,7 @@ Application Configuration -> Spresense SDK -> Examples -> HTTP Get method using 
 ```rb
 nsh> lte_http_get <url>
 ```
-> **_NOTE:_**  UTL must start with `http://` or `https://` else `http://example.com/index.html` will be utilised. Possible implications for outdated (LTE firmware)[https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_lte_tutorials]
+> **_NOTE:_**  UTL must start with `http://` or `https://` else `http://example.com/index.html` will be utilised. Possible implications for outdated [LTE firmware](https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_lte_tutorials)
 
 * HTTP post-method using `wget_post` for data posting. Outputing the downloaded file to the serial terminal and not to `+`. This can be saved to a file by modifying the `app_wget_cb()` function
 ```cpp
