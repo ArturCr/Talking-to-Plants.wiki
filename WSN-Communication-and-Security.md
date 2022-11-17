@@ -2,7 +2,8 @@
 # Communication Protocols
 
 # Spresense Compatibility
-## 2 LTE Tutorial
+## 1 LTE Extension Board
+## 2 LTE Implementation
 ### 2.1 LTE_HTTP_GET
 Build the defconfig shown below and flash to the Spresense:
 ```rb
