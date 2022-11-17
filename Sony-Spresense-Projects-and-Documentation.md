@@ -437,3 +437,33 @@ static void app_wget_cb(FAR char **buffer, int offset, int datend, FAR int *bufl
 ``` 
 
 > **_NOTE:_**  The file `/mnt/spif/index.html` will be save in append mode, and will need to be removed using `rm /mnt/spif/index.html` before running `lte_http_get`. Contents viewed using `cat command`
+
+### 2.11.2 LTE_TLS
+Build the defconfig shown below and flash to the Spresense:
+```rb
+$ cd spresense/sdk
+$ tools/config.py examples/lte_tls
+$ make
+$ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
+$ minicom -D /dev/ttyUSB0 -b 115200
+```  
+
+> **_NOTE:_**  Alongside the above configuration SDK `tools/config.py -m`, additional configs must be changed:
+```rb
+Application Configuration -> Spresense SDK -> Examples -> TLS data communication over LTE Network Example -> Directory for server certification files (CONFIG_EXAMPLES_LTE_TLS_CERTS_PATH)
+```   
+
+```rb
+nsh> lte_tls <url>
+```
+> **_NOTE:_**  Method uses POST method of HTTP for sending data. Successful data transmission will output `HTTP status code = 200`
+
+* Function `create_http_post()` creates the data for POST HTTP
+```cpp
+static int create_http_post(const char *host, const char *path, char *buffer, size_t buffer_size)
+{
+  const char *post_data = "Spresense!";
+  const char http_post_request[] = "POST %s HTTP/1.1\r\n" "HOST: %s\r\n" "Connection: close\r\n" "Contact-Length: %d\r\n" "\r\n" "%s";
+  return snprintf(buffer, buffer_size, http_post_request, path, host, strlen(post_data), post_data);
+}
+``` 
