@@ -398,7 +398,17 @@ The following would require:
 * SIM card
 * microSD card
 
+Set Access Point Name (APN) parameter depending on the SIM used  
+```rb
+Application Configuration -> Spresense SDK -> Examples -> HTTP Get method using LTE example
+- Access Point Name (CONFIG_EXAMPLES_LTE_HTTP_GET_APN_NAME)
+- IP type Selection (IPv4 / IPv6 / IPv4/v6)
+- Authentication type Selection
+- Username used for authentication (CONFIG_EXAMPLES_LTE_HTTP_GET_APN_USERNAME)
+- Password used for authentication (CONFIG_EXAMPLES_LTE_HTTP_GET_APN_PASSWD)
+```   
 
 ```rb
-nsh> 
+nsh> lte_http_get <url>
 ```
+> **_NOTE:_**  UTL must start with `http://` or `https://` else `http://example.com/index.html` will be utilised
