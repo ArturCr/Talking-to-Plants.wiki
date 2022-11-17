@@ -480,4 +480,34 @@ TLS communication for HPPTS server access requires downloading and copying the r
 
 Further instructions are available on the [developers guide](https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_how_to_download_a_root_certificate_for_https_server_access)
 
-### 2.11.4 LTE MQTT Sample Application
+### 2.11.4 LTE MQTT (MQ Telemetry Transport) - M2M
+Connection to MQTT Broker using LTE communication, and publishes/subscribes a topic name. Build the defconfig shown below and flash to the Spresense:
+```rb
+$ cd spresense/sdk
+$ tools/config.py examples/lte_mqtt
+$ make
+$ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
+$ minicom -D /dev/ttyUSB0 -b 115200
+```  
+> **_NOTE:_**  Follow the predefined instructions above for configuring `tools/config.py -m` in-which `topicname` is the subscribed name
+
+```rb
+nsh> lte_mqtt topicname <options>
+```
+
+| Options               | Description                                               |
+|:---------------------:|:---------------------------------------------------------:|
+| --host                | MQTT Broker hostname, default `localhost`                 |
+| --port                | Connected Port, default `1883`                            |
+| --qos                 | Quality of Service value between 0 and 2, default `2`     |
+| --delimiter           | Delimiter with default `\n`                               |
+| --clientid            | Client ID with default as `stdout_subscriber`             |
+| --username            | Username with default as unset                            |
+| --password            | Password with default as unset                            |
+| --showtopics          | Whether to show topic-names (on / off), default 'off'     |
+| --cafile <file>       | Path for trusted CA certification                         |
+| --cert <file>         | Path for client certification                             |
+| --key <file>          | Path for client private key                               |
+| --publish <message>   | <message> to publish, `subscribe` if not specified        |
+
+> **_NOTE:_**  Spresense does not support `localhost` for `--host`
