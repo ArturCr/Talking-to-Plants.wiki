@@ -450,7 +450,8 @@ $ minicom -D /dev/ttyUSB0 -b 115200
 
 > **_NOTE:_**  Alongside the above configuration SDK `tools/config.py -m`, additional configs must be changed:
 ```rb
-Application Configuration -> Spresense SDK -> Examples -> TLS data communication over LTE Network Example -> Directory for server certification files (CONFIG_EXAMPLES_LTE_TLS_CERTS_PATH)
+Application Configuration -> Spresense SDK -> Examples -> TLS data communication over LTE Network Example
+  -> Directory for server certification files (CONFIG_EXAMPLES_LTE_TLS_CERTS_PATH)
 ```   
 
 ```rb
@@ -463,7 +464,8 @@ nsh> lte_tls <url>
 static int create_http_post(const char *host, const char *path, char *buffer, size_t buffer_size)
 {
   const char *post_data = "Spresense!";
-  const char http_post_request[] = "POST %s HTTP/1.1\r\n" "HOST: %s\r\n" "Connection: close\r\n" "Contact-Length: %d\r\n" "\r\n" "%s";
+  const char http_post_request[] = "POST %s HTTP/1.1\r\n" "HOST: %s\r\n"
+                                   "Connection: close\r\n" "Contact-Length: %d\r\n" "\r\n" "%s";
   return snprintf(buffer, buffer_size, http_post_request, path, host, strlen(post_data), post_data);
 }
 ``` 
