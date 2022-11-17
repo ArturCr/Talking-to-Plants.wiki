@@ -469,3 +469,15 @@ static int create_http_post(const char *host, const char *path, char *buffer, si
   return snprintf(buffer, buffer_size, http_post_request, path, host, strlen(post_data), post_data);
 }
 ``` 
+
+### 2.11.3 Downloading the root CERT for HTTPS server access
+TLS communication for HPPTS server access requires downloading and copying the root certificate. Spresense uses [MbedTLS](https://www.trustedfirmware.org/projects/mbed-tls/) for secure TLS communication, using either:
+
+| Certificate                      | Description                                                           |
+|:--------------------------------:|:---------------------------------------------------------------------:|
+| DER Encoded Binary X.509 (DER)   | Binary file in DER format use the `.cer` extension                    |
+| Base 64 Encoded X.509 (PEM)      | ASCII Text files in Base 64 format use the `.pem` / `.cer` extension  |
+
+Further instructions are available on the [developers guide](https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_how_to_download_a_root_certificate_for_https_server_access)
+
+### 2.11.4 LTE MQTT Sample Application
