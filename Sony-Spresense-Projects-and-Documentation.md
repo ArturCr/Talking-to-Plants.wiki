@@ -435,3 +435,5 @@ static void app_wget_cb(FAR char **buffer, int offset, int datend, FAR int *bufl
   close(fd);
 }
 ``` 
+
+> **_NOTE:_**  The file `/mnt/spif/index.html` will be save in append mode, and will need to be removed using `rm /mnt/spif/index.html` before running `lte_http_get`. Contents viewed using `cat command`
