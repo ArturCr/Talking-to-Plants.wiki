@@ -1,4 +1,4 @@
-#Rasperry pi USB image capture
+# Rasperry pi USB image capture
 
 ## Get a video feed for calibration and adjustments
 * Requires display
