@@ -381,5 +381,31 @@ Requires both the Spresense main board and a JPEG file.
 nsh> jpeg_decode <filename>
 ```
 
-## 2.11 SmartFS (Sector Mapped Allocation for Really Tiny Flash)
-The virtual file system [usage](https://cwiki.apache.org/confluence/display/NUTTX/Using+SmartFS) and [structure](https://cwiki.apache.org/confluence/display/NUTTX/SmartFS+Internals) are described.
+## 2.11 File Systems
+### 2.11.1 SmartFS (Sector Mapped Allocation for Really Tiny Flash)
+* The virtual file system [usage](https://cwiki.apache.org/confluence/display/NUTTX/Using+SmartFS) and [structure](https://cwiki.apache.org/confluence/display/NUTTX/SmartFS+Internals) are described.
+* The following produces a test file within SPIF,
+```rb
+nsh> df -h
+nsh> echo "This is a test file." > /mnt/spif/test.txt
+nsh> ls -l /mnt/spif
+nsh> cat /mnt/spif/test.txt
+```
+
+* The following will make a root directory,
+```rb
+nsh> mksmartfs -s 4096 -f /dev/smart0d1 1
+```
+
+* Flash may be erased using the `flash_eraseall` command,
+```rb
+Application Configuration -> System Libraries and NSH Add-Ons
+  FLASH Erase-all Command (CONFIG_SYSTEM_FLASH_ERASEALL)
+```   
+
+### 2.11.2 FAT file system
+* FAT file system is used for the SD card. Functions for [mounting](https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_initializing_mount_2) the SD card.
+
+* GPIO interrupt can be set using the `cxd56_gpioint_config` command and utilises the SD Host Controller.
+* For issues relating to the [SD card](https://nuttx.yahoogroups.narkive.com/1785ROTY/mount-mount-failed-19-on-lpc1769)
+
