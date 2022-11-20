@@ -363,7 +363,7 @@ Requires the following hardware:
 | host/                   | #INSERT        |
 
 ![image](https://user-images.githubusercontent.com/44328357/202222974-b62e3997-4cbc-4b3d-8474-e33b72eb1540.png)
-> **_NOTE:_**  Additional information is found in the [developers guide](https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_camera_thread)
+> **_NOTE:_** Additional information is found in the [developers guide](https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_camera_thread)
 
 ## 2.10 JPEG Decoder
 Build the defconfig shown below and flash to the Spresense:
@@ -374,9 +374,12 @@ $ make
 $ tools/flash.sh -c /dev/ttyUSB0 -b 500000 nuttx.spk
 $ minicom -D /dev/ttyUSB0 -b 115200
 ```  
-> **_NOTE:_**  Decodes JPEG files to generate a `YUV4:2:2` format file, with the `.YUV` extension
+> **_NOTE:_** Decodes JPEG files to generate a `YUV4:2:2` format file, with the `.YUV` extension
 
 Requires both the Spresense main board and a JPEG file.
 ```rb
 nsh> jpeg_decode <filename>
 ```
+
+## 2.11 SmartFS (Sector Mapped Allocation for Really Tiny Flash)
+The virtual file system [usage](https://cwiki.apache.org/confluence/display/NUTTX/Using+SmartFS) and [structure](https://cwiki.apache.org/confluence/display/NUTTX/SmartFS+Internals) are described.
