@@ -407,5 +407,5 @@ Application Configuration -> System Libraries and NSH Add-Ons
 * FAT file system is used for the SD card. Functions for [mounting](https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_initializing_mount_2) the SD card.
 
 * GPIO interrupt can be set using the `cxd56_gpioint_config` command and utilises the SD Host Controller.
-* For issues relating to the [SD card](https://nuttx.yahoogroups.narkive.com/1785ROTY/mount-mount-failed-19-on-lpc1769)
+* For issues relating to the [SD card](https://nuttx.yahoogroups.narkive.com/1785ROTY/mount-mount-failed-19-on-lpc1769) and [here](https://forum.developer.sony.com/topic/101/camera-app-cannot-detect-sd-card)
 
