@@ -436,5 +436,16 @@ nsh> gpio -h
 * More information is found [here](https://developer.sony.com/develop/spresense/docs/sdk_developer_guide_en.html#_gpiopin_specification)
 * Programming of [GPIO Pins](https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_programming)
 
+## 2.15 Power Management IC (PMIC)
+## 2.16 USB Mass Storage Class (USB-MSC)
+* Usage of `feature/usbmsc` config and the SD card is connected to the Host PC with,
+```rb
+nsh> msconn
+```  
+
 # 3. Programming
 * Information related to programming using [SDK](https://developer.sony.com/develop/spresense/developer-tools/api-reference/api-references-spresense-sdk/index.html)
+* Required configurations,
+```rb
+$ tools/config.py feature/gpiotool feature/usbmsc device/sdcard
+```  
