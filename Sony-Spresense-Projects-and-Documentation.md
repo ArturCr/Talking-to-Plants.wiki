@@ -409,3 +409,28 @@ Application Configuration -> System Libraries and NSH Add-Ons
 * GPIO interrupt can be set using the `cxd56_gpioint_config` command and utilises the SD Host Controller.
 * For issues relating to the [SD card](https://nuttx.yahoogroups.narkive.com/1785ROTY/mount-mount-failed-19-on-lpc1769) and [here](https://forum.developer.sony.com/topic/101/camera-app-cannot-detect-sd-card)
 
+## 2.12 Host Interface
+* Usage of `hostif_i2c` and `hostif_spi` examples
+* Detailed explanations are available at [1](https://developer.sony.com/develop/spresense/docs/sdk_tutorials_en.html#_explanation_of_example_code) and [2](https://developer.sony.com/develop/spresense/docs/sdk_developer_guide_en.html#_hostif)
+
+## 2.13 Firmware Update
+* Usage of `examples/fwupdate` to develop firmware updates using the `package.sh` script.
+* Files that may be updated include `nuttx.spk`, `loader.espk` and `gnssfw.espk` or by creating a single `nuttx.spk` package.
+> **_NOTE:_** `package.bin` may be transfered over WiFi or LTE to the SPI-Flash or SD-card storage.
+
+## 2.14 GPIO Utility Tool
+* Usage of `feature/gpiotool`
+* May be checked using the following command,
+```rb
+nsh> gpio -h
+```
+
+| Command      | Description               |
+|:------------:|:-------------------------:|
+| gpio stat    | Pin status                |
+| gpio conf    | Configure pin settings    |
+| gpio read    | Read value                |
+| gpio write   | Write value               |
+
+
+* More information is found [here](https://developer.sony.com/develop/spresense/docs/sdk_developer_guide_en.html#_gpiopin_specification)
