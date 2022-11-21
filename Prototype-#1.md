@@ -1,4 +1,4 @@
-> ## Device and subsystem breakdown
+## Device and subsystem breakdown
 
 ![image](https://user-images.githubusercontent.com/35133970/200349626-2a61bbe0-628b-4565-8291-fae1c4f4f093.png)
 1. OV1267
@@ -53,15 +53,28 @@ All 5 ESP's have been bootloaded and have a limited version of Painlessmesh runn
 ## Tasks breakdown to achieve prototype one
 
 ### A
+
+
 ### B
 
 Interface USB camera to Raspberry pi and get data out
 > Output camera output as an image (.JPEG/.PNG/...) in a known location (All Content in a known folder)
 > > Conver image to binary data file [compression is being addressed by .JPEG]
+* goal: Take an image with the camera and make it into a file that can be opened in binary format.
 
 Send and receive data UART between Raspberry pi and ESP32
+* goal: Download a royalty-free image and using the UART library reconstruct the data on your computer screen
+
+* goal: Make a backup on the raspberry pi and a guide on the wiki for the next time it is needed
 
 ### C
-### D
 
+
+### D 
+With Spresense Arduino get:
+> Real-time by syncing with GPS Clock
+> GPS location
+> Read & Write to SD
+* goal: Write a script that gives the current time when 't' is typed in the console, GPS ... 'g', read from SD ... 'r %location%', 
+Write to SD ... 'w %location%'; !!!Only allow valid memory requests, The system must not crash errors must be raised for any input, also display an error is the GPS data is not yet valid!!! (you might want to make use the the LEDs for debugging)
 
