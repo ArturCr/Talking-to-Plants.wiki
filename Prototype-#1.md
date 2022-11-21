@@ -53,7 +53,7 @@ All 5 ESP's have been bootloaded and have a limited version of Painlessmesh runn
 # Tasks breakdown to achieve prototype one
 
 ## A
-### 1. 3D print camera mount with the aim:
+### 1. 3D print camera mount with the aim: [Free]
 > Protect it doing transport  
 > Make the camera stand-alone and not move relative to the world (ideally with areas for screws)  
 > Make the camera angle adjustable make it adjustable relative to the mount
@@ -96,7 +96,7 @@ Produce physical LED Housing
 > Code and configure a version of the painless mesh that communicates to specific nodes (not broadcast)
 > * Goal: Chain message data from Node A->B->C and get the data out at C. On command at A node B will follow and node C will invert the LED state from B
 
-> ### 3. Get a list of all nodes in a mesh
+> ### 3. Get a list of all nodes in a mesh [Free once task 2 is completed]
 > * Goal: Detect the introduction of a new node and a loss of a node (Gateway Rollcall simulation) {idealy find a way node A cannot see node C but account for it, mesh IDs might not be consistent in between session feel free to test this or/and use Mac addresses for ID}
 
 
