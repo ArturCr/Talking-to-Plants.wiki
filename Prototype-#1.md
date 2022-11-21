@@ -1,4 +1,4 @@
-## Device and subsystem breakdown
+# Device and subsystem breakdown
 
 ![image](https://user-images.githubusercontent.com/35133970/200349626-2a61bbe0-628b-4565-8291-fae1c4f4f093.png)
 1. OV1267
@@ -9,7 +9,7 @@
 6. Sony Spresence
 7. Sony extension board
 
-### A.Image Capture
+## A.Image Capture
 A raspberry pi has been configured and the camera available has been installed. It currently only outputs the image locally (HDMI cable connected to raspberry pi and a display required).
 
 {place image example here...}
@@ -20,10 +20,10 @@ A raspberry pi has been configured and the camera available has been installed. 
 
 +LED work is required including ordering the missing components. [#61](https://github.com/ArturCr/Talking-to-Plants/issues/61)
 
-### B.Processing and compression
+## B.Processing and compression
 ...
 
-### C.IoT
+## C.IoT
 All 5 ESP's have been bootloaded and have a limited version of Painlessmesh running (Wifi_feather_mesh_v2).
 
 * Wifi_feather_mesh_v1 implemented an OTA(over-the-air firmware update script) but requires a button/switch to switch between update and running.
@@ -38,7 +38,7 @@ All 5 ESP's have been bootloaded and have a limited version of Painlessmesh runn
 
 
 
-### D. Spresense
+## D. Spresense
 * The board was bootloaded using Arduino SDK (requires download of Arduino IDE and these [steps](https://developer.sony.com/develop/spresense/docs/arduino_set_up_en.html#_installation_through_arduino_ide_board_manager))
 * Board connected through USB to a laptop. If the board does not show up as a PORT then check USB cable (the cable itself must be both a charging and a data cable)
 
@@ -50,31 +50,57 @@ All 5 ESP's have been bootloaded and have a limited version of Painlessmesh runn
 
 
 
-## Tasks breakdown to achieve prototype one
+# Tasks breakdown to achieve prototype one
 
-### A
+## A
+### 1. 3D print camera mount with the aim:
+> Protect it doing transport  
+> Make the camera stand-alone and not move relative to the world (ideally with areas for screws)  
+> Make the camera angle adjustable make it adjustable relative to the mount
+* Goal: Produce physical camera mount
 
+### 2. Simulate LED and possible LED configurations
+> Devise the led Testing Setup!  
+> Buy the selected LEDs, filters, Beamsplitters
+> > 3D print housing (for LED characterization {& if applicable for field tests})
+* Goal: Produce experimental setup explanation (including considerations of variable), Simulation results, Purchase approvals,
+Produce physical LED Housing
 
-### B
+### 3. lighting PCBs:
+> LED Driver [with the components in order 2 with consideration for the pico board]
+> LED Board 1  
+> Program the raspberry pi **pico** as a Sine wave generator (if applicable arbitrary wave generator) by the use of lookup tables {it might be best to compute the lookup tables on your computer and upload it to the pico}
+* Goal: Display LED light fluctuation and oscilloscope results for a 0.1 Hz wave
 
-Interface USB camera to Raspberry pi and get data out
+## B
+### 1. Interface USB camera to Raspberry pi and get data out
 > Output camera output as an image (.JPEG/.PNG/...) in a known location (All Content in a known folder)
 > > Conver image to binary data file [compression is being addressed by .JPEG]
-* goal: Take an image with the camera and make it into a file that can be opened in binary format.
+* Goal: Take an image with the camera and make it into a file that can be opened in binary format.
 
-Send and receive data UART between Raspberry pi and ESP32
-* goal: Download a royalty-free image and using the UART library reconstruct the data on your computer screen
+### 2. Send and receive data UART between Raspberry pi and ESP32
+* Goal: Download a royalty-free image and using the UART library reconstruct the data on your computer screen
 
-* goal: Make a backup on the raspberry pi and a guide on the wiki for the next time it is needed
+### 3. Backup
+* Goal: Make a backup on the raspberry pi and a guide on the wiki for the next time it is needed
 
-### C
+## C
+### 0. Soldering switches and new pigtails to the batteries {!?!?node board update considerations!?!?}
+
+> ### 1. Devise and test the max transfer speed test between 2 (ESP) nodes with painless mesh {use free domain text and measure data integrity and receiver}  
+> * Goal: Produce experimental setup explanation (including considerations of variable)
+
+> ### 2. Code and configure a version of the painless mesh that communicates to specific nodes (not broadcast)
+> * Goal: Chain message data from Node A->B->C and get the data out at C. On command at A node B will follow and node C will invert the LED state from B
+
+> ### 3. Get a list of all nodes in a mesh
+> * Goal: Detect the introduction of a new node and a loss of a node (Gateway Rollcall simulation) {idealy find a way node A cannot see node C but account for it, mesh IDs might not be consistent in between session feel free to test this or/and use Mac addresses for ID}
 
 
-### D 
-With Spresense Arduino get:
-> Real-time by syncing with GPS Clock
-> GPS location
-> Read & Write to SD
-* goal: Write a script that gives the current time when 't' is typed in the console, GPS ... 'g', read from SD ... 'r %location%', 
-Write to SD ... 'w %location%'; !!!Only allow valid memory requests, The system must not crash errors must be raised for any input, also display an error is the GPS data is not yet valid!!! (you might want to make use the the LEDs for debugging)
-
+## D 
+### 1. With Spresense Arduino get:
+> Real-time by syncing with GPS Clock  
+> GPS location  
+> Read & Write to SD  
+* Goal: Write a script that gives the current time when 't' is typed in the console, GPS ... 'g', read from SD ... 'r %location%', 
+Write to SD ... 'w %location%'; !!!Only allow valid memory requests, The system must not crash errors must be raised for any input, also display an error if the GPS data is not yet valid!!! {you might want to make use of the LEDs for debugging}
