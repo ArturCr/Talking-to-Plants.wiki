@@ -85,12 +85,15 @@ Produce physical LED Housing
 * Goal: Make a backup on the raspberry pi and a guide on the wiki for the next time it is needed
 
 ## C
-### 0. Soldering switches and new pigtails to the batteries {!?!?node board update considerations!?!?}
+### 0. Prepare Nodes  
+* Goal Soldering switches and new pigtails to the batteries {!?!?node board update considerations!?!?}
 
-> ### 1. Devise and test the max transfer speed test between 2 (ESP) nodes with painless mesh {use free domain text and measure data integrity and receiver}  
+> ### 1. Node transfer speed test  
+> Devise and test the max transfer speed test between 2 (ESP) nodes with painless mesh {use free domain text and measure data integrity and receiver}  
 > * Goal: Produce experimental setup explanation (including considerations of variable)
 
-> ### 2. Code and configure a version of the painless mesh that communicates to specific nodes (not broadcast)
+> ### 2. Node Chain message  
+> Code and configure a version of the painless mesh that communicates to specific nodes (not broadcast)
 > * Goal: Chain message data from Node A->B->C and get the data out at C. On command at A node B will follow and node C will invert the LED state from B
 
 > ### 3. Get a list of all nodes in a mesh
