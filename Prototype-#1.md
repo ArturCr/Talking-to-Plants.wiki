@@ -53,55 +53,62 @@ All 5 ESP's have been bootloaded and have a limited version of Painlessmesh runn
 # Tasks breakdown to achieve prototype one
 
 ## A
-### 1. 3D print camera mount with the aim: [Free]
+### A1. 3D print camera mount with the aim: [Free]
 > Protect it doing transport  
 > Make the camera stand-alone and not move relative to the world (ideally with areas for screws)  
 > Make the camera angle adjustable make it adjustable relative to the mount
 * Goal: Produce physical camera mount
 
-### 2. Simulate LED and possible LED configurations
+### A2. Simulate LED and possible LED configurations
 > Devise the led Testing Setup!  
 > Buy the selected LEDs, filters, Beamsplitters
 > > 3D print housing (for LED characterization {& if applicable for field tests})
 * Goal: Produce experimental setup explanation (including considerations of variable), Simulation results, Purchase approvals,
 Produce physical LED Housing
 
-### 3. lighting PCBs:
+### A3. lighting PCBs:
 > LED Driver [with the components in order 2 with consideration for the pico board]
 > LED Board 1  
 > Program the raspberry pi **pico** as a Sine wave generator (if applicable arbitrary wave generator) by the use of lookup tables {it might be best to compute the lookup tables on your computer and upload it to the pico}
 * Goal: Display LED light fluctuation and oscilloscope results for a 0.1 Hz wave
 
 ## B
-### 1. Interface USB camera to Raspberry pi and get data out
+### B1. Interface USB camera to Raspberry pi and get data out
 > Output camera output as an image (.JPEG/.PNG/...) in a known location (All Content in a known folder)
 > > Conver image to binary data file [compression is being addressed by .JPEG]
 * Goal: Take an image with the camera and make it into a file that can be opened in binary format.
 
-### 2. Send and receive data UART between Raspberry pi and ESP32
+### B2. Send and receive data UART between Raspberry pi and ESP32
 * Goal: Download a royalty-free image and using the UART library reconstruct the data on your computer screen
 
-### 3. Backup
+### B3. Backup [Free]
 * Goal: Make a backup on the raspberry pi and a guide on the wiki for the next time it is needed
 
 ## C
-### 0. Prepare Nodes  
+### C0. Prepare Nodes  
 * Goal Soldering switches and new pigtails to the batteries {!?!?node board update considerations!?!?}
 
-> ### 1. Node transfer speed test  
+> ### C1. Node transfer speed test  
 > Devise and test the max transfer speed test between 2 (ESP) nodes with painless mesh {use free domain text and measure data integrity and receiver}  
 > * Goal: Produce experimental setup explanation (including considerations of variable)
 
-> ### 2. Node Chain message  
+> ### C2. Node Chain message  
 > Code and configure a version of the painless mesh that communicates to specific nodes (not broadcast)
 > * Goal: Chain message data from Node A->B->C and get the data out at C. On command at A node B will follow and node C will invert the LED state from B
 
-> ### 3. Get a list of all nodes in a mesh [Free once task 2 is completed]
+> ### C3. Get a list of all nodes in a mesh [Free once task 2 is completed]
 > * Goal: Detect the introduction of a new node and a loss of a node (Gateway Rollcall simulation) {idealy find a way node A cannot see node C but account for it, mesh IDs might not be consistent in between session feel free to test this or/and use Mac addresses for ID}
+
+### C4.Node PCB to unlock ESP32 features
+> EEPROM for wires updates
+> Easy UART, SPI & GPIO board interface
+> Disable rectifier for faster charging
+> without affecting the wiki antenna and micro USB port
+> * Goal: Produce a board design that unlocks all these node features 
 
 
 ## D 
-### 1. With Spresense Arduino get:
+### D1. With Spresense Arduino get:
 > Real-time by syncing with GPS Clock  
 > GPS location  
 > Read & Write to SD  
