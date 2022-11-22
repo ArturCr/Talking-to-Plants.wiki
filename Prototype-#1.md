@@ -1,6 +1,6 @@
 # Device and subsystem breakdown
 
-![image](https://user-images.githubusercontent.com/35133970/200349626-2a61bbe0-628b-4565-8291-fae1c4f4f093.png)
+![image](https://user-images.githubusercontent.com/35133970/203316805-458b82de-15f6-4af9-9a91-ecf5786b956c.png)
 1. OV1267
 2. 150283DS73103 (LED)
 3. RP2040+DAC+opamp
