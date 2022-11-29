@@ -1,3 +1,10 @@
+# Schematic of LED PCB
+![image](https://user-images.githubusercontent.com/114815988/204572331-178182d1-355f-426e-9adb-9b2f52a8e14a.png)
+
+# LED PCB 2D layout and 3D layout view
+![image](https://user-images.githubusercontent.com/114815988/204572954-8ae50c9c-0930-452e-bb9e-442532d7da68.png)
+
+
 # PCB Fabrication Rules
 
 ![image](https://user-images.githubusercontent.com/114815988/201486064-1980a06f-4ba0-41a2-93a7-66d5e6dd5a93.png)
