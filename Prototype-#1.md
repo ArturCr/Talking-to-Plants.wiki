@@ -68,8 +68,11 @@ Produce physical LED Housing
 
 ### A3. lighting PCBs:
 > LED Driver [with the components in order 2 with consideration for the pico board]
+
 > LED Board 1  
+
 > Program the raspberry pi **pico** as a Sine wave generator (if applicable arbitrary wave generator) by the use of lookup tables {it might be best to compute the lookup tables on your computer and upload it to the pico}
+
 * Goal: Display LED light fluctuation and oscilloscope results for a 0.1 Hz wave
 
 ## B
