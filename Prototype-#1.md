@@ -132,4 +132,4 @@ Write to SD ... 'w %location%'; !!!Only allow valid memory requests, The system 
 
 lastest updates:
 D2,B4,A4
-otherwise, work towards presentation, with SAM
+otherwise, work towards presentation
