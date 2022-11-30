@@ -16,3 +16,24 @@ Date | 07/11/2022
 9 |  
 
 #4 already connected to 8 internally
+
+# System Parameters and Specific Values
+
+Parameter | Expected/Assumed Values | Measured Values
+-- | -- | --
+LED's | 1,3 or 4 blue light 450nm wavelength that evenly iluminate a section of the plant | -
+Complex Wave Actinic Light Excitation | minimum 2 frequency components, largest being 0.1HZ | - 
+Image Capture | 1/s, during peak on sinewave of the light | - 
+Full Image Resolution | 2 megapixels ? | - 
+Sony Spresense | RAM of 1.5 MB and Flash Memory of 8 MB to be assisted by 32 GB SD card | - 
+Operating Temperature Extension Board | -10 to 40 degrees Celsius | - 
+Image to be processed | size 10x10, on the section evenly illuminated by the LEDs | - 
+Compressed Image | to be sent within mesh network and to cloud – 10/100 GB of data | -
+Number of Images and Timing | Total 5 sets of 100 images, each set at a different frequency, over a 30min period | -
+LED Characterisation | Minimum 0.6 spatial uniformity | -
+Mesh Network of Five ESP32 |  max throughput speed of 2KB/s, operating distance within 1km | max throughput speed 10KB/s + max message size 6KB/s
+Wi-Fi Range | 40-50m
+GPS Accuracy | Within 5 meters | - 
+Power Consumption | 6.41 W (outdated value) | - 
+PCB's | For LED'S, Camera and ESP32
+Protection | electrical components housed in a Polycarbonate Enclosure with IP68 rating level if protection  
