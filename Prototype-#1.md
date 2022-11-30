@@ -75,6 +75,9 @@ Produce physical LED Housing
 
 * Goal: Display LED light fluctuation and oscilloscope results for a 0.1 Hz wave
 
+
+### A4. Get camera data to Spresence SD card
+
 ## B
 ### B1. Interface USB camera to Raspberry pi and get data out
 > Output camera output as an image (.JPEG/.PNG/...) in a known location (All Content in a known folder)
@@ -86,6 +89,8 @@ Produce physical LED Housing
 
 ### B3. Backup [Waiting on SD]
 * Goal: Make a backup on the raspberry pi and a guide on the wiki for the next time it is needed
+
+### B4. Identify what is required for starting work on image compression... start image compression work **preferable on Spresence**
 
 ## C
 ### C0. Prepare Nodes  
@@ -123,3 +128,8 @@ Write to SD ... 'w %location%'; !!!Only allow valid memory requests, The system 
 > Configure and enable the sim card to communicate with sora.com 
 > understand how to activate and the consequence of deactivating a card (based on the conclusion form above )
 * Goal send a "Hello World to Sora.com" (optional send a small data set to test the tools available to us on the sora.com portal)
+
+
+lastest updates:
+D2,B4,A4
+otherwise, work towards presentation, with SAM
