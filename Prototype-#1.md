@@ -114,6 +114,8 @@ Produce physical LED Housing
 > without affecting the wiki antenna and micro USB port
 > * Goal: Produce a board design that unlocks all these node features 
 
+### C5.Power measurement ESP32
+
 
 ## D 
 ### D1. With Spresense Arduino get:
@@ -131,5 +133,5 @@ Write to SD ... 'w %location%'; !!!Only allow valid memory requests, The system 
 
 
 lastest updates:
-D2,B4,A4
-otherwise, work towards presentation
+D2,B4,A4,C5
+otherwise, work toward the presentation
