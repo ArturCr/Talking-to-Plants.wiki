@@ -21,7 +21,7 @@ Date | 07/11/2022
 
 Parameter | Expected/Assumed Values | Measured Values
 -- | -- | --
-LED's | 1,3 or 4 blue light 450nm wavelength that evenly iluminate a section of the plant | -
+LED's number and intensity | 1,3 or 4 blue light 450nm wavelength that evenly iluminate a section of the plant | -
 Complex Wave Actinic Light Excitation | minimum 2 frequency components, largest being 0.1HZ | - 
 Image Capture | 1/s, during peak on sinewave of the light | - 
 Full Image Resolution | 2 megapixels ? | - 
