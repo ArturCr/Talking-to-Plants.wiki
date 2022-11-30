@@ -84,7 +84,7 @@ Produce physical LED Housing
 ### B2. Send and receive data UART between Raspberry pi and ESP32
 * Goal: Download a royalty-free image and using the UART library reconstruct the data on your computer screen
 
-### B3. Backup [Free]
+### B3. Backup [Waiting on SD]
 * Goal: Make a backup on the raspberry pi and a guide on the wiki for the next time it is needed
 
 ## C
@@ -117,3 +117,9 @@ Produce physical LED Housing
 > Read & Write to SD  
 * Goal: Write a script that gives the current time when 't' is typed in the console, GPS ... 'g', read from SD ... 'r %location%', 
 Write to SD ... 'w %location%'; !!!Only allow valid memory requests, The system must not crash errors must be raised for any input, also display an error if the GPS data is not yet valid!!! {you might want to make use of the LEDs for debugging}
+
+### D2. LTE-M 
+**!!!We pay per day so it might only be worth on Block 3 {requires the understanding of the consequence of deactivating the sim card}!!!**
+> Configure and enable the sim card to communicate with sora.com 
+> understand how to activate and the consequence of deactivating a card (based on the conclusion form above )
+* Goal send a "Hello World to Sora.com" (optional send a small data set to test the tools available to us on the sora.com portal)
