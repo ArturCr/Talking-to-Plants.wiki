@@ -9,6 +9,27 @@
 6. Sony Spresence
 7. Sony extension board
 
+# Presetation
+## Device #1
+1. An image is captured by the Raspberry pi using the USB camera with the code at [Talking-to-Plants/Raspberrypi_scripts/Capture.py](https://github.com/ArturCr/Talking-to-Plants/blob/main/Raspberrypi_scripts/Capture.py)
+2. The image gets compressed (for this prototype it gets cropped) [about 180kb to 3*3kb messages] {not done}
+3. This gets bit Streamed from the Raspberry pi to the ESP32 over UART {raspberry pi code} {code for SPI}
+4. This message gets Sent out through an intermediary esp32 node onto Device #2
+
+## Device #2
+1. connects to the mesh
+2. gets a list of all the members on the network
+3. receives the message from Device #1 
+4. Produces a reader of the cropped images on the computer
+
+## Device #3
+1. Provides a terminal through the computer that provides:
+> * Read / Write access to an SD card on the Presence
+> * Connects over GPS and outputs GPS data to the computer terminal
+
+
+
+# Key insights
 ## A.Image Capture
 A raspberry pi has been configured and the camera available has been installed. It currently only outputs the image locally (HDMI cable connected to raspberry pi and a display required).
 
