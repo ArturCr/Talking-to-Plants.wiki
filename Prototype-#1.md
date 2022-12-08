@@ -6,10 +6,10 @@
 3. RP2040+DAC+opamp
 4. Raspberry pi 3
 5. ESP32 
-6. Sony Spresence
+6. Sony Spresense
 7. Sony extension board
 
-# Presetation
+# Presentation
 ## Device #1
 1. An image is captured by the Raspberry pi using the USB camera with the code at [Talking-to-Plants/Raspberrypi_scripts/Capture.py](https://github.com/ArturCr/Talking-to-Plants/blob/main/Raspberrypi_scripts/Capture.py)
 2. The image gets compressed (for this prototype it gets cropped) [about 180kb to 3*3kb messages] {not done}
