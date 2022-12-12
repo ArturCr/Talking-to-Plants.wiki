@@ -1,13 +1,15 @@
-# Schematic of ESP PCB
+# ESP PCB
+Schematic:
 ![image](https://user-images.githubusercontent.com/114815988/207041770-768ab2e7-3019-4ceb-ac3f-c931df77c482.png)
 
-# LED PCB 3D layout view
+3D layout: 
 ![image](https://user-images.githubusercontent.com/114815988/207041919-2e7299d4-6dee-4df7-8be5-4d01a2f04b7d.png)
 
-# Schematic of LED PCB
+# LED PCB
+Schematic:
 ![image](https://user-images.githubusercontent.com/114815988/204572331-178182d1-355f-426e-9adb-9b2f52a8e14a.png)
 
-# LED PCB 3D layout view
+3D view:
 ![image](https://user-images.githubusercontent.com/114815988/204572954-8ae50c9c-0930-452e-bb9e-442532d7da68.png)
 
 
