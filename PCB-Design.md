@@ -42,6 +42,3 @@ If you need a stencil, ask when you submit your design
 
 
 ![image](https://user-images.githubusercontent.com/114815988/201486072-f748232d-97c1-496e-848b-e36019b23795.png)
-
-# Circuit Diagram
-# Mounting
