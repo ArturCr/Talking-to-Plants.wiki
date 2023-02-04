@@ -5,7 +5,7 @@
 ### [Openmv H7 R2](https://openmv.io/products/openmv-cam-h7-r2)
 ![image](https://user-images.githubusercontent.com/35133970/216777765-5eec0331-4481-47c5-b343-99df252d986f.png)
 To Write code to this camera use [OpenMV IDE v2.9.7](https://openmv.io/pages/download) and code in MicroPython [docs](https://docs.openmv.io/)
-This camera will be responsible for the initial segmentation of Leaf (preprocessing).
+This camera will be responsible for the initial segmentation of Leaf (preprocessing){Reference to code}.
 To isolate the fluorescence reaction the filter from the factory will need to be removed (["The standard lens that ships with your OpenMV Cam has a 650nm IR cut filter that blocks IR light"](https://openmv.io/collections/lenses/products/ir-lens)) and a new filter will be used {filter reference missing}
 The data then gets transmitted over SPI to the Spresence
 
@@ -33,6 +33,14 @@ Second iteration 3 LED ring:
 
 
 ## 3. LED Driver and Cam Trigger
+Schematic:
+
+![Schematic_LED Driver_2023-02-04](https://user-images.githubusercontent.com/35133970/216779939-ded4ca0e-fe27-43f5-8c1a-4bf86cc2194f.png)
+
+3D view:
+
+![LED_DRIVER_3D_model](https://user-images.githubusercontent.com/35133970/216779943-ce47960d-8723-4cdd-b1fc-1e55477a927b.PNG)
 
 
 ## 4. Spresence
+Moving files to the Spresence board will be done over SPI and will be initiated by the Spresence
