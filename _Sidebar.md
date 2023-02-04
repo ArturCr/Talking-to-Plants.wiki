@@ -10,7 +10,7 @@
 > * [D. Gateway](https://github.com/ArturCr/Talking-to-Plants/Gateway)
 > * [E. Cloud](https://github.com/ArturCr/Talking-to-Plants/Cloud)
 > * [F. Recovery](https://github.com/ArturCr/Talking-to-Plants/Recovery)
-> * [G. Power Management](https://github.com/ArturCr/Talking-to-Plants/Power Management)
+> * [G. Power Management](https://github.com/ArturCr/Talking-to-Plants/Power-Management)
 
 ### Others:
 > * [Plant Physiology](https://github.com/ArturCr/Talking-to-Plants/wiki/Plant-Physiology)
