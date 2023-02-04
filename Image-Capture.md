@@ -44,3 +44,4 @@ Schematic:
 
 ## 4. Spresence
 Moving files to the Spresence board will be done over SPI and will be initiated by the Spresence
+{Wiring diagram}
