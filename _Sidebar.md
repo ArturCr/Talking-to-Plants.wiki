@@ -19,6 +19,7 @@
 > * [Novelty](https://github.com/ArturCr/Talking-to-Plants/wiki/Novelty)
 > * [PCB Design](https://github.com/ArturCr/Talking-to-Plants/wiki/PCB-Design)
 > * [Software Flowcharts](https://github.com/ArturCr/Talking-to-Plants/wiki/Software-Flowcharts)
+> * [Sony Spresense Projects and Documentation](https://github.com/ArturCr/Talking-to-Plants/wiki/Sony-Spresense-(Linux))
 
 
 
@@ -26,7 +27,7 @@
 * [Image Processing and Signal Processing](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Processing-and-Signal-Processing)
 * [WSN Communication and Security](https://github.com/ArturCr/Talking-to-Plants/wiki/WSN-Communication-and-Security)
 * [GNSS](https://github.com/ArturCr/Talking-to-Plants/wiki/GNSS)
-* [Sony Spresense Projects and Documentation](https://github.com/ArturCr/Talking-to-Plants/wiki/Sony-Spresense-(Linux))
+
 
 ### Prototypes:
 > * [Prototype #1](https://github.com/ArturCr/Talking-to-Plants/wiki/Prototype-%231)
