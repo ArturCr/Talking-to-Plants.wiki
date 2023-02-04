@@ -5,6 +5,7 @@
 
 ### Subsystems:
 > * [A. Image Capture](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture)
+>> 1.[Camera](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture#1-camera) 2.[Led_Lights](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture#2-led-lights) 3.[Led_Driver](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture#3-led-driver-and-cam-trigger) 4.[Spresence](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture#4-spresence)
 > * [B. Processing and Compression](https://github.com/ArturCr/Talking-to-Plants/wiki/Processing-and-Compression)
 > * [C. IoT](https://github.com/ArturCr/Talking-to-Plants/wiki/IoT)
 > * [D. Gateway](https://github.com/ArturCr/Talking-to-Plants/wiki/Gateway)
