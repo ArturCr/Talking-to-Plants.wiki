@@ -22,7 +22,7 @@
 > * [Novelty](https://github.com/ArturCr/Talking-to-Plants/wiki/Novelty)
 > * [PCB Design](https://github.com/ArturCr/Talking-to-Plants/wiki/PCB-Design)
 > * [Software Flowcharts](https://github.com/ArturCr/Talking-to-Plants/wiki/Software-Flowcharts)
-> * [Sony Spresense Projects and Documentation](https://github.com/ArturCr/Talking-to-Plants/wiki/Sony-Spresense-(Linux))
+> * [Sony-Spresense-(Linux)](https://github.com/ArturCr/Talking-to-Plants/wiki/Sony-Spresense-(Linux))
 
 
 
