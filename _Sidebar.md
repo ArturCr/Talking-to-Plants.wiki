@@ -4,13 +4,13 @@
 * [Proposed System Architecture](https://github.com/ArturCr/Talking-to-Plants/wiki/Proposed-System-Architecture)
 
 ### Subsystems:
-> * [A. Image Capture](https://github.com/ArturCr/Talking-to-Plants/Image-Capture)
-> * [B. Processing and Compression](https://github.com/ArturCr/Talking-to-Plants/Processing-and-Compression)
-> * [C. IoT](https://github.com/ArturCr/Talking-to-Plants/IoT)
-> * [D. Gateway](https://github.com/ArturCr/Talking-to-Plants/Gateway)
-> * [E. Cloud](https://github.com/ArturCr/Talking-to-Plants/Cloud)
-> * [F. Recovery](https://github.com/ArturCr/Talking-to-Plants/Recovery)
-> * [G. Power Management](https://github.com/ArturCr/Talking-to-Plants/Power-Management)
+> * [A. Image Capture](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture)
+> * [B. Processing and Compression](https://github.com/ArturCr/Talking-to-Plants/wiki/Processing-and-Compression)
+> * [C. IoT](https://github.com/ArturCr/Talking-to-Plants/wiki/IoT)
+> * [D. Gateway](https://github.com/ArturCr/Talking-to-Plants/wiki/Gateway)
+> * [E. Cloud](https://github.com/ArturCr/Talking-to-Plants/wiki/Cloud)
+> * [F. Recovery](https://github.com/ArturCr/Talking-to-Plants/wiki/Recovery)
+> * [G. Power Management](https://github.com/ArturCr/Talking-to-Plants/wiki/Power-Management)
 
 ### Others:
 > * [Plant Physiology](https://github.com/ArturCr/Talking-to-Plants/wiki/Plant-Physiology)
