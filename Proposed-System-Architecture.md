@@ -1,11 +1,11 @@
 # Interfaces
 # System Diagram
-![image](https://user-images.githubusercontent.com/35133970/200351320-c3861b6f-dd03-404f-9a27-0e4f2b15498a.png)
+![image](https://user-images.githubusercontent.com/35133970/216774401-2ba758e5-5533-4852-a4e2-e17d91058ee5.png)
 
 
 Date | 07/11/2022
 -- | --
-1 | OV2311
+1 | OPENMV H7(Camera)
 2 | 150283DS73103 (LED)
 3 | RP2040+DAC+(amp?)
 4 | Sony Spresence + Extension board
