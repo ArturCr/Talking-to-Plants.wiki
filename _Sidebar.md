@@ -18,7 +18,6 @@
 > * [Software Flowcharts](https://github.com/ArturCr/Talking-to-Plants/wiki/Software-Flowcharts)
 
 
-* [Camera Module](https://github.com/ArturCr/Talking-to-Plants/wiki/Camera-Module)
 * [PCB Design](https://github.com/ArturCr/Talking-to-Plants/wiki/PCB-Design)
 * [Measurement Protocols](https://github.com/ArturCr/Talking-to-Plants/wiki/Measurement-Protocols)
 * [Image Processing and Signal Processing](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Processing-and-Signal-Processing)
