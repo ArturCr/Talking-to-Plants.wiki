@@ -17,7 +17,7 @@ Date | 07/11/2022
 
 #4 already connected to 8 internally
 
-# System Parameters and Specific Values
+# System Parameters and Specific Values [Might be outdated]
 
 Parameter | Expected/Assumed Values | Measured Values
 -- | -- | --
@@ -40,3 +40,13 @@ Protection | electrical components housed in a Polycarbonate Enclosure with IP68
 
 Most of the Expected Values are a result of the current research and in the end might not be relevant to the project.
 By progressing with building the sub-system, more values will be added, measured and clarified.
+
+
+# SubSystems:
+## A
+## B
+## C
+## D
+## E
+## F
+## G
