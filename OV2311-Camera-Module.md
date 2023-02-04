@@ -1,3 +1,6 @@
+
+![image](https://user-images.githubusercontent.com/35133970/216776226-7336a45b-0df0-4eb2-a0cf-d48a5adef60d.png)
+
 # Global Shutter Cameras
 ## 1. Overview
 * **First camera model in use "[Arducam 2MP OV2311 Global Shutter NoIR Mono Camera Module for Raspberry Pi](https://www.arducam.com/product/arducam-ov2311-mipi-2mp-mono-global-shutter-camera-module-for-raspberry-pi/)"** [here forth addressed as CAM1]
