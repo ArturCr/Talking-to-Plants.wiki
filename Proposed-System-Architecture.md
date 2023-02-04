@@ -43,10 +43,10 @@ By progressing with building the sub-system, more values will be added, measured
 
 
 # SubSystems:
-## A
-## B
-## C
-## D
-## E
-## F
-## G
+## A. Image capture
+## B. Processing and compression
+## C. IoT
+## D. Gateway
+## E. Cloud
+## F. Recovery
+## G. Power management
