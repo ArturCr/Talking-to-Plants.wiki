@@ -43,7 +43,7 @@ By progressing with building the sub-system, more values will be added, measured
 
 
 # SubSystems:
-## A. Image capture
+## [A. Image capture](https://github.com/ArturCr/Talking-to-Plants/wiki)
 ## B. Processing and compression
 ## C. IoT
 ## D. Gateway
