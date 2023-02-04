@@ -1,9 +1,9 @@
-Index:
+## Index:
 * [Welcome Page](https://github.com/ArturCr/Talking-to-Plants/wiki)
 * [Template***](https://github.com/ArturCr/Talking-to-Plants/wiki/Template-***)
 * [Proposed System Architecture](https://github.com/ArturCr/Talking-to-Plants/wiki/Proposed-System-Architecture)
 
-Subsystems:
+### Subsystems:
 > * [A. Image capture](https://github.com/ArturCr/Talking-to-Plants/wiki)
 > * [B. Processing and compression](https://github.com/ArturCr/Talking-to-Plants/wiki)
 > * [C. IoT](https://github.com/ArturCr/Talking-to-Plants/wiki)
@@ -12,7 +12,7 @@ Subsystems:
 > * [F. Recovery](https://github.com/ArturCr/Talking-to-Plants/wiki)
 > * [G. Power management](https://github.com/ArturCr/Talking-to-Plants/wiki)
 
-Others:
+### Others:
 > * [Plant Physiology](https://github.com/ArturCr/Talking-to-Plants/wiki/Plant-Physiology)
 > * [Novelty](https://github.com/ArturCr/Talking-to-Plants/wiki/Novelty)
 > * [Software Flowcharts](https://github.com/ArturCr/Talking-to-Plants/wiki/Software-Flowcharts)
@@ -26,6 +26,6 @@ Others:
 * [GNSS](https://github.com/ArturCr/Talking-to-Plants/wiki/GNSS)
 
 * [Sony Spresense Projects and Documentation](https://github.com/ArturCr/Talking-to-Plants/wiki/Sony-Spresense-Projects-and-Documentation)
-* Prototypes:
+### Prototypes:
 > * [Prototype #1](https://github.com/ArturCr/Talking-to-Plants/wiki/Prototype-%231)
 > * [Prototype #2](https://github.com/ArturCr/Talking-to-Plants/wiki/Prototype-%232)
