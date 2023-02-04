@@ -43,10 +43,10 @@ By progressing with building the sub-system, more values will be added, measured
 
 
 # SubSystems:
-## [A. Image capture](https://github.com/ArturCr/Talking-to-Plants/wiki)
-## B. Processing and compression
-## C. IoT
-## D. Gateway
-## E. Cloud
-## F. Recovery
-## G. Power management
+## [A. Image Capture](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture)
+## [B. Processing and Compression](https://github.com/ArturCr/Talking-to-Plants/wiki/Processing-and-Compression)
+## [C. IoT](https://github.com/ArturCr/Talking-to-Plants/wiki/IoT)
+## [D. Gateway](https://github.com/ArturCr/Talking-to-Plants/wiki/Gateway)
+## [E. Cloud](https://github.com/ArturCr/Talking-to-Plants/wiki/Cloud)
+## [F. Recovery](https://github.com/ArturCr/Talking-to-Plants/wiki/Recovery)
+## [G. Power Management](https://github.com/ArturCr/Talking-to-Plants/wiki/Power-Management)
