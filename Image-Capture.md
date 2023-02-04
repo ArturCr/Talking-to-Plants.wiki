@@ -7,9 +7,32 @@
 To Write code to this camera use [OpenMV IDE v2.9.7](https://openmv.io/pages/download) and code in MicroPython [docs](https://docs.openmv.io/)
 This camera will be responsible for the initial segmentation of Leaf (preprocessing).
 To isolate the fluorescence reaction the filter from the factory will need to be removed (["The standard lens that ships with your OpenMV Cam has a 650nm IR cut filter that blocks IR light"](https://openmv.io/collections/lenses/products/ir-lens)) and a new filter will be used {filter reference missing}
+The data then gets transmitted over SPI to the Spresence
 
 ## 2. LED Lights
+[150283DS73103](https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/150283DS73103?qs=GedFDFLaBXFC8uVfOF%252Bhgw%3D%3D)
+[Datasheet](https://www.mouser.co.uk/datasheet/2/445/150283DS73103-1838914.pdf)
+
+First PCB made for test:
+
+Schematic:
+
+![image](https://user-images.githubusercontent.com/114815988/204572331-178182d1-355f-426e-9adb-9b2f52a8e14a.png)
+
+3D view:
+
+![image](https://user-images.githubusercontent.com/114815988/204572954-8ae50c9c-0930-452e-bb9e-442532d7da68.png)
+
+
+Problems:
+* Inconsistent distances between LEDS during tests with multiple PCBS -> addressed by multi-LED designs with Simulation optimisation for even lighting {Link to lighting tests missing}
+* Any test with greater than 100mA of power lead to smoke/melted solder -> use Aluminum PCBs
+
+Second iteration 3 LED ring:
+...
+
 
 ## 3. LED Driver and Cam Trigger
+
 
 ## 4. Spresence
