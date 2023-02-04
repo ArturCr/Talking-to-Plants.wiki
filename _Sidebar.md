@@ -15,10 +15,11 @@
 ### Others:
 > * [Plant Physiology](https://github.com/ArturCr/Talking-to-Plants/wiki/Plant-Physiology)
 > * [Novelty](https://github.com/ArturCr/Talking-to-Plants/wiki/Novelty)
+> * [PCB Design](https://github.com/ArturCr/Talking-to-Plants/wiki/PCB-Design)
 > * [Software Flowcharts](https://github.com/ArturCr/Talking-to-Plants/wiki/Software-Flowcharts)
 
 
-* [PCB Design](https://github.com/ArturCr/Talking-to-Plants/wiki/PCB-Design)
+
 * [Measurement Protocols](https://github.com/ArturCr/Talking-to-Plants/wiki/Measurement-Protocols)
 * [Image Processing and Signal Processing](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Processing-and-Signal-Processing)
 * [WSN Communication and Security](https://github.com/ArturCr/Talking-to-Plants/wiki/WSN-Communication-and-Security)
