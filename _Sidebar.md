@@ -2,6 +2,7 @@ Index:
 * [Welcome Page](https://github.com/ArturCr/Talking-to-Plants/wiki)
 * [Template***](https://github.com/ArturCr/Talking-to-Plants/wiki/Template-***)
 * [Proposed System Architecture](https://github.com/ArturCr/Talking-to-Plants/wiki/Proposed-System-Architecture)
+
 Subsystems:
 > * [A. Image capture](https://github.com/ArturCr/Talking-to-Plants/wiki)
 > * [B. Processing and compression](https://github.com/ArturCr/Talking-to-Plants/wiki)
@@ -10,6 +11,7 @@ Subsystems:
 > * [E. Cloud](https://github.com/ArturCr/Talking-to-Plants/wiki)
 > * [F. Recovery](https://github.com/ArturCr/Talking-to-Plants/wiki)
 > * [G. Power management](https://github.com/ArturCr/Talking-to-Plants/wiki)
+
 Others:
 > * [Plant Physiology](https://github.com/ArturCr/Talking-to-Plants/wiki/Plant-Physiology)
 > * [Novelty](https://github.com/ArturCr/Talking-to-Plants/wiki/Novelty)
