@@ -8,3 +8,6 @@ Welcome to the Talking-to-Plants wiki!
 
 ### CAD of Device Vision
 ![image](https://user-images.githubusercontent.com/35133970/216773785-32decfb9-0d9c-430b-8b2f-67408b3db3a9.png)
+
+### Aims
+The aim of this project is to develop a compact, low-power,networked system with active sensors and image processing capability for the delivery of Sinusoidally ModulatedFluorescence Imaging, SMFI, of crops. This will allow for the non-invasive remote monitoring of plant health over long periods of time and geographically diverse areas, bringing Industry 4.0 and Internet of Things, IoT, techniques into the agricultural sector. The data collected can then be processed off-site where, if using sufficiently trained models, crop health can easily be assessed. Through delivery of this project,a better understanding of a crops response to droughtwill be achieved, due to the volumes of data collected, which will prove especially important in the face of climate change, hoping to combat issues such as food security.
