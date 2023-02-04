@@ -1,7 +1,15 @@
 Index:
 * [Welcome Page](https://github.com/ArturCr/Talking-to-Plants/wiki)
 * [Template***](https://github.com/ArturCr/Talking-to-Plants/wiki/Template-***)
-* [Proposed System Architecture](https://github.com/ArturCr/Talking-to-Plants/wiki/Proposed-System-Architecture)
+* [Proposed System Architecture](https://github.com/ArturCr/Talking-to-Plants/wiki/Proposed-System-Architecture):
+> * [A. Image capture](https://github.com/ArturCr/Talking-to-Plants/wiki)
+> * [B. Processing and compression](https://github.com/ArturCr/Talking-to-Plants/wiki)
+> * [C. IoT](https://github.com/ArturCr/Talking-to-Plants/wiki)
+> * [D. Gateway](https://github.com/ArturCr/Talking-to-Plants/wiki)
+> * [E. Cloud](https://github.com/ArturCr/Talking-to-Plants/wiki)
+> * [F. Recovery](https://github.com/ArturCr/Talking-to-Plants/wiki)
+> * [G. Power management](https://github.com/ArturCr/Talking-to-Plants/wiki)
+
 * [Software Flowcharts](https://github.com/ArturCr/Talking-to-Plants/wiki/Software-Flowcharts)
 * [Plant Physiology](https://github.com/ArturCr/Talking-to-Plants/wiki/Plant-Physiology)
 * [Camera Module](https://github.com/ArturCr/Talking-to-Plants/wiki/Camera-Module)
