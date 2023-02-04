@@ -15,4 +15,3 @@ Index:
 * Prototypes:
 > * [Prototype #1](https://github.com/ArturCr/Talking-to-Plants/wiki/Prototype-%231)
 > * [Prototype #2](https://github.com/ArturCr/Talking-to-Plants/wiki/Prototype-%232)
-* Guides:
