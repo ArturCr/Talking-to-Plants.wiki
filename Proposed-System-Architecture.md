@@ -7,7 +7,7 @@ Date | 07/11/2022
 -- | --
 1 | OPENMV H7 (Camera)
 2 | 150283DS73103 (LED)
-3 | RP2040+DAC+(amp?)
+3 | RP2040 + DAC + N-MOSFET
 4 | Sony Spresence + Extension board
 5 | ESP32
 6 | Sony Spresence + LTE-M module
