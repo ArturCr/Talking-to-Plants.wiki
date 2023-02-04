@@ -27,9 +27,7 @@
 
 
 * [Measurement Protocols](https://github.com/ArturCr/Talking-to-Plants/wiki/Measurement-Protocols)
-* [Image Processing and Signal Processing](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Processing-and-Signal-Processing)
 * [WSN Communication and Security](https://github.com/ArturCr/Talking-to-Plants/wiki/WSN-Communication-and-Security)
-* [GNSS](https://github.com/ArturCr/Talking-to-Plants/wiki/GNSS)
 
 
 ### Prototypes:
