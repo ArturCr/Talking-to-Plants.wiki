@@ -26,8 +26,8 @@
 * [Image Processing and Signal Processing](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Processing-and-Signal-Processing)
 * [WSN Communication and Security](https://github.com/ArturCr/Talking-to-Plants/wiki/WSN-Communication-and-Security)
 * [GNSS](https://github.com/ArturCr/Talking-to-Plants/wiki/GNSS)
+* [Sony Spresense Projects and Documentation](https://github.com/ArturCr/Talking-to-Plants/wiki/Sony-Spresense-(Linux))
 
-* [Sony Spresense Projects and Documentation](https://github.com/ArturCr/Talking-to-Plants/wiki/Sony-Spresense-Projects-and-Documentation)
 ### Prototypes:
 > * [Prototype #1](https://github.com/ArturCr/Talking-to-Plants/wiki/Prototype-%231)
 > * [Prototype #2](https://github.com/ArturCr/Talking-to-Plants/wiki/Prototype-%232)
