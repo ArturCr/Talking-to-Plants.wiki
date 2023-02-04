@@ -5,15 +5,15 @@
 
 Date | 07/11/2022
 -- | --
-1 | OPENMV H7(Camera)
+1 | OPENMV H7 (Camera)
 2 | 150283DS73103 (LED)
 3 | RP2040+DAC+(amp?)
 4 | Sony Spresence + Extension board
 5 | ESP32
 6 | Sony Spresence + LTE-M module
-7 (cloud) |  
-8 | Sony extension board
-9 |  
+7 (cloud) | [Provider unclear]
+8 | [Part of 4]
+9 | Battery + Power management system (battery charger + protection + Buck-Boost converter) 
 
 #4 already connected to 8 internally
 
