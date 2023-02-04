@@ -5,3 +5,6 @@ Welcome to the Talking-to-Plants wiki!
 
 ### Knowledge Base
 [One Drive References](https://livemanchesterac-my.sharepoint.com/personal/bruce_grieve_manchester_ac_uk/_layouts/15/onedrive.aspx?ga=1&id=%2Fpersonal%2Fbruce%5Fgrieve%5Fmanchester%5Fac%5Fuk%2FDocuments%2FMEng%5F2023%2FTeam%203)
+
+### CAD of Device Vision
+![image](https://user-images.githubusercontent.com/35133970/216773785-32decfb9-0d9c-430b-8b2f-67408b3db3a9.png)
