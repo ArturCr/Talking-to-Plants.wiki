@@ -36,9 +36,12 @@ Schematic:
 
 ![image](https://user-images.githubusercontent.com/114815988/207581573-f0694d3f-8ed6-4e06-9141-f46ee08aaa77.png)
 
-3D layout: 
+3D & 2D layout: 
 
-![image](https://user-images.githubusercontent.com/114815988/207581695-057e8cc5-e458-47f0-b165-019ee3737a84.png)
+![image](https://user-images.githubusercontent.com/114815988/217557383-a6dc6241-9a32-4f20-b3d1-613ec3dfb16f.png)
+
+![image](https://user-images.githubusercontent.com/114815988/217557279-bcd206ba-a08e-4e49-8b40-e199c4b2b83d.png)
+
 
 ## LED PCB
 Schematic:
