@@ -1,4 +1,7 @@
-# System Diagram
+# Resulting CAD
+... [Missing updated Image] ...
+
+# Communication Diagram
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/c1e5fc63-e461-4a3f-88cb-1e21c1d11830)
 
 ## Image Capture
@@ -33,4 +36,14 @@ Microcontrollers | Control LED Driver as well as Manipulate, store, and transfer
 
 ### PCBs
 ...
+
+## Power
+...
+
+## Gateway (Wi-Fi)
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/71ff3954-f624-430b-b9f7-6d3325e49f2e)
+...
+
+## Gateway (LTE-M)
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/99823bf6-f6fa-41dd-a102-042926fac794)
 
