@@ -3,7 +3,7 @@
 * [Template***](https://github.com/ArturCr/Talking-to-Plants/wiki/Template-***)
 * [Proposed System Architecture v1](https://github.com/ArturCr/Talking-to-Plants/wiki/Proposed-System-Architecture-V1)
 
-### Subsystems:
+### Subsystems V1:
 > * [A. Image Capture](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture)
 >> * [Camera](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture#1-camera) 
 >> * [Led_Lights](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture#2-led-lights) 
