@@ -1,4 +1,4 @@
-The system is powered by the RS PRO 3.7V Lithium-Ion 10.4 Ah rechargeable battery. With a total consumption of 9.014 Wh per day, the system can last for 6.27 days. Tables 1, 2 and 3 below show the power consumption of each component of the system that is using the battery.
+The system is powered by the RS PRO 3.7V Lithium-Ion 10.4 Ah rechargeable battery. With a total consumption of 9.014 Wh per day, the system can last for 6.27 days. Tables 1, 2 and 3 below show the consumptions of the components that are powered by the battery in the system: the STM32, ESP32, LEDs and LED driver.
 
 Table 1: STM32 and OpenMV Power Draw, 5V input
 States | Current Draw (A) | Expected Run Time | Overall power consumption per day (Wh)
