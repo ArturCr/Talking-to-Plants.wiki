@@ -32,7 +32,7 @@ Microcontrollers | Control LED Driver as well as Manipulate, store, and transfer
 | Subsystem Element | Requirements | More information
 | ---- | ---- | ---- |
 | ESP32 | mesh network capabilities | [Datasheet](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-huzzah32-esp32-feather.pdf)
-| Spresense | local data processing and GPS clock timing | [Datasheet](https://developer.sony.com/develop/spresense/specifications)
+| Spresense | local data processing and GPS clock timing | Main board + Extension board [Datasheet](https://developer.sony.com/develop/spresense/specifications)
 | Battery | ... | [Datasheet](https://docs.rs-online.com/c5ff/A700000008754101.pdf)
 
 ### PCBs
@@ -52,3 +52,17 @@ Microcontrollers | Control LED Driver as well as Manipulate, store, and transfer
 ## Gateway (LTE-M)
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/99823bf6-f6fa-41dd-a102-042926fac794) {low rez @Sam}
 
+| Subsystem Element | Requirements | More information
+| ---- | ---- | ---- |
+| ESP32 | mesh network capabilities & interface with WAP (wireless access point)| [Datasheet](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-huzzah32-esp32-feather.pdf)
+| Spresence | LTE-M capabilities | Main board + LTE extension board [Datasheet](https://developer.sony.com/develop/spresense/specifications)
+
+## misallies items
+
+| Subsystem Element | Requirements | More information
+| ---- | ---- | ---- |
+| Ethernet cable |
+| LTE-M card and plan |
+| Node box |
+| Gateway box |
+| Power supplies | 
