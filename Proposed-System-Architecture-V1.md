@@ -4,7 +4,7 @@
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/c30a1d57-587d-4ab0-946c-2953866b5449)
 
 
-Date | 07/11/2022
+Date | 09/06/2023
 -- | --
 1 | OPENMV H7 (Camera)
 2 | 150283DS73103 (LED)
