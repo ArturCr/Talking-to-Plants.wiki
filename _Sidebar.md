@@ -1,6 +1,5 @@
 ## Index:
 * [Welcome Page](https://github.com/ArturCr/Talking-to-Plants/wiki)
-* [Template for Weekly Delivered Work***](https://github.com/ArturCr/Talking-to-Plants/wiki/Template-***)
 * [Proposed System Architecture v1](https://github.com/ArturCr/Talking-to-Plants/wiki/Proposed-System-Architecture-V1)
 
 ### Work in Progress
