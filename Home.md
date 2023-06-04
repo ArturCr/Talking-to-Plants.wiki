@@ -11,3 +11,18 @@ Welcome to the Talking-to-Plants wiki!
 
 ### Aims
 The aim of this project is to develop a compact, low-power,networked system with active sensors and image processing capability for the delivery of Sinusoidally ModulatedFluorescence Imaging, SMFI, of crops. This will allow for the non-invasive remote monitoring of plant health over long periods of time and geographically diverse areas, bringing Industry 4.0 and Internet of Things, IoT, techniques into the agricultural sector. The data collected can then be processed off-site where, if using sufficiently trained models, crop health can easily be assessed. Through delivery of this project,a better understanding of a crops response to droughtwill be achieved, due to the volumes of data collected, which will prove especially important in the face of climate change, hoping to combat issues such as food security.
+
+### Objectives
+To achieve the stated aims, they must be further divided into constituent objectives showing the specific targets that should be met:
+1. Collection of a reference dataset
+2. Perform LED characterisation
+3. Simulations of various lighting setups
+4. Capture images with a global shutter camera
+5. Capture 3 sets of 100 images at different excitation frequencies
+6. Produce a network capable of transmitting images at speeds of greater than 5 kB/s
+7. Network than can support up to 50 nodes
+8. On node compression and processing of images to isolate key contents
+9. Send images to website using a method that is widely available
+10. Battery life of 1 week minimum
+11. Analysis of the project with respect to commercial viability and market needs
+12. Excitation wave capable of having 2 frequency components
