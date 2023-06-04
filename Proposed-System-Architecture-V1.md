@@ -1,6 +1,7 @@
 # Interfaces
 # System Diagram
 ![image](https://user-images.githubusercontent.com/35133970/216774401-2ba758e5-5533-4852-a4e2-e17d91058ee5.png)
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/c30a1d57-587d-4ab0-946c-2953866b5449)
 
 
 Date | 07/11/2022
