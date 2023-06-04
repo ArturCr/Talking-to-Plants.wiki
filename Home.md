@@ -26,3 +26,80 @@ To achieve the stated aims, they must be further divided into constituent object
 10. Battery life of 1 week minimum
 11. Analysis of the project with respect to commercial viability and market needs
 12. Excitation wave capable of having 2 frequency components
+
+The following table shows which objectives have been fulfilled, partially fulfilled or not attempted.
+
+Objective | Fullfilled/ Partially Fulfilled/   Not attempted | What has been achieved?
+-- | -- | --
+1 |   |  
+2 |   |  
+3 |   |  
+4 |   |  
+5 |   |  
+6 |   |  
+7 |   |  
+8 |   |  
+9 |   |  
+10 |   |  
+11 |   |  
+12 |   |  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
