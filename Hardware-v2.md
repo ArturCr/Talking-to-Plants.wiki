@@ -15,7 +15,7 @@ Filter | 700 nm cut-off |  ... {@Flavia}
 LED Driver | Variable current supply | ...
 Microcontrollers | Control LED Driver as well as Manipulate, store, and transfer camera data | [Datasheet base](https://cdn.sparkfun.com/assets/a/3/f/d/9/OpenMV-H7_Datasheet.pdf)
 
-![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/0e7173b1-0844-4ea5-8d31-2c9dd883458e)
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/0e7173b1-0844-4ea5-8d31-2c9dd883458e) {low rez @Artur}
 
 ... diffuser ...
 
