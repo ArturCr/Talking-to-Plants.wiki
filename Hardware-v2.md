@@ -1,5 +1,5 @@
 # Communication Diagram
-![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/c1e5fc63-e461-4a3f-88cb-1e21c1d11830) {low rez @Sam}
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/c1e5fc63-e461-4a3f-88cb-1e21c1d11830) {low rez @Sam; also the battery interfaces to the node components through the motherboard so it would be nice to add a "battery" box in the diagram; rename "LEDs" to "Leds & diffuser" maybe add a separate box between LEDs and Plant}
 
 ## Complete node CAD
 ... [Missing updated Image] ...
@@ -11,7 +11,7 @@
 | ---- | ---- | ---- |
 Camera | Global Shutter Module |  [Datasheet sensor](https://cdn.shopify.com/s/files/1/0803/9211/files/MT9V034.PDF?16766726301665544870) \| [Datasheet lens](https://openmv.io/collections/lenses/products/ir-lens)
 LEDs | High Brightness Blue Light 450 nm | [Datasheet](https://www.mouser.co.uk/datasheet/2/445/150283DS73103-1838914.pdf)
-Filter | 700 nm cut-off |  ...
+Filter | 700 nm cut-off |  ... {@Flavia}
 LED Driver | Variable current supply | ...
 Microcontrollers | Control LED Driver as well as Manipulate, store, and transfer camera data | [Datasheet base](https://cdn.sparkfun.com/assets/a/3/f/d/9/OpenMV-H7_Datasheet.pdf)
 
