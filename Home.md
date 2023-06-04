@@ -14,7 +14,7 @@ The aim of this project is to develop a compact, low-power,networked system with
 
 ### Objectives
 To achieve the stated aims, they must be further divided into constituent objectives showing the specific targets that should be met:
-1. Collection of a reference dataset
+1. Collection of a reference dataset 
 2. Perform LED characterisation
 3. Simulations of various lighting setups
 4. Capture images with a global shutter camera
