@@ -41,6 +41,9 @@ Microcontrollers | Control LED Driver as well as Manipulate, store, and transfer
 
 ## Gateway (Wi-Fi)
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/71ff3954-f624-430b-b9f7-6d3325e49f2e) {low rez @Sam}
+
+| Subsystem Element | Requirements | More information
+| ---- | ---- | ---- |
 | ESP32 | mesh network capabilities & interface with WAP (wireless access point)| [Datasheet](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-huzzah32-esp32-feather.pdf)
 
 ### PCBs
