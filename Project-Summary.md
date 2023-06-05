@@ -15,7 +15,7 @@
 > > [Software] <br/>
 > > [Testing] <br/>
 
-> [Processing and Compression] <br/>
+> [Processing and Compression](https://github.com/ArturCr/Talking-to-Plants/wiki/Processing-and-Compression) <br/>
 > > [Software] <br/>
 
 > [Motherboard & Power Management] <br/>
