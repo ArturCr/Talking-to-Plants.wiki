@@ -21,4 +21,8 @@ To achieve transmission of large images through the entire network, the images h
 ### Generation of Message
 As the mesh network system & HTTP requests are limited to String messages, the image data packet has to be converted into String format, to preserve the data and avoid corruption of data, the image data is converted from Char values into a Hex String to be sent.
 
-###
+### Handling Information between the Mesh Network
+Callback functions from the Painless Mesh library was utilised to allow back-propagation of information from the website and image received status.
+
+### Support for multiple image capture
+Use of "utime.sleep()" function, this was deemed sufficient as the error introduced is insignificant with respect to the long exposure time of 0.15 seconds used for a single image capture.
