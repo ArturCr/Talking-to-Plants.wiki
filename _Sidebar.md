@@ -1,6 +1,7 @@
 ## Index:
 * [Welcome Page](https://github.com/ArturCr/Talking-to-Plants/wiki)
 * [Proposed System Architecture v1](https://github.com/ArturCr/Talking-to-Plants/wiki/Proposed-System-Architecture-V1)
+* [Project-Summary](https://github.com/ArturCr/Talking-to-Plants/wiki/Project-Summary)
 
 ### Work in Progress
 > * [Hardware-v2](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2)
