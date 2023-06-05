@@ -5,7 +5,7 @@ The location of this subsystem within the overall system is shown here:
 
 Subsystem   Related | Summary
 -- | --
-Objectives achieved/supported |  8
+Objectives (https://github.com/ArturCr/Talking-to-Plants/wiki) achieved/supported |  8
 Programming   Languages |  MicroPython [docs](https://docs.openmv.io/)
 Code References |   
 Frameworks/ Environments | [OpenMV IDE v2.9.7](https://openmv.io/pages/download)
