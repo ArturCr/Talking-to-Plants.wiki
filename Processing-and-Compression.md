@@ -9,7 +9,7 @@ Subsystem   Related | Summary
 Programming   Languages |  MicroPython [docs](https://docs.openmv.io/)
 Code References |   
 Frameworks/ Environments | [OpenMV IDE v2.9.7](https://openmv.io/pages/download)
-Hardware used | OpenMV H7 (on-board STM32H7 microcontroller)
+Hardware used | [OpenMV H7](https://openmv.io/products/openmv-cam-h7) (on-board STM32H7 microcontroller)
 Connections to other Subsystems | Transforms the data from the Image Capture Subsystem into a format that could be easily transmitted by the IoT Subsystem 
 
 
