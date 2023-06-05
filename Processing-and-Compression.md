@@ -35,11 +35,12 @@ The LoG segmentation algorithm (as implemented on the OpenMV Camera in MicroPyth
 
 2. Using Otsu’s Method to compute a threshold "O" for the LoG edge image and transforming the edge image into a binary image using threshold "O";
 
-![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/59ad22b8-a479-42fb-8d10-e929a8cbffbb)
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/3f7ab171-60f4-46b9-8d7f-097004b03b5b)
 
 3. Perform morphological operation such as dilation and erosion to refine the retained edges;
 
-![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/3f7ab171-60f4-46b9-8d7f-097004b03b5b)
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/f648373f-14be-4055-970c-e97d9f9e116f)
+
 
 
 3. Detecting zero-crossings (high edge pixels) in the binary image and using high edge pixels as a mask on the initial greyscale image;
