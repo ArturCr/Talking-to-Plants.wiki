@@ -39,3 +39,5 @@ The LoG segmentation algorithm (as implemented on the OpenMV Camera in MicroPyth
 8. Using the derived mask to eliminate redundant background data by applying it at every frame of the data cube;
 
 ## 2. Image Compression
+
+Image Compression has been developed but not integrated. Further information on this found here {reference}.
