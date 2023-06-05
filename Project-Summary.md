@@ -1,8 +1,8 @@
-[Motivations] <br/>
+[Introduction] <br/>
+> [Motivations] <br/>
+> [Aims and Objectives] <br/>
 
-[Aims and Objectives] <br/>
-
-[Literature Review] <br/>
+[Literature Review]<br/>
 > [SMFI] <br/>
 > [Technology in Agriculture] <br/>
 > [Existing Commercial SMFI-Based Devices] <br/>
@@ -31,7 +31,7 @@
 > [Housing] <br/>
 > [Overall System Testing] <br/>
 
-State of the project after 1 year of development (2023)
+[State of the project after 1 year of development (2023)]
 > [Achievements] <br/>
 > [Conclusions] <br/>
 > [Future Work](https://github.com/ArturCr/Talking-to-Plants/wiki/State-of-the-project-after-1-year-of-development-(2023)#future-work) <br/>
