@@ -10,4 +10,5 @@ The choice of components to achieve Wi-Fi capabilities within the system was the
 ### [ image of Spresense]
 The brains of each node should be able to have GPS capabilities for easy location of nodes, ability to have accurate clock timing for precise initialisation of image capture, and low power image processing capabilities for on-node battery operated processing. All this makes the new Sony Spresense the perfect candidate for this role.
 
-## 4. 
+## 4. Software Choices
+### [ Image of Software Flowchart ]
