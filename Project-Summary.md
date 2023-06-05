@@ -1,14 +1,37 @@
-Motivations
+[Motivations] <br/>
 
-Aims and Objectives
+[Aims and Objectives] <br/>
 
-Literature Review
-> SMFI
-> Technology in Agriculture
-> Existing Commercial SMFI Based Devices
+[Literature Review] <br/>
+> [SMFI] <br/>
+> [Technology in Agriculture] <br/>
+> [Existing Commercial SMFI-Based Devices] <br/>
 
-System Overview
+[System Overview v2] <br/>
 
-Technical Work
-> Image Capture
-> > Hardware
+[Technical Work] <br/>
+> [Image Capture] <br/>
+> > [Hardware] <br/>
+> > [Software] <br/>
+> > [Testing] <br/>
+> [Processing and Compression] <br/>
+> > [Software] <br/>
+> [Motherboard & Power Management] <br/>
+> > [Hardware] <br/>
+> [IoT] <br/>
+> > [Software] <br/>
+> > [Testing] <br/>
+> [Gateway] <br/>
+> > [Hardware] <br/>
+> > [Software] <br/>
+> > [Testing] <br/>
+> [Website] <br/>
+> > [Software] <br/>
+> > [Testing] <br/>
+> [Housing] <br/>
+> [Overall System Testing] <br/>
+
+State of the project after 1 year of development (2023)
+> [Achievements] <br/>
+> [Conclusions] <br/>
+> [Future Work] <br/>
