@@ -30,12 +30,15 @@ In the equation above x and y are the coordinates of the pixel in the image, σ 
 
 The LoG segmentation algorithm (as implemented on the OpenMV Camera in MicroPython) is integrated in the production code and has the following steps:
 1. Applying the 2D LoG filter to the first captured greyscale image and obtaining an edge image (apply morphological operations like dilation and erosion to refine the retained edges);
+
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/49e11b3e-9682-408b-9e2d-897836cd682c)
 
 2. Using Otsu’s Method to compute a threshold "O" for the LoG edge image and transforming the edge image into a binary image using threshold "O";
+
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/59ad22b8-a479-42fb-8d10-e929a8cbffbb)
 
 3. Perform morphological operation such as dilation and erosion to refine the retained edges;
+
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/3f7ab171-60f4-46b9-8d7f-097004b03b5b)
 
 
