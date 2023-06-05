@@ -45,6 +45,9 @@ The LoG segmentation algorithm (as implemented on the OpenMV Camera in MicroPyth
 
 3. Detecting zero-crossings (high edge pixels) in the binary image and using high edge pixels as a mask on the initial greyscale image;
 6. Using Otsu’s Method on the image from step 5 to compute a threshold T;
+
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/033d6866-e5af-4adf-89cb-191cc33403ef)
+
 7. Thresholding greyscale image from step 1 with T;
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/04795b9c-3ff1-464f-b559-51ae1caec482)
