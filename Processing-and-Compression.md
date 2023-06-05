@@ -10,7 +10,7 @@ Programming   Languages |  MicroPython [docs](https://docs.openmv.io/)
 Code References |   
 Frameworks/ Environments | [OpenMV IDE v2.9.7](https://openmv.io/pages/download)
 Hardware used | [OpenMV H7](https://openmv.io/products/openmv-cam-h7) (on-board [STM32H7](https://www.st.com/en/microcontrollers-microprocessors/stm32h7-series.html) microcontroller)
-Connections to other Subsystems | Segments the leaf data from the Image Capture Subsystem into a format that could be easily transmitted by the IoT Subsystem. Segmented leaf data ise sent to the IoT Subsystem through UART. 
+Connections to other Subsystems | Segments the leaf data from the Image Capture Subsystem into a format that could be easily transmitted by the IoT Subsystem. Segmented leaf data is sent to the IoT Subsystem through UART. 
 
 
 ## 1. Image Processing
