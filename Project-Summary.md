@@ -31,7 +31,7 @@
 > [Housing] <br/>
 > [Overall System Testing] <br/>
 
-[State of the project after 1 year of development (2023)]
-> [Achievements] <br/>
+[State of the project after 1 year of development (2023)](https://github.com/ArturCr/Talking-to-Plants/wiki/State-of-the-project-after-1-year-of-development-(2023))
+> [aims-and-objectives-completed-so-far](https://github.com/ArturCr/Talking-to-Plants/wiki/State-of-the-project-after-1-year-of-development-(2023)#aims-and-objectives-completed-so-far) <br/>
 > [System-capabilities](https://github.com/ArturCr/Talking-to-Plants/wiki/State-of-the-project-after-1-year-of-development-(2023)#system-capabilities) <br/>
 > [Future Work](https://github.com/ArturCr/Talking-to-Plants/wiki/State-of-the-project-after-1-year-of-development-(2023)#future-work) <br/>
