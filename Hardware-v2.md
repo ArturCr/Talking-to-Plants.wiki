@@ -57,7 +57,7 @@ Microcontrollers | Control LED Driver as well as Manipulate, store, and transfer
 | ESP32 | mesh network capabilities & interface with WAP (wireless access point)| [Datasheet](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-huzzah32-esp32-feather.pdf)
 | Spresence | LTE-M capabilities | Main board + LTE extension board [Datasheet](https://developer.sony.com/develop/spresense/specifications)
 
-## misallies items
+## Miscellaneous Items
 
 | Subsystem Element | Requirements | More information
 | ---- | ---- | ---- |
