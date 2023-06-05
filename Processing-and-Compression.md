@@ -26,7 +26,7 @@ The Laplacian filter is good at highlighting regions of rapid intensity change, 
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/adc98a68-9118-4651-815d-d8f10d1f57cb)
 
-In equation (2), x, y and σ have the same meaning as in equation (1).
+In the equation above x and y are the coordinates of the pixel in the image, σ stands for standard deviation of the Gaussian distribution and determines the degree of the smoothing.
 
 The LoG segmentation algorithm (as implemented on the OpenMV Camera in MicroPython) has the following steps:
 1. Applying the 2D LoG filter to the first captured (greyscale) image and obtaining an edge image;
