@@ -1,7 +1,7 @@
 # A. Image Processing and Compression
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/36fa403a-4536-48c6-ac71-683e7bd300a6)
 
- |  
+
 -- | --
 Goal of Subsystem |  
 Objectives achieved through the Subsystem |  
