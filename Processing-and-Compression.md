@@ -1,6 +1,14 @@
 # A. Image Processing and Compression
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/36fa403a-4536-48c6-ac71-683e7bd300a6)
 
+Goal of Subsystem |  
+-- | --
+Objectives achieved through the Subsystem |  
+Programming Languages |  
+Code References |  
+Hardware used |  
+
+
 ## 1. Image Processing
 ### [Openmv H7 R2](https://openmv.io/products/openmv-cam-h7-r2)
 ![image](https://user-images.githubusercontent.com/35133970/216777765-5eec0331-4481-47c5-b343-99df252d986f.png)
