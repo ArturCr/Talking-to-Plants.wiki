@@ -2,10 +2,10 @@
 > [Motivations] <br/>
 > [Aims and Objectives] <br/>
 
-[Literature Review]<br/>
-> [SMFI] <br/>
-> [Technology in Agriculture] <br/>
-> [Existing Commercial SMFI-Based Devices] <br/>
+[Literature Review](https://github.com/ArturCr/Talking-to-Plants/wiki/Literature-Review#literature-review) <br/>
+> [SMFI](https://github.com/ArturCr/Talking-to-Plants/wiki/Literature-Review#smfi) <br/>
+> [Technology in Agriculture](https://github.com/ArturCr/Talking-to-Plants/wiki/Literature-Review#use-of-technology-in-agriculture) <br/>
+> [Existing Commercial SMFI-Based Devices](https://github.com/ArturCr/Talking-to-Plants/wiki/Literature-Review#existing-commercial-smfi-based-devices) <br/>
 
 [System Overview v2] <br/>
 
