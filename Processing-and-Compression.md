@@ -8,4 +8,25 @@ To write code to this camera use [OpenMV IDE v2.9.7](https://openmv.io/pages/dow
 This camera is responsible for the initial segmentation of Leaf (preprocessing){Reference to code}.
 The data then gets transmitted over SPI to the Spresence
 
+
+A sample image contains areas of interest (which are used for analysis) and background sections which need to be removed before the fluorescnce rsponse to the sinusoidal can be extracted. The spectral signature can be extracted through averaging the reflectance of the area of interest at each band.
+
+A Laplacian of Gaussian (LoG) filter and Otsu Thresholds are employed to perform the segmentation. 
+
+A Laplacian filter is typically applied in combination with a Gaussian filter to smooth the input image, reducing the sensitivity of the Laplacian to noise. The Laplacian filter by itself is very good at highlighting regions of rapid intensity change, which makes it an obvious choice for edge detection applications.
+
+𝐿𝑜𝐺= −1𝜋𝜎4[1−𝑥2+𝑦22𝜎2]ⅇ−𝑥2+𝑦22𝜎2 (2)
+
+In equation (2), x, y and σ have the same meaning as in equation (1).
+
+The LoG segmentation algorithm (as implemented on the OpenMV Camera in MicroPython) has the following steps:
+1. Applying the 2D LoG filter to the first captured (greyscale) image and obtaining an edge image;
+2. Using Otsu’s Method to compute a threshold "O" for the LoG edge image;
+3. Transforming the edge image into a binary image using threshold "O";
+4. Detecting zero-crossings (high edge pixels) in the binary image;
+5. Using high edge pixels as a mask on the initial greyscale image;
+6. Using Otsu’s Method on the image from step 5 to compute a threshold T;
+7. Thresholding greyscale image from step 1 with T;
+8. Using the derived mask to eliminate redundant background data by applying it at every frame of the data cube;
+
 ## 2. Image Compression
