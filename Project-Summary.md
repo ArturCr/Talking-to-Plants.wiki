@@ -33,5 +33,5 @@
 
 [State of the project after 1 year of development (2023)]
 > [Achievements] <br/>
-> [Conclusions] <br/>
+> [System-capabilities](https://github.com/ArturCr/Talking-to-Plants/wiki/State-of-the-project-after-1-year-of-development-(2023)#system-capabilities) <br/>
 > [Future Work](https://github.com/ArturCr/Talking-to-Plants/wiki/State-of-the-project-after-1-year-of-development-(2023)#future-work) <br/>
