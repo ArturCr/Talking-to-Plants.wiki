@@ -3,7 +3,7 @@
 
 Subsystem   Related | Summary
 -- | --
-Objectives achieved through the   Subsystem |  
+Objectives achieved |  
 Programming   Languages |  
 Code References |  
 Hardware used |  
