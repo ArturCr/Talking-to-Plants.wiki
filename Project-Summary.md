@@ -11,24 +11,24 @@
 
 [Technical Work] <br/>
 > [Image Capture] <br/>
-> > [Hardware] <br/>
+> > [Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#image-capture) <br/>
 > > [Software] <br/>
 > > [Testing] <br/>
 > [Processing and Compression] <br/>
 > > [Software] <br/>
 > [Motherboard & Power Management] <br/>
-> > [Hardware] <br/>
+> > [Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#motherboard--power) <br/>
 > [IoT] <br/>
 > > [Software] <br/>
 > > [Testing] <br/>
 > [Gateway] <br/>
-> > [Hardware] <br/>
+> > [Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#gateway-wi-fi) <br/>
 > > [Software] <br/>
 > > [Testing] <br/>
 > [Website] <br/>
 > > [Software] <br/>
 > > [Testing] <br/>
-> [Housing] <br/>
+> [Housing](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#miscellaneous-items) <br/>
 > [Overall System Testing] <br/>
 
 [State of the project after 1 year of development (2023)](https://github.com/ArturCr/Talking-to-Plants/wiki/State-of-the-project-after-1-year-of-development-(2023))
