@@ -7,6 +7,7 @@ Objectives achieved |  
 Programming   Languages |  
 Code References |  
 Hardware used |  
+Connections to other Subsystems | 
 
 
 ## 1. Image Processing
