@@ -29,7 +29,7 @@ The Laplacian filter is good at highlighting regions of rapid intensity change, 
 In the equation above x and y are the coordinates of the pixel in the image, σ stands for standard deviation of the Gaussian distribution and determines the degree of the smoothing.
 
 The LoG segmentation algorithm (as implemented on the OpenMV Camera in MicroPython) is integrated in the production code and has the following steps:
-1. Applying the 2D LoG filter to the first captured greyscale image and obtaining an edge image (apply morphological operations like dilation and erosion to refine the retained edges);
+1. Applying the 2D LoG filter to the first captured greyscale image;
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/49e11b3e-9682-408b-9e2d-897836cd682c)
 
@@ -37,7 +37,7 @@ The LoG segmentation algorithm (as implemented on the OpenMV Camera in MicroPyth
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/3f7ab171-60f4-46b9-8d7f-097004b03b5b)
 
-3. Perform morphological operation such as dilation and erosion to refine the retained edges;
+3. Perform morphological operation such as dilation and erosion to refine the retained edges and obtaining an edge image;
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/f648373f-14be-4055-970c-e97d9f9e116f)
 
@@ -46,7 +46,13 @@ The LoG segmentation algorithm (as implemented on the OpenMV Camera in MicroPyth
 3. Detecting zero-crossings (high edge pixels) in the binary image and using high edge pixels as a mask on the initial greyscale image;
 6. Using Otsu’s Method on the image from step 5 to compute a threshold T;
 7. Thresholding greyscale image from step 1 with T;
+
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/04795b9c-3ff1-464f-b559-51ae1caec482)
+
 8. Using the derived mask to eliminate redundant background data by applying it at every frame of the data cube;
+
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/fc7daf06-f369-47f9-a8ae-fb336489c0c3)
+
 
 
 ## 2. Image Compression
