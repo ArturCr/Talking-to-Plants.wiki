@@ -15,7 +15,7 @@ A Laplacian of Gaussian (LoG) filter and Otsu Thresholds are employed to perform
 
 A Laplacian filter is typically applied in combination with a Gaussian filter to smooth the input image, reducing the sensitivity of the Laplacian to noise. The Laplacian filter by itself is very good at highlighting regions of rapid intensity change, which makes it an obvious choice for edge detection applications.
 
-𝐿𝑜𝐺= −1𝜋𝜎4[1−𝑥2+𝑦22𝜎2]ⅇ−𝑥2+𝑦22𝜎2 (2)
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/adc98a68-9118-4651-815d-d8f10d1f57cb)
 
 In equation (2), x, y and σ have the same meaning as in equation (1).
 
