@@ -26,3 +26,19 @@ Callback functions from the Painless Mesh library was utilised to allow back-pro
 
 ### Support for multiple image capture
 Use of "utime.sleep()" function, this was deemed sufficient as the error introduced is insignificant with respect to the long exposure time of 0.15 seconds used for a single image capture.
+
+## Redundancy considerations
+### Parity Bit
+![Picture 3](https://github.com/ArturCr/Talking-to-Plants/assets/60289997/4ec726fc-6e08-4d0d-8eec-9be373f95cd0)
+
+For UART, the use of an Even parity was done to account for bit flips within the UART transmission.
+
+### Cyclic Redundancy Check
+Cyclic Redundancy Check Code was generated based off the IEEE802.3 CRC32 standard, which is a 32 bit code generated for each data packet. 
+A lookup table was made to reduce the need for re-computation of the 32-bit value for each data packet. 
+
+### Network Throughput Capacity
+Tested to be able to do 43 kB/s with packet sizes of 6kB
+![Picture 4](https://github.com/ArturCr/Talking-to-Plants/assets/60289997/da12ea29-7899-4642-9dbc-bc66f6f73e62)
+
+### Distance Coverage
