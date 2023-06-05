@@ -9,7 +9,7 @@
 
 [System Overview v2] <br/>
 
-[Technical Work] <br/>
+Technical Work:
 > [Image Capture] <br/>
 > > [Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#image-capture) <br/>
 > > [Software] <br/>
