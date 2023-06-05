@@ -34,7 +34,7 @@
 > > [Software] <br/>
 > > [Testing] <br/>
 
-> [Housing](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#miscellaneous-items) <br/>
+> [Miscellaneous Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#miscellaneous-items) <br/>
 
 > [Overall System Testing] <br/>
 
