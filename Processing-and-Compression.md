@@ -1,13 +1,15 @@
 # A. Image Processing and Compression
+
+The location of this subsystem within the overall system is shown here:
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/36fa403a-4536-48c6-ac71-683e7bd300a6)
 
 Subsystem   Related | Summary
 -- | --
-Objectives achieved |  
+Objectives achieved/supported |  8
 Programming   Languages |  MicroPython
-Code References |  
+Code References |   
 Hardware used |  OpenMV H7 (STM32H7)
-Connections to other Subsystems | transform the data from the Image Capture Subsystem into a format that could be easily transmitted by the IoT Subsystem 
+Connections to other Subsystems | Transforms the data from the Image Capture Subsystem into a format that could be easily transmitted by the IoT Subsystem 
 
 
 ## 1. Image Processing
