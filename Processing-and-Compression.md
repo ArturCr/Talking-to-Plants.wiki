@@ -4,10 +4,10 @@
 Subsystem   Related | Summary
 -- | --
 Objectives achieved |  
-Programming   Languages |  
+Programming   Languages |  MicroPython
 Code References |  
-Hardware used |  
-Connections to other Subsystems | 
+Hardware used |  OpenMV H7 (STM32H7)
+Connections to other Subsystems | transform the data from the Image Capture Subsystem into a format that could be easily transmitted by the IoT Subsystem 
 
 
 ## 1. Image Processing
