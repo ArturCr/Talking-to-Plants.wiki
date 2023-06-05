@@ -12,3 +12,13 @@ The brains of each node should be able to have GPS capabilities for easy locatio
 
 ## 4. Software Choices
 ### [ Image of Software Flowchart ]
+Low power consumption is the essential within the system as it is battery operated and meant to be deployed on the field for extended periods of time.
+
+### Data Packet
+To achieve transmission of large images through the entire network, the images have to be split into multiple data packets due to the memory limitation of the hardware in the system.
+![Picture 1](https://github.com/ArturCr/Talking-to-Plants/assets/60289997/0a6ac0fd-0edc-4558-8d89-439cb3090f00)
+
+### Generation of Message
+As the mesh network system & HTTP requests are limited to String messages, the image data packet has to be converted into String format, to preserve the data and avoid corruption of data, the image data is converted from Char values into a Hex String to be sent.
+
+###
