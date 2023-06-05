@@ -18,6 +18,9 @@
 * Konica Minolta's SPAD-502PLUS measures chlorophyll content but cannot determine the cause of the problem.
 * Hansatech offers measurement systems for CEF and PAM, but existing devices lack IoT capabilities and analysis features.
 * Competitor devices identified for this project are handheld devices for in-field or lab-based applications.
+
+
 {Plant phisiology}
+
 {reports explaining phenomina}
 
