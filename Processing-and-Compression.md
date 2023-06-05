@@ -29,13 +29,17 @@ The Laplacian filter is good at highlighting regions of rapid intensity change, 
 In the equation above x and y are the coordinates of the pixel in the image, σ stands for standard deviation of the Gaussian distribution and determines the degree of the smoothing.
 
 The LoG segmentation algorithm (as implemented on the OpenMV Camera in MicroPython) is integrated in the production code and has the following steps:
-1. Applying the 2D LoG filter to the first captured greyscale image and obtaining an edge image (apply morphological operations like dilation and erosion);
-![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/6323100c-248f-4bc8-bae3-c66aaaf13639)
+1. Applying the 2D LoG filter to the first captured greyscale image and obtaining an edge image (apply morphological operations like dilation and erosion to refine the retained edges);
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/49e11b3e-9682-408b-9e2d-897836cd682c)
 
-2. Using Otsu’s Method to compute a threshold "O" for the LoG edge image;
-3. Transforming the edge image into a binary image using threshold "O";
-4. Detecting zero-crossings (high edge pixels) in the binary image;
-5. Using high edge pixels as a mask on the initial greyscale image;
+2. Using Otsu’s Method to compute a threshold "O" for the LoG edge image and transforming the edge image into a binary image using threshold "O";
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/59ad22b8-a479-42fb-8d10-e929a8cbffbb)
+
+3. Perform morphological operation such as dilation and erosion to refine the retained edges
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/a19e4ae0-9b31-45d1-9d1a-7d4fb3055fd1)
+
+
+3. Detecting zero-crossings (high edge pixels) in the binary image and using high edge pixels as a mask on the initial greyscale image;
 6. Using Otsu’s Method on the image from step 5 to compute a threshold T;
 7. Thresholding greyscale image from step 1 with T;
 8. Using the derived mask to eliminate redundant background data by applying it at every frame of the data cube;
