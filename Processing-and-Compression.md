@@ -18,11 +18,11 @@ Connections to other Subsystems | Segments the leaf data from the Image Capture 
 ![image](https://user-images.githubusercontent.com/35133970/216777765-5eec0331-4481-47c5-b343-99df252d986f.png)
 
 
-A sample image contains areas of interest (which are used for analysis) and background sections which need to be removed before the fluorescnce rsponse to the sinusoidal can be extracted. The spectral signature can be extracted through averaging the reflectance of the area of interest at each band.
+A sample image contains areas of interest (which are used for analysis) and background sections which need to be removed for reduction in image size, and increased throughputbefore. The background also needs to be removed so that the fluorescence response to the modulated LED light can be extracted. 
 
 A Laplacian of Gaussian (LoG) filter and Otsu Thresholds are employed to perform the segmentation. 
 
-A Laplacian filter is typically applied in combination with a Gaussian filter to smooth the input image, reducing the sensitivity of the Laplacian to noise. The Laplacian filter by itself is very good at highlighting regions of rapid intensity change, which makes it an obvious choice for edge detection applications.
+The Laplacian filter is good at highlighting regions of rapid intensity change, which makes it an obvious choice for edge detection applications. A Laplacian filter is typically applied in combination with a Gaussian filter to smooth the input image, reducing the sensitivity of the Laplacian to noise. 
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/adc98a68-9118-4651-815d-d8f10d1f57cb)
 
