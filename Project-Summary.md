@@ -1,6 +1,6 @@
-[Introduction] <br/>
-> [Motivations] <br/>
-> [Aims and Objectives] <br/>
+[Introduction](https://github.com/ArturCr/Talking-to-Plants/wiki/Introduction) <br/>
+> [Motivations](https://github.com/ArturCr/Talking-to-Plants/wiki/Introduction) <br/>
+> [Aims and Objectives](https://github.com/ArturCr/Talking-to-Plants/wiki/Introduction) <br/>
 
 [Literature Review](https://github.com/ArturCr/Talking-to-Plants/wiki/Literature-Review#literature-review) <br/>
 > [SMFI](https://github.com/ArturCr/Talking-to-Plants/wiki/Literature-Review#smfi) <br/>
