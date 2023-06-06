@@ -16,12 +16,23 @@ Connections to other Subsystems |Either receives data from, or sends headers to,
 # Software
 
 ## 1. Front-end
-### [AdminLTE Modular Design](https://openmv.io/products/openmv-cam-h7-r2)
-[image]
+### [AdminLTE Modular Design](https://adminlte.io/)
 
-In the equation above x and y are the coordinates of the pixel in the image, σ stands for standard deviation of the Gaussian distribution and determines the degree of the smoothing.
+The free bootstrap admin template provides various input and page designs, that have been used for this website. This inlcudes designs for sliders, drop-downs, buttons, and calendars, all used for query modification used within tables.
 
-The LoG segmentation algorithm (as implemented on the OpenMV Camera in MicroPython) is integrated in the [production code](https://github.com/ArturCr/Talking-to-Plants/blob/main/Open%20MV%20Camera/Production_CODE/code_integration12.py) and has the following steps:
+Firstly, there is a landing page explaining motivations of project. Following this, a log-in page is used to encrypt sensitive leaf image data. Past this, there are 4 separate pages:
+
+-Dashboard
+-View Team
+-Schedule Data Capture
+-Gallery
+
+#### Dashboard
+
+
+
+
+
 
 
 
