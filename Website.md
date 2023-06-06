@@ -30,6 +30,16 @@ Firstly, there is a landing page explaining motivations of project. Following th
 #### Dashboard
 Here, the user is given an overview of key image capture statistics. The key statistics shown include the number of planned transmissions for the day, (headers to be sent from the website to the IoT network), number of completed transmissions, and total number of leaf images stored in the gallery/ SQL database.
 
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/8952eaa4-dc8f-4bf0-b164-5586e7b0eada)
+
+
+#### View Team
+This just shows the team, and their images and E-mails.
+
+#### Schedule Data Capture
+Using a slider, 3 drop-down buttons, an interactive date-time calendar, and submission button, the user can submit the next header to be sent for future image transmissions. The slider allows the user to enter the number of images to capture, per time period. The 3 drop-down buttons allow the selection of these 3 time periods, between 1 and 10 seconds. The calendar allows for the selection of the date and time of the next run. This date-time is converted to a time difference for which the micro-controller will sleep, until its image run. On a separate tab, the pre-existing schedules are shown, and scheduled runs that have passed are highlighted in purple. 
+
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/11512745-32c3-4835-90ea-d16c3455f93d)
 
 
 
