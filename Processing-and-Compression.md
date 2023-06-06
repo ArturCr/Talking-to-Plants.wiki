@@ -57,4 +57,3 @@ The LoG segmentation algorithm (as implemented on the OpenMV Camera in MicroPyth
 
 ## 2. Image Compression
 
-Image Compression has been developed but not integrated. Further information on this found here {reference}.
