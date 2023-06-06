@@ -22,12 +22,12 @@ The free bootstrap admin template provides various input and page designs, that 
 
 Firstly, there is a landing page explaining motivations of project. Following this, a log-in page is used to encrypt sensitive leaf image data. Past this, there are 4 separate pages:
 
--Dashboard
--View Team
--Schedule Data Capture
--Gallery
+-Dashboard <br>
+-View Team <br>
+-Schedule Data Capture <br>
+-Gallery <br>
 
-#### Dashboard
+####  Dashboard
 
 
 
