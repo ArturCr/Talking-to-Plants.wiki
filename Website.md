@@ -15,7 +15,7 @@ Connections to other Subsystems |Either receives data from, or sends headers to,
 
 # Software
 
-## 1. Image Processing
+## 1. Front-end
 ### [Openmv H7 R2](https://openmv.io/products/openmv-cam-h7-r2)
 ![image](https://user-images.githubusercontent.com/35133970/216777765-5eec0331-4481-47c5-b343-99df252d986f.png)
 
@@ -57,4 +57,4 @@ The LoG segmentation algorithm (as implemented on the OpenMV Camera in MicroPyth
 
 
 
-## 2. Image Compression
+## 2. Back-end
