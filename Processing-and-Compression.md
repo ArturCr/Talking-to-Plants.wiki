@@ -7,7 +7,7 @@ Subsystem   Related | Summary
 -- | --
 [Objectives](https://github.com/ArturCr/Talking-to-Plants/wiki) achieved/supported |  8
 Programming   Languages |  MicroPython [docs](https://docs.openmv.io/)
-Code References |   
+Code References |   [Production code](https://github.com/ArturCr/Talking-to-Plants/blob/main/Open%20MV%20Camera/Production_CODE/code_integration12.py)
 Frameworks/ Environments | [OpenMV IDE v2.9.7](https://openmv.io/pages/download)
 Hardware used | [OpenMV H7](https://openmv.io/products/openmv-cam-h7) (on-board [STM32H7](https://www.st.com/en/microcontrollers-microprocessors/stm32h7-series.html) microcontroller)
 Connections to other Subsystems | Segments the leaf data from the Image Capture Subsystem into a format that could be easily transmitted by the IoT Subsystem. Segmented leaf data is sent to the IoT Subsystem through UART. 
@@ -28,7 +28,7 @@ The Laplacian filter is good at highlighting regions of rapid intensity change, 
 
 In the equation above x and y are the coordinates of the pixel in the image, σ stands for standard deviation of the Gaussian distribution and determines the degree of the smoothing.
 
-The LoG segmentation algorithm (as implemented on the OpenMV Camera in MicroPython) is integrated in the production code and has the following steps:
+The LoG segmentation algorithm (as implemented on the OpenMV Camera in MicroPython) is integrated in the [production code](https://github.com/ArturCr/Talking-to-Plants/blob/main/Open%20MV%20Camera/Production_CODE/code_integration12.py) and has the following steps:
 1. Applying the 2D LoG filter to the first captured greyscale image;
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/49e11b3e-9682-408b-9e2d-897836cd682c)
