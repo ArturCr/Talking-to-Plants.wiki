@@ -12,14 +12,18 @@ Code References | [Production code](https://github.com/ArturCr/Talking-to-Plants
 Frameworks/ Environments | [OpenMV IDE v2.9.7](https://openmv.io/pages/download)
 Hardware used | [OpenMV H7](https://openmv.io/products/openmv-cam-h7) ([STM32H7](https://www.st.com/en/microcontrollers-microprocessors/stm32h7-series.html) microcontroller, [global shutter camera module](https://openmv.io/products/global-shutter-camera-module), LED Driver, [150283DS73103](150283DS73103))
 Connections to other Subsystems | It captures and converts the plant’s low-level fluorescence emissions into a signal for further processing. Captured data is then handled by the Processing and Compression Subsystem and transmitted over the network for cloud storage. 
+Other components | Planar diffuser, [filter to isolate fluorescence signal from ambient light](https://www.chroma.com/products/parts/at690-50m)
 
 ## 1. Camera
 ### [Openmv H7 R2](https://openmv.io/products/openmv-cam-h7-r2)
 ![image](https://user-images.githubusercontent.com/35133970/216777765-5eec0331-4481-47c5-b343-99df252d986f.png)
 To Write code to this camera use [OpenMV IDE v2.9.7](https://openmv.io/pages/download) and code in MicroPython [docs](https://docs.openmv.io/)
-This camera will be responsible for the initial segmentation of Leaf (preprocessing){Reference to code}.
-To isolate the fluorescence reaction the filter from the factory will need to be removed (["The standard lens that ships with your OpenMV Cam has a 650nm IR cut filter that blocks IR light"](https://openmv.io/collections/lenses/products/ir-lens)) and a new filter will be used {filter reference missing}
-The data then gets transmitted over SPI to the Spresence
+This camera is responsible for capturing snapshots of the state of the leaf and controls the light pattern by varying voltage for the LED Driver. It gets images from the camera, transforms them for easy storage and transmission.
+
+To isolate the fluorescence reaction the filter from that comes with this module is removed (["The standard lens that ships with your OpenMV Cam has a 650nm IR cut filter that blocks IR light"](https://openmv.io/collections/lenses/products/ir-lens)) and a new filter is used {filter reference missing}
+
+Pictures of the pins in use below:
+{pictures}
 
 ## 2. LED Lights
 [150283DS73103](https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/150283DS73103?qs=GedFDFLaBXFC8uVfOF%252Bhgw%3D%3D)
