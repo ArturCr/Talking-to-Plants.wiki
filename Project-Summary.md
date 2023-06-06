@@ -25,7 +25,7 @@ Technical Work:
 > > [Software] <br/>
 > > [Testing] <br/>
 
-> [Gateway] <br/>
+> [Gateway](https://github.com/ArturCr/Talking-to-Plants/wiki/Gateway) <br/>
 > > [Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#gateway-wi-fi) <br/>
 > > [Software] <br/>
 > > [Testing] <br/>
