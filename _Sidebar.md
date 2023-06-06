@@ -6,8 +6,8 @@
 ### Work in Progress
 > * [Hardware-v2](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2)
 > * [Code-v2](https://github.com/ArturCr/Talking-to-Plants/wiki/Code-v2)
-
-
+> * [B. Processing and Compression](https://github.com/ArturCr/Talking-to-Plants/wiki/Processing-and-Compression)
+> * [C. IoT](https://github.com/ArturCr/Talking-to-Plants/wiki/IoT)
 
 ***
 
@@ -20,8 +20,8 @@
 >> * [Led_Lights](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture#2-led-lights) 
 >> * [Led_Driver](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture#3-led-driver-and-cam-trigger)
 >> * [Spresence](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture#4-spresence)
-> * [B. Processing and Compression](https://github.com/ArturCr/Talking-to-Plants/wiki/Processing-and-Compression)
-> * [C. IoT](https://github.com/ArturCr/Talking-to-Plants/wiki/IoT)
+> * 
+
 > * [D. Gateway](https://github.com/ArturCr/Talking-to-Plants/wiki/Gateway)
 > * [E. Cloud](https://github.com/ArturCr/Talking-to-Plants/wiki/Cloud)
 > * [F. Recovery](https://github.com/ArturCr/Talking-to-Plants/wiki/Recovery)
