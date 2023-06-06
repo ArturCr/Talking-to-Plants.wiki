@@ -1,6 +1,5 @@
 ## Index:
 * [Welcome Page](https://github.com/ArturCr/Talking-to-Plants/wiki)
-* [Proposed System Architecture v1](https://github.com/ArturCr/Talking-to-Plants/wiki/Proposed-System-Architecture-V1)
 * [Project-Summary](https://github.com/ArturCr/Talking-to-Plants/wiki/Project-Summary)
 
 ### Work in Progress
@@ -17,15 +16,12 @@
 ### Subsystems V1:
 > * [A. Image Capture](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture)
 > * [G. Power Management](https://github.com/ArturCr/Talking-to-Plants/wiki/Power-Management)
-
+> * [Proposed System Architecture v1](https://github.com/ArturCr/Talking-to-Plants/wiki/Proposed-System-Architecture-V1)
 ### Others:
 
 
 > * [PCB Design](https://github.com/ArturCr/Talking-to-Plants/wiki/PCB-Design)
 > * [Software Flowcharts](https://github.com/ArturCr/Talking-to-Plants/wiki/Software-Flowcharts)
-> * [Sony-Spresense-(Linux)](https://github.com/ArturCr/Talking-to-Plants/wiki/Sony-Spresense-(Linux))
-* [WSN Communication and Security](https://github.com/ArturCr/Talking-to-Plants/wiki/WSN-Communication-and-Security)
-
 
 ### Prototypes:
 > * [Prototype #1](https://github.com/ArturCr/Talking-to-Plants/wiki/Prototype-%231)
