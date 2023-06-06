@@ -7,7 +7,7 @@
 > [Technology in Agriculture](https://github.com/ArturCr/Talking-to-Plants/wiki/Literature-Review#use-of-technology-in-agriculture) <br/>
 > [Existing Commercial SMFI-Based Devices](https://github.com/ArturCr/Talking-to-Plants/wiki/Literature-Review#existing-commercial-smfi-based-devices) <br/>
 
-[System Overview v2] <br/>
+[System Overview](https://github.com/ArturCr/Talking-to-Plants/wiki/System-Overview#system-overview) <br/>
 
 Technical Work:
 > [Image Capture] <br/>
