@@ -14,19 +14,26 @@ Hardware used | [OpenMV H7](https://openmv.io/products/openmv-cam-h7) ([STM32H7]
 Connections to other Subsystems | It captures and converts the plant’s low-level fluorescence emissions into a signal for further processing. Captured data is then handled by the Processing and Compression Subsystem and transmitted over the network for cloud storage. 
 Other components | Planar diffuser, [filter to isolate fluorescence signal from ambient light](https://www.chroma.com/products/parts/at690-50m)
 
-## 1. Camera
-### [Openmv H7 R2](https://openmv.io/products/openmv-cam-h7-r2)
-![image](https://user-images.githubusercontent.com/35133970/216777765-5eec0331-4481-47c5-b343-99df252d986f.png)
-Code for this camera is developed in [OpenMV IDE v2.9.7](https://openmv.io/pages/download) and coded in MicroPython [docs](https://docs.openmv.io/)
+## 1. OpenMV H7
+### Hardware
 This camera is responsible for capturing snapshots of the state of the leaf and controls the light pattern by varying voltage for the LED Driver. It gets images from the camera, transforms them for easy storage and transmission.
+
+![image](https://user-images.githubusercontent.com/35133970/216777765-5eec0331-4481-47c5-b343-99df252d986f.png)
 
 To isolate the fluorescence reaction the filter that comes with this module is removed (["The standard lens that ships with your OpenMV Cam has a 650nm IR cut filter that blocks IR light"](https://openmv.io/collections/lenses/products/ir-lens)) and a new filter is used {filter reference missing}
 
 Pictures of the pins in use below:
 {pictures}
 
+### Software
+Code for [Openmv H7 R2](https://openmv.io/products/openmv-cam-h7-r2) camera is developed in [OpenMV IDE v2.9.7](https://openmv.io/pages/download) and coded in MicroPython [docs](https://docs.openmv.io/)
+
 ## 2. LED Lights
 [The LEDs(https://www.mouser.co.uk/datasheet/2/445/150283DS73103-1838914.pdf)
+
+A picture of the LED PCB is below: 
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/1f8167b6-389e-4c76-b14a-b762cd7c67cb)
+
 
 First PCB made for test:
 
