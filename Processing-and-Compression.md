@@ -62,6 +62,6 @@ Results from this segmentation technique can be seen below for basil and parsley
 ## 2. Image Compression
 
 Compression is crucial for this project to minimize bandwidth usage when sending information through the mesh network and to the cloud. Lossless compression is necessary for accurate analysis of measurement data. The OpenMV H7 board uses a JPEG circuit for lossy compression, but it's set to 100% compression ratio, meaning no compression is applied. 
-LZSS and DEFLATE algorithms are implemented in Micropython so that they can be integrated into the website and on-node: [Code for compression] (https://github.com/ArturCr/Talking-to-Plants/blob/main/Compression). DEFLATE has a higher compression ratio of up to 1032:1, but it's more computationally demanding and complex than LZSS, which achieves a 3:1 compression ratio. 
+LZSS and DEFLATE algorithms are implemented in Micropython so that they can be integrated into the website and on-node: [Code for compression](https://github.com/ArturCr/Talking-to-Plants/blob/main/Compression). DEFLATE has a higher compression ratio of up to 1032:1, but it's more computationally demanding and complex than LZSS, which achieves a 3:1 compression ratio. 
 
 The code will be integrated into the final device during future work.
