@@ -15,7 +15,7 @@ Connections to other Subsystems | Segments the leaf data from the Image Capture 
 
 ## Software
 
-#1. Image Processing
+# 1. Image Processing
 ### [Openmv H7 R2](https://openmv.io/products/openmv-cam-h7-r2)
 ![image](https://user-images.githubusercontent.com/35133970/216777765-5eec0331-4481-47c5-b343-99df252d986f.png)
 
