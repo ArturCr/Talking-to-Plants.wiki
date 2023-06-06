@@ -25,7 +25,6 @@ Microcontrollers | Control LED Driver as well as Manipulate, store, and transfer
 ...
 
 ### PCBs
-...
 ![Screenshot 2023-06-06 163853](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/79aaec85-782e-465b-8550-64ba2086e6e6)
 Link to the folder with the file: https://livemanchesterac-my.sharepoint.com/:f:/g/personal/bruce_grieve_manchester_ac_uk/EtO2HKqGODREn0TCzM4iLbABc0yiSV4-nw46-ebkyLBJdA?e=gtgN5L
 ![Screenshot 2023-06-06 165558](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/8893ef6b-a919-4391-bbd7-34d016d7d842)
@@ -43,7 +42,6 @@ Link to the folder with the file: https://livemanchesterac-my.sharepoint.com/:f:
 | Battery | ... | [Datasheet](https://docs.rs-online.com/c5ff/A700000008754101.pdf)
 
 ### PCBs
-...
 ![Screenshot 2023-06-06 164258](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/dee2afc3-a076-4f1e-adae-365266357967)
 Link to the folder with the files: https://livemanchesterac-my.sharepoint.com/:f:/g/personal/bruce_grieve_manchester_ac_uk/Er5J8AdlhN1OjsD6wZZKbZoBtvr_jvU5hIdf-4NMG4jSpw?e=4DMeh2
 
@@ -56,7 +54,6 @@ Link to the folder with the files: https://livemanchesterac-my.sharepoint.com/:f
 | ESP32 | mesh network capabilities & interface with WAP (wireless access point)| [Datasheet](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-huzzah32-esp32-feather.pdf)
 
 ### PCBs
-...
 ![Screenshot 2023-06-06 164625](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/7252e3bd-0611-4932-bbe3-6c9e9ffc6a8a)
 Link to the folder with the files: https://livemanchesterac-my.sharepoint.com/:f:/g/personal/bruce_grieve_manchester_ac_uk/EpBa4yYBcw9CgyU6qX11aogBjnMdwT3OcohyBjjSJQGl8Q?e=I2frU0
 
