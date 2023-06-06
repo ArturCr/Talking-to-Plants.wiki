@@ -30,7 +30,7 @@ Technical Work:
 > > [Software] <br/>
 > > [Testing] <br/>
 
-> [Website] <br/>
+> [Website](https://github.com/ArturCr/Talking-to-Plants/wiki/Website) <br/>
 > > [Software] <br/>
 > > [Testing] <br/>
 
