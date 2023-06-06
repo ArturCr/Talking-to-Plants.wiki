@@ -17,17 +17,16 @@ Other components | Planar diffuser, [filter to isolate fluorescence signal from 
 ## 1. Camera
 ### [Openmv H7 R2](https://openmv.io/products/openmv-cam-h7-r2)
 ![image](https://user-images.githubusercontent.com/35133970/216777765-5eec0331-4481-47c5-b343-99df252d986f.png)
-To Write code to this camera use [OpenMV IDE v2.9.7](https://openmv.io/pages/download) and code in MicroPython [docs](https://docs.openmv.io/)
+Code for this camera is developed in [OpenMV IDE v2.9.7](https://openmv.io/pages/download) and coded in MicroPython [docs](https://docs.openmv.io/)
 This camera is responsible for capturing snapshots of the state of the leaf and controls the light pattern by varying voltage for the LED Driver. It gets images from the camera, transforms them for easy storage and transmission.
 
-To isolate the fluorescence reaction the filter from that comes with this module is removed (["The standard lens that ships with your OpenMV Cam has a 650nm IR cut filter that blocks IR light"](https://openmv.io/collections/lenses/products/ir-lens)) and a new filter is used {filter reference missing}
+To isolate the fluorescence reaction the filter that comes with this module is removed (["The standard lens that ships with your OpenMV Cam has a 650nm IR cut filter that blocks IR light"](https://openmv.io/collections/lenses/products/ir-lens)) and a new filter is used {filter reference missing}
 
 Pictures of the pins in use below:
 {pictures}
 
 ## 2. LED Lights
-[150283DS73103](https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/150283DS73103?qs=GedFDFLaBXFC8uVfOF%252Bhgw%3D%3D)
-[Datasheet](https://www.mouser.co.uk/datasheet/2/445/150283DS73103-1838914.pdf)
+[The LEDs(https://www.mouser.co.uk/datasheet/2/445/150283DS73103-1838914.pdf)
 
 First PCB made for test:
 
