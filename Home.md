@@ -9,6 +9,12 @@ Welcome to the Talking-to-Plants wiki!
 ### CAD of Device Vision
 ![image](https://user-images.githubusercontent.com/35133970/216773785-32decfb9-0d9c-430b-8b2f-67408b3db3a9.png)
 
+### Project-Summary
+* [Project-Summary](https://github.com/ArturCr/Talking-to-Plants/wiki/Project-Summary)
+
+### Prototypes:
+> * [Prototype #1](https://github.com/ArturCr/Talking-to-Plants/wiki/Prototype-%231)
+> * [Prototype #2](https://github.com/ArturCr/Talking-to-Plants/wiki/Prototype-%232)
 
 
 
