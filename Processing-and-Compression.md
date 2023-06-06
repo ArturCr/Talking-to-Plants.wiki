@@ -45,11 +45,11 @@ The LoG segmentation algorithm (as implemented on the OpenMV Camera in MicroPyth
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/033d6866-e5af-4adf-89cb-191cc33403ef)
 
-7. Thresholding greyscale image from step 1 with T;
+5. Thresholding greyscale image from step 1 with T;
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/04795b9c-3ff1-464f-b559-51ae1caec482)
 
-8. Using the derived mask to eliminate redundant background data by applying it at every frame of the data cube;
+6. Using the derived mask to eliminate redundant background data by applying it at every frame of the data cube;
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/fc7daf06-f369-47f9-a8ae-fb336489c0c3)
 
