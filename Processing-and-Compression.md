@@ -56,7 +56,7 @@ The LoG segmentation algorithm (as implemented on the OpenMV Camera in MicroPyth
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/fc7daf06-f369-47f9-a8ae-fb336489c0c3)
 
-Results from these segmentation can be seen below for basil and parsley leaves:
+Results from this segmentation technique can be seen below for basil and parsley leaves:
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/5f28bb21-5e46-44a3-b83f-fd8a7d863316)
 
 ## 2. Image Compression
