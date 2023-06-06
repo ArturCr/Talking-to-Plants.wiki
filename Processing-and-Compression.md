@@ -6,6 +6,7 @@ The location of this subsystem within the overall system is shown here:
 Subsystem   Related | Summary
 -- | --
 [Objectives](https://github.com/ArturCr/Talking-to-Plants/wiki) achieved/supported |  8
+Software-based or Hardware-based |  8
 Programming   Languages | MicroPython [docs](https://docs.openmv.io/)
 Code References | [Production code](https://github.com/ArturCr/Talking-to-Plants/blob/main/Open%20MV%20Camera/Production_CODE/code_integration12.py)
 Frameworks/ Environments | [OpenMV IDE v2.9.7](https://openmv.io/pages/download)
