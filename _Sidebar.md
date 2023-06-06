@@ -22,10 +22,6 @@
 >> * [Spresence](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture#4-spresence)
 > * 
 
-> * [D. Gateway](https://github.com/ArturCr/Talking-to-Plants/wiki/Gateway)
-> * [E. Cloud](https://github.com/ArturCr/Talking-to-Plants/wiki/Cloud)
-> * [F. Recovery](https://github.com/ArturCr/Talking-to-Plants/wiki/Recovery)
->> * [GNSS](https://github.com/ArturCr/Talking-to-Plants/wiki/Recovery#gnss)
 > * [G. Power Management](https://github.com/ArturCr/Talking-to-Plants/wiki/Power-Management)
 
 ### Others:
