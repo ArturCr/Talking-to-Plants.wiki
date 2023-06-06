@@ -28,7 +28,7 @@ Firstly, there is a landing page explaining motivations of project. Following th
 -Gallery <br>
 
 #### Dashboard
-Here, the user is given an overview of key image capture statistics. The key statistics shown include the number of planned transmissions for the day, (headers to be sent from the website to the IoT network), number of completed transmissions, and total number of leaf images stored in the gallery/ SQL database.
+Here, the user is given an overview of key image capture statistics. The key statistics shown include the number of planned transmissions for the day, (headers to be sent from the website to the IoT network), number of completed transmissions, and total number of leaf images stored in the gallery/ SQL database. As well as this, there is a location-based weather widget, showing the pollutant density and air quality, as well as weather forecasts for the week. Finally, there is a carousel showing the last 5 captured images stored in the database 
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/8952eaa4-dc8f-4bf0-b164-5586e7b0eada)
 
@@ -42,12 +42,10 @@ Using a slider, 3 drop-down buttons, an interactive date-time calendar, and subm
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/11512745-32c3-4835-90ea-d16c3455f93d)
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/e7a70d6c-2701-4ba7-bd2b-d32f2ddf8f72)
 
+#### Gallery
+The user can access all stored leaf image captures, being able to filter results by minimum and maximum time periods, node number, and date. The results table can also be copied, exported to CSV and Excel. It should be noted that the image string is exported here, not the image itself; the user must run these base64 strings through a further program to re-obtain the images.
 
-
-
-
-
-
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/e256e9ee-39aa-406c-911b-6603d333f95f)
 
 
 ## 2. Back-end
