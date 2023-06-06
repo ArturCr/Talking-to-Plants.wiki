@@ -11,7 +11,7 @@ Programming   Languages | MicroPython [docs](https://docs.openmv.io/)
 Code References | [Production code](https://github.com/ArturCr/Talking-to-Plants/blob/main/Open%20MV%20Camera/Production_CODE/code_integration12.py)
 Frameworks/ Environments | [OpenMV IDE v2.9.7](https://openmv.io/pages/download)
 Hardware used | [OpenMV H7](https://openmv.io/products/openmv-cam-h7) ([STM32H7](https://www.st.com/en/microcontrollers-microprocessors/stm32h7-series.html) microcontroller, [global shutter camera module](https://openmv.io/products/global-shutter-camera-module), LED Driver, [150283DS73103](150283DS73103))
-Connections to other Subsystems | It captures and converts the plant’s low-level fluorescence emissions into a signal for further processing. Captured data is then handled by the Processing and Compression Subsystem, which is transmitted over the network for cloud storage. 
+Connections to other Subsystems | It captures and converts the plant’s low-level fluorescence emissions into a signal for further processing. Captured data is then handled by the Processing and Compression Subsystem and transmitted over the network for cloud storage. 
 
 ## 1. Camera
 ### [Openmv H7 R2](https://openmv.io/products/openmv-cam-h7-r2)
