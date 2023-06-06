@@ -18,7 +18,7 @@ Technical Work:
 > [Processing and Compression](https://github.com/ArturCr/Talking-to-Plants/wiki/Processing-and-Compression) <br/>
 > > [Software] <br/>
 
-> [Motherboard & Power Management] <br/>
+> [Motherboard & Power Management](https://github.com/ArturCr/Talking-to-Plants/wiki/Motherboard-&-Power-Management) <br/>
 > > [Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#motherboard--power) <br/>
 
 > [IoT](https://github.com/ArturCr/Talking-to-Plants/wiki/IoT) <br/>
