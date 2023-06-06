@@ -1,5 +1,17 @@
 # A. Image Capture
-![image](https://user-images.githubusercontent.com/35133970/216777550-3af74829-5b2b-4807-890f-962a0a79538a.png)
+The location of this subsystem within the overall system is shown here:
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/2d0c4523-ad88-42b6-937a-647e19f4b3b0)
+
+Subsystem   Related | Summary
+-- | --
+[Aims](https://github.com/ArturCr/Talking-to-Plants/wiki) achieved/supported |  Aim 1
+[Objectives](https://github.com/ArturCr/Talking-to-Plants/wiki) achieved/supported |  Objective 2, Objective 3, Objective 4, Objective 5
+Software-based or Hardware-based |  Software and Hardware
+Programming   Languages | MicroPython [docs](https://docs.openmv.io/)
+Code References | [Production code](https://github.com/ArturCr/Talking-to-Plants/blob/main/Open%20MV%20Camera/Production_CODE/code_integration12.py)
+Frameworks/ Environments | [OpenMV IDE v2.9.7](https://openmv.io/pages/download)
+Hardware used | [OpenMV H7](https://openmv.io/products/openmv-cam-h7) (on-board [STM32H7](https://www.st.com/en/microcontrollers-microprocessors/stm32h7-series.html) microcontroller)
+Connections to other Subsystems | Segments the leaf data from the Image Capture Subsystem into a format that could be easily transmitted by the IoT Subsystem. Segmented leaf data is sent to the IoT Subsystem through UART. 
 
 ## 1. Camera
 ### [Openmv H7 R2](https://openmv.io/products/openmv-cam-h7-r2)
