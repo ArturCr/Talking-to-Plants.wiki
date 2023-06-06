@@ -1,18 +1,17 @@
 # A. Image Processing and Compression
 
 The location of this subsystem within the overall system is shown here:
-![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/36fa403a-4536-48c6-ac71-683e7bd300a6)
+[image showing just cloud blue]
 
 Subsystem   Related | Summary
 -- | --
-[Objectives](https://github.com/ArturCr/Talking-to-Plants/wiki) achieved/supported |  8
+[Objectives](https://github.com/ArturCr/Talking-to-Plants/wiki) achieved/supported |  7 and 9
 Software-based or Hardware-based |  Software
-Programming   Languages | MicroPython [docs](https://docs.openmv.io/)
-Code References | [Production code](https://github.com/ArturCr/Talking-to-Plants/blob/main/Open%20MV%20Camera/Production_CODE/code_integration12.py)
-Frameworks/ Environments | [OpenMV IDE v2.9.7](https://openmv.io/pages/download)
-Hardware used | [OpenMV H7](https://openmv.io/products/openmv-cam-h7) (on-board [STM32H7](https://www.st.com/en/microcontrollers-microprocessors/stm32h7-series.html) microcontroller)
-Connections to other Subsystems | Segments the leaf data from the Image Capture Subsystem into a format that could be easily transmitted by the IoT Subsystem. Segmented leaf data is sent to the IoT Subsystem through UART. 
-
+Programming   Languages | HTML, PHP, JavaScript, CSS
+Code References | [Reference]
+Framework| Bootstrap 5, jQuery
+Hardware used | 
+Connections to other Subsystems |Either receives data from, or sends headers to, the IoT sub-system via the gateway node. This gateway uses Wi-Fi to communicate with the cloud, downloading/uploading data to a MySQL table as required. 
 
 # Software
 
