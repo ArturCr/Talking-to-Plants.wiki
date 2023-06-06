@@ -7,7 +7,7 @@ Subsystem   Related | Summary
 -- | --
 [Objectives](https://github.com/ArturCr/Talking-to-Plants/wiki) achieved/supported |  8
 Programming   Languages |  MicroPython [docs](https://docs.openmv.io/)
-Code References |   [Production code](https://github.com/ArturCr/Talking-to-Plants/blob/main/Open%20MV%20Camera/Production_CODE/code_integration12.py)
+Code References |  [Production code](https://github.com/ArturCr/Talking-to-Plants/blob/main/Open%20MV%20Camera/Production_CODE/code_integration12.py)
 Frameworks/ Environments | [OpenMV IDE v2.9.7](https://openmv.io/pages/download)
 Hardware used | [OpenMV H7](https://openmv.io/products/openmv-cam-h7) (on-board [STM32H7](https://www.st.com/en/microcontrollers-microprocessors/stm32h7-series.html) microcontroller)
 Connections to other Subsystems | Segments the leaf data from the Image Capture Subsystem into a format that could be easily transmitted by the IoT Subsystem. Segmented leaf data is sent to the IoT Subsystem through UART. 
