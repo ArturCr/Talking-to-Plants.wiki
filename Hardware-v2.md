@@ -28,6 +28,7 @@ Microcontrollers | Control LED Driver as well as Manipulate, store, and transfer
 ...
 
 
+
 ## Motherboard & Power
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/46651067/526ff505-0afd-4c9d-b4c9-bf9cf51700f6)
 
@@ -41,6 +42,7 @@ Microcontrollers | Control LED Driver as well as Manipulate, store, and transfer
 ...
 
 
+
 ## Gateway (Wi-Fi)
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/46651067/5b67d7c7-96b5-4b91-8ab1-c5722fef6048)
 
@@ -50,6 +52,9 @@ Microcontrollers | Control LED Driver as well as Manipulate, store, and transfer
 
 ### PCBs
 ...
+![Screenshot 2023-06-06 163853](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/79aaec85-782e-465b-8550-64ba2086e6e6)
+![Screenshot 2023-06-06 165558](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/8893ef6b-a919-4391-bbd7-34d016d7d842)
+
 
 ## Gateway (LTE-M)
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/46651067/a1e1379f-9786-43b2-9441-248a8e905ec1)
