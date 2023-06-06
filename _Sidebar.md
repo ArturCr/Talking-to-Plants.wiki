@@ -5,6 +5,7 @@
 ### Work in Progress
 > * [Hardware-v2](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2)
 > * [Code-v2](https://github.com/ArturCr/Talking-to-Plants/wiki/Code-v2)
+> * [A. Image Capture](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture)
 > * [B. Processing and Compression](https://github.com/ArturCr/Talking-to-Plants/wiki/Processing-and-Compression)
 > * [C. IoT](https://github.com/ArturCr/Talking-to-Plants/wiki/IoT)
 
@@ -14,8 +15,7 @@
 
 
 ### Subsystems V1:
-> * [A. Image Capture](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture)
-> * [G. Power Management](https://github.com/ArturCr/Talking-to-Plants/wiki/Power-Management)
+
 > * [Proposed System Architecture v1](https://github.com/ArturCr/Talking-to-Plants/wiki/Proposed-System-Architecture-V1)
 ### Others:
 
