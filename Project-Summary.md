@@ -21,7 +21,7 @@ Technical Work:
 > [Motherboard & Power Management] <br/>
 > > [Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#motherboard--power) <br/>
 
-> [IoT] <br/>
+> [IoT](https://github.com/ArturCr/Talking-to-Plants/wiki/IoT) <br/>
 > > [Software] <br/>
 > > [Testing] <br/>
 
