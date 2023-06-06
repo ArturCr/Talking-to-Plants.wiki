@@ -26,6 +26,8 @@ Microcontrollers | Control LED Driver as well as Manipulate, store, and transfer
 
 ### PCBs
 ...
+![Screenshot 2023-06-06 163853](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/79aaec85-782e-465b-8550-64ba2086e6e6)
+![Screenshot 2023-06-06 165558](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/8893ef6b-a919-4391-bbd7-34d016d7d842)
 
 
 
@@ -52,8 +54,6 @@ Microcontrollers | Control LED Driver as well as Manipulate, store, and transfer
 
 ### PCBs
 ...
-![Screenshot 2023-06-06 163853](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/79aaec85-782e-465b-8550-64ba2086e6e6)
-![Screenshot 2023-06-06 165558](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/8893ef6b-a919-4391-bbd7-34d016d7d842)
 
 
 ## Gateway (LTE-M)
