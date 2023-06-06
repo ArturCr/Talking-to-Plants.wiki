@@ -1,11 +1,13 @@
 # Communication Diagram
-![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/c1e5fc63-e461-4a3f-88cb-1e21c1d11830) {low rez @Sam; also the battery interfaces to the node components through the motherboard so it would be nice to add a "battery" box in the diagram; rename "LEDs" to "Leds & diffuser" maybe add a separate box between LEDs and Plant}
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/46651067/1cda758e-13b9-40d3-a53a-b3aabd337a4f)
+
+Also the battery interfaces to the node components through the motherboard so it would be nice to add a "battery" box in the diagram; rename "LEDs" to "Leds & diffuser" maybe add a separate box between LEDs and Plant}
 
 ## Complete node CAD
 ... [Missing updated Image] ...
 
 ## Image Capture
-![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/2e6f318c-21a7-45e3-832c-9fbbe159c48a) {low rez @Sam}
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/46651067/2c9c18a7-88a8-45c9-a347-dde8339495b2)
 
 | Subsystem Element | Requirements | More information
 | ---- | ---- | ---- |
@@ -27,7 +29,7 @@ Microcontrollers | Control LED Driver as well as Manipulate, store, and transfer
 
 
 ## Motherboard & Power
-![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/a6223094-003a-45c5-89c3-c8ebd0a898ea) {low rez @Sam}
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/46651067/526ff505-0afd-4c9d-b4c9-bf9cf51700f6)
 
 | Subsystem Element | Requirements | More information
 | ---- | ---- | ---- |
@@ -40,7 +42,7 @@ Microcontrollers | Control LED Driver as well as Manipulate, store, and transfer
 
 
 ## Gateway (Wi-Fi)
-![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/71ff3954-f624-430b-b9f7-6d3325e49f2e) {low rez @Sam}
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/46651067/5b67d7c7-96b5-4b91-8ab1-c5722fef6048)
 
 | Subsystem Element | Requirements | More information
 | ---- | ---- | ---- |
@@ -50,7 +52,7 @@ Microcontrollers | Control LED Driver as well as Manipulate, store, and transfer
 ...
 
 ## Gateway (LTE-M)
-![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/99823bf6-f6fa-41dd-a102-042926fac794) {low rez @Sam}
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/46651067/a1e1379f-9786-43b2-9441-248a8e905ec1)
 
 | Subsystem Element | Requirements | More information
 | ---- | ---- | ---- |
