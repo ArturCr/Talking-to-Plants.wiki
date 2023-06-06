@@ -27,7 +27,8 @@ Firstly, there is a landing page explaining motivations of project. Following th
 -Schedule Data Capture <br>
 -Gallery <br>
 
-####  Dashboard
+#### Dashboard
+Here, the user is given an overview of key image capture statistics. The key statistics shown include the number of planned transmissions for the day, (headers to be sent from the website to the IoT network), number of completed transmissions, and total number of leaf images stored in the gallery/ SQL database.
 
 
 
