@@ -22,9 +22,12 @@ diffuser | ... | ...
 ...
 
 ### PCBs
+#### LED PCB
 ![Screenshot 2023-06-06 163853](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/79aaec85-782e-465b-8550-64ba2086e6e6)
 
 Link to the folder with the file: [here](https://livemanchesterac-my.sharepoint.com/:f:/g/personal/bruce_grieve_manchester_ac_uk/EtO2HKqGODREn0TCzM4iLbABc0yiSV4-nw46-ebkyLBJdA?e=gtgN5L)
+
+#### LED Driver
 ![Screenshot 2023-06-06 165558](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/8893ef6b-a919-4391-bbd7-34d016d7d842)
 
 Link to the folder with the file: [here](https://livemanchesterac-my.sharepoint.com/:f:/g/personal/bruce_grieve_manchester_ac_uk/EtWchE1P0ppNtlr22cHRt8MBS4TcHyD--sO0b-AVSyIa6Q?e=w8GbTY)
