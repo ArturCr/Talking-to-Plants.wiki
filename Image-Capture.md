@@ -35,7 +35,7 @@ Code for [Openmv H7 R2](https://openmv.io/products/openmv-cam-h7-r2) camera is d
 
 A picture of the LED PCB is below:
 
-![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/1f8167b6-389e-4c76-b14a-b762cd7c67cb)
+![Screenshot 2023-06-06 164258](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/dee2afc3-a076-4f1e-adae-365266357967)
 
 Problems:
 * Inconsistent distances between LEDS during tests with multiple initial design PCBS (images below) -> addressed by multi-LED designs with Simulation optimisation for even lighting.
