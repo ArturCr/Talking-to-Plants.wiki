@@ -10,7 +10,7 @@
 [System Overview](https://github.com/ArturCr/Talking-to-Plants/wiki/System-Overview#system-overview) <br/>
 
 Technical Work:
-> [Image Capture] <br/>
+> [Image Capture](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture) <br/>
 > > [Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#image-capture) <br/>
 > > [Software] <br/>
 > > [Testing] <br/>
