@@ -12,7 +12,7 @@
 Technical Work:
 > [Image Capture](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture) <br/>
 > > [Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#image-capture) <br/>
-> > [Software] <br/>
+> > [Software](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture#software) <br/>
 > > [Testing] <br/>
 
 > [Processing and Compression](https://github.com/ArturCr/Talking-to-Plants/wiki/Processing-and-Compression) <br/>
