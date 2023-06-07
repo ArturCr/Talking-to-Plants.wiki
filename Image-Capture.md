@@ -76,3 +76,26 @@ Design of the LED Driver is shown below:
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/a083a353-6646-490b-89e5-e3256f828d22)
 
 A later version of this PCB can be found under hardware [here](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#led-driver)
+
+## Testing
+### LED Characterisation Tests
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/e9222c12-4157-4117-a936-b78208fd2fc5)
+
+LEDs Zemax OpticStudio simulations - Total Power
+
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/4aeb11ce-c64d-4832-8eec-e25037fe89bc)
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/6b165e01-bf1e-4f56-8674-42fa9384699a)
+
+Light meter tests: Illumination level (left) and PPFD (right)
+
+### Fluorescence Detection Tests
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/5009ba7a-86a2-4235-bbb3-11d58fc26bd3)
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/d5ff4af3-b1b4-4d81-9925-f9bc469f8d67)
+
+Tracking the brightest pixel against time
+
+### Diffuser Hotspots Tests
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/5b1656de-579c-4988-a63a-6c8fe64ac17d)
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/69b66571-480f-4723-817c-ff41e0171aae)
+
+Hotspot tests with (left) and without diffuser (right)
