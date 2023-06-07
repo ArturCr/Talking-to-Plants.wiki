@@ -25,13 +25,16 @@ To isolate the fluorescence reaction the filter that comes with this module is r
 Pictures of the pins in use below:
 {pictures}
 
+Camera communicates with the IoT subsystem - i.e. the ESP32 -  via UART.
+
 ### Software
 Code for [Openmv H7 R2](https://openmv.io/products/openmv-cam-h7-r2) camera is developed in [OpenMV IDE v2.9.7](https://openmv.io/pages/download) and coded in MicroPython [docs](https://docs.openmv.io/)
 
 ## 2. LED Lights
-[The LEDs(https://www.mouser.co.uk/datasheet/2/445/150283DS73103-1838914.pdf)
+[The LEDs](https://www.mouser.co.uk/datasheet/2/445/150283DS73103-1838914.pdf) have high brightness and emit blue light at 450 nm.
 
-A picture of the LED PCB is below: 
+A picture of the LED PCB is below:
+
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/1f8167b6-389e-4c76-b14a-b762cd7c67cb)
 
 
