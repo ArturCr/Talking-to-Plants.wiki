@@ -20,7 +20,7 @@ This camera is responsible for capturing snapshots of the state of the leaf and 
 
 ![image](https://user-images.githubusercontent.com/35133970/216777765-5eec0331-4481-47c5-b343-99df252d986f.png)
 
-To isolate the fluorescence reaction the filter that comes with this module is removed (["The standard lens that ships with your OpenMV Cam has a 650nm IR cut filter that blocks IR light"](https://openmv.io/collections/lenses/products/ir-lens)) and a new filter is used {filter reference missing}
+To isolate the fluorescence reaction the filter that comes with this module is removed (["The standard lens that ships with your OpenMV Cam has a 650nm IR cut filter that blocks IR light"](https://openmv.io/collections/lenses/products/ir-lens)) and a new [filter](https://www.chroma.com/products/parts/at690-50m) is used.
 
 Pictures of the pins in use below:
 {pictures}
