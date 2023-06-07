@@ -31,8 +31,8 @@ Technical Work:
 > > [Testing](https://github.com/ArturCr/Talking-to-Plants/wiki/Gateway#testing) <br/>
 
 > [Website](https://github.com/ArturCr/Talking-to-Plants/wiki/Website) <br/>
-> > [Software] <br/>
-> > [Testing] <br/>
+> > [Software](https://github.com/ArturCr/Talking-to-Plants/wiki/Website#software) <br/>
+> > [Testing] (backend and testing not finished)<br/>
 
 > [Miscellaneous Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#miscellaneous-items) <br/>
 
