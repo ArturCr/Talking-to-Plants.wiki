@@ -16,7 +16,7 @@ Technical Work:
 > > [Testing](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture#testing) (not finished)<br/>
 
 > [Processing and Compression](https://github.com/ArturCr/Talking-to-Plants/wiki/Processing-and-Compression) <br/>
-> > [Software] <br/>
+> > [Software](https://github.com/ArturCr/Talking-to-Plants/wiki/Processing-and-Compression#software) <br/>
 
 > [Motherboard & Power Management](https://github.com/ArturCr/Talking-to-Plants/wiki/Motherboard-&-Power-Management) <br/>
 > > [Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#motherboard--power) <br/>
