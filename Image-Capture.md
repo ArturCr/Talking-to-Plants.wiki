@@ -75,3 +75,4 @@ Design of the LED Driver is shown below:
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/a083a353-6646-490b-89e5-e3256f828d22)
 
+A later version of this PCB can be found under hardware [here](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#led-driver)
