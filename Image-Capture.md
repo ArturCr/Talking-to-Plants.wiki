@@ -55,5 +55,6 @@ A guide for running the simulations can be found here {reference}.
 SMFI technique requires variable current over time to sinusoidally modulate the LEDs. Design relies on the ADC found on the STM32H743VI (part of the camera module). The maximum current value delivered to the one LED is 33 mA.
 
 Design of the LED Driver is shown below:
+
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/a083a353-6646-490b-89e5-e3256f828d22)
 
