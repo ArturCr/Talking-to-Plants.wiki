@@ -33,6 +33,14 @@ Camera communicates with the IoT subsystem - i.e. the ESP32 -  via UART.
 ### Software
 Code for [Openmv H7 R2](https://openmv.io/products/openmv-cam-h7-r2) camera is developed in [OpenMV IDE v2.9.7](https://openmv.io/pages/download) and coded in MicroPython [docs](https://docs.openmv.io/)
 
+Data path for images in the system is shown below: 
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/e1e86e11-63ba-4598-999c-04df22d3c013)
+
+During the first clock cycles, the sinusoidal pattern used to oscillate the LEDs is calculated and moved into a lookup table in a Direct Memory Access (DMA) buffer, a section of memory that can swiftly interact with peripherals such as the LED Driver, with minimal or no CPU support.
+
+{code snippet}
+
+
 ## 2. LED Lights
 [The LEDs](https://www.mouser.co.uk/datasheet/2/445/150283DS73103-1838914.pdf) have high brightness and emit blue light at 450 nm.
 
@@ -52,7 +60,7 @@ A guide for running the simulations can be found here {reference}.
 
 ## 3. LED Driver
 
-SMFI technique requires variable current over time to sinusoidally modulate the LEDs. Design relies on the ADC found on the STM32H743VI (part of the camera module). The maximum current value delivered to the one LED is 33 mA.
+SMFI technique requires variable current over time to sinusoidally modulate the LEDs. The LED Driver receives the control signals from an external 12 bit-DAC on the camera module. The maximum current value delivered to the one LED is 33 mA.
 
 Design of the LED Driver is shown below:
 
