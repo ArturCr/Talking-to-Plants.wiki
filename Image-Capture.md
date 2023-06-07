@@ -46,18 +46,14 @@ Problems:
 
 * Any test with greater than 100mA power lead to smoke/melted solder -> use Aluminum PCBs
 
-*Diffuser can be bottom-lit or side-lit - the low light levels achieved by side-lighting with a linear array of LEDs had the team discard that option.
+* Diffuser can be bottom-lit or side-lit - the low light levels achieved by side-lighting with a linear array of LEDs had the team discard that option.
 
 A guide for running the simulations can be found here {reference}.
 
-## 3. LED Driver and Cam Trigger
+## 3. LED Driver
 
-Schematic:
+SMFI technique requires variable current over time to sinusoidally modulate the LEDs. Design relies on the ADC found on the STM32H743VI (part of the camera module). The maximum current value delivered to the one LED is 33 mA.
 
-![Schematic_LED Driver_2023-02-04](https://user-images.githubusercontent.com/35133970/216779939-ded4ca0e-fe27-43f5-8c1a-4bf86cc2194f.png)
-
-3D view:
-
-![LED_DRIVER_3D_model](https://user-images.githubusercontent.com/35133970/216779943-ce47960d-8723-4cdd-b1fc-1e55477a927b.PNG)
-
+Design of the LED Driver is shown below:
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/a083a353-6646-490b-89e5-e3256f828d22)
 
