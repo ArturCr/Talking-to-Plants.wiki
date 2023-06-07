@@ -40,14 +40,18 @@ A picture of the LED PCB is below:
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/fc1c16bf-1174-4f47-bf12-779c3e72eb87)
 
+
 Problems:
 * Inconsistent distances between LEDS during tests with multiple initial design PCBS (images below) -> addressed by multi-LED designs with Simulation optimisation for even lighting.
 
 * Any test with greater than 100mA power lead to smoke/melted solder -> use Aluminum PCBs
 
+*Diffuser can be bottom-lit or side-lit - the low light levels achieved by side-lighting with a linear array of LEDs had the team discard that option.
+
 A guide for running the simulations can be found here {reference}.
 
 ## 3. LED Driver and Cam Trigger
+
 Schematic:
 
 ![Schematic_LED Driver_2023-02-04](https://user-images.githubusercontent.com/35133970/216779939-ded4ca0e-fe27-43f5-8c1a-4bf86cc2194f.png)
