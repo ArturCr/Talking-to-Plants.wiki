@@ -10,3 +10,10 @@ However, the Sony Spresense has been substituted  with an ESP32 module to form c
 ## Software
 The code used can be found [here](https://github.com/ArturCr/Talking-to-Plants/tree/main/ESP32%20-%20Gateway)
 ![IMG_9987](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/bd689ff9-e7d0-459c-8a9e-55de556f0c1b)
+
+## Testing
+To test that this subsystem worked as intended, one key test was performed. Here, the ESP32 would be connected to a Wi-Fi network where it would then POST data to a database hosted locally. Each message sent by the ESP32 would contain two values: A key value, that was constant, and an integer, whose value was incremented for every message. This incrementing integer allowed for the confirmation of every received message, and its correct handling in the server-side. This ensured that no messages were missed; in the final system this loss leads directly to loss of image data.
+
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/d65c454c-eb72-48e9-a45d-daef873588bc)
+
+MySQL table showing snippet of data entries
