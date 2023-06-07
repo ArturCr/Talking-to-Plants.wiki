@@ -14,6 +14,7 @@ Hardware used | [OpenMV H7](https://openmv.io/products/openmv-cam-h7) ([STM32H7]
 Connections to other Subsystems | It captures and converts the plant’s low-level fluorescence emissions into a signal for further processing. Captured data is then handled by the Processing and Compression Subsystem and transmitted over the network for cloud storage. 
 Other components | Planar diffuser, [filter to isolate fluorescence signal from ambient light](https://www.chroma.com/products/parts/at690-50m)
 
+A more in depth diagram showing the arrangement and communication between components is shown below:
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/7268f2e9-82b6-4b26-9482-e429f67fd1e3)
 
 ## 1. OpenMV H7
