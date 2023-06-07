@@ -44,15 +44,6 @@ Problems:
 
 * Any test with greater than 100mA power lead to smoke/melted solder -> use Aluminum PCBs
 
-Second iteration 3 LED ring:
-...
-
-![image](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/352b606c-b497-42bf-91c6-15b051b026c6)
-
-![image](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/e9aac3bd-413f-41ba-ad12-1cf7efa53bd0)
-![image](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/47681d6b-d13d-47bd-977d-fd3bc9f5dd6f)
-
-
 
 ## 3. LED Driver and Cam Trigger
 Schematic:
