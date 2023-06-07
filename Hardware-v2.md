@@ -44,6 +44,7 @@ Link to the folder with the file: [here](https://livemanchesterac-my.sharepoint.
 | Battery | ... | [Datasheet](https://docs.rs-online.com/c5ff/A700000008754101.pdf)
 
 ### PCBs
+#### Motherboard PCB
 ![Screenshot 2023-06-06 164258](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/dee2afc3-a076-4f1e-adae-365266357967)
 
 Link to the folder with the files: [here](https://livemanchesterac-my.sharepoint.com/:f:/g/personal/bruce_grieve_manchester_ac_uk/Er5J8AdlhN1OjsD6wZZKbZoBtvr_jvU5hIdf-4NMG4jSpw?e=4DMeh2)
@@ -57,6 +58,7 @@ Link to the folder with the files: [here](https://livemanchesterac-my.sharepoint
 | ESP32 | mesh network capabilities & interface with WAP (wireless access point)| [Datasheet](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-huzzah32-esp32-feather.pdf)
 
 ### PCBs
+#### Gateway PCB
 ![Screenshot 2023-06-06 164625](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/7252e3bd-0611-4932-bbe3-6c9e9ffc6a8a)
 
 Link to the folder with the files: [here](https://livemanchesterac-my.sharepoint.com/:f:/g/personal/bruce_grieve_manchester_ac_uk/EpBa4yYBcw9CgyU6qX11aogBjnMdwT3OcohyBjjSJQGl8Q?e=I2frU0)
