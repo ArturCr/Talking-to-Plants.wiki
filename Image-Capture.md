@@ -14,6 +14,8 @@ Hardware used | [OpenMV H7](https://openmv.io/products/openmv-cam-h7) ([STM32H7]
 Connections to other Subsystems | It captures and converts the plant’s low-level fluorescence emissions into a signal for further processing. Captured data is then handled by the Processing and Compression Subsystem and transmitted over the network for cloud storage. 
 Other components | Planar diffuser, [filter to isolate fluorescence signal from ambient light](https://www.chroma.com/products/parts/at690-50m)
 
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/7268f2e9-82b6-4b26-9482-e429f67fd1e3)
+
 ## 1. OpenMV H7
 ### Hardware
 This camera is responsible for capturing snapshots of the state of the leaf and controls the light pattern by varying voltage for the LED Driver. It gets images from the camera, transforms them for easy storage and transmission.
@@ -40,10 +42,9 @@ A picture of the LED PCB is below:
 Problems:
 * Inconsistent distances between LEDS during tests with multiple initial design PCBS (images below) -> addressed by multi-LED designs with Simulation optimisation for even lighting.
 
-![image](https://user-images.githubusercontent.com/114815988/204572954-8ae50c9c-0930-452e-bb9e-442532d7da68.png) ![image](https://user-images.githubusercontent.com/114815988/204572331-178182d1-355f-426e-9adb-9b2f52a8e14a.png)
-
 * Any test with greater than 100mA power lead to smoke/melted solder -> use Aluminum PCBs
 
+A guide for running the simulations can be found here {reference}.
 
 ## 3. LED Driver and Cam Trigger
 Schematic:
@@ -55,6 +56,3 @@ Schematic:
 ![LED_DRIVER_3D_model](https://user-images.githubusercontent.com/35133970/216779943-ce47960d-8723-4cdd-b1fc-1e55477a927b.PNG)
 
 
-## 4. Spresence
-Moving files to the Spresence board will be done over SPI and will be initiated by the Spresence
-{Wiring diagram}
