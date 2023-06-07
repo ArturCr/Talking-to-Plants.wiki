@@ -37,20 +37,11 @@ A picture of the LED PCB is below:
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/55638247/1f8167b6-389e-4c76-b14a-b762cd7c67cb)
 
-
-First PCB made for test:
-
-Schematic:
-
-![image](https://user-images.githubusercontent.com/114815988/204572331-178182d1-355f-426e-9adb-9b2f52a8e14a.png)
-
-3D view:
-
-![image](https://user-images.githubusercontent.com/114815988/204572954-8ae50c9c-0930-452e-bb9e-442532d7da68.png)
-
-
 Problems:
 * Inconsistent distances between LEDS during tests with multiple PCBS -> addressed by multi-LED designs with Simulation optimisation for even lighting {Link to lighting tests missing}
+
+![image](https://user-images.githubusercontent.com/114815988/204572954-8ae50c9c-0930-452e-bb9e-442532d7da68.png) ![image](https://user-images.githubusercontent.com/114815988/204572331-178182d1-355f-426e-9adb-9b2f52a8e14a.png)
+
 * Any test with greater than 100mA of power lead to smoke/melted solder -> use Aluminum PCBs
 
 Second iteration 3 LED ring:
