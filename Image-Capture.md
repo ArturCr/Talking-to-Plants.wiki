@@ -40,6 +40,15 @@ During the first clock cycles, the sinusoidal pattern used to oscillate the LEDs
 
 {code snippet}
 
+The LED Driver receives the control signals from an external 12 bit-DAC found on the camera module, beginning the oscillations of LEDs - for at least three complete cycles - after which the device starts the image capture process.
+
+{code snippet}
+
+CPU prioritises the capturing of images at regular intervals, followed by their subsequent labelling and SD storage. The device can store data on the SD card until the network connection or power is restored. 
+
+Once the capture process is over, data is passed on to the Processing and Compression Subsystem which segments the images in batches.
+
+{code snippet}
 
 ## 2. LED Lights
 [The LEDs](https://www.mouser.co.uk/datasheet/2/445/150283DS73103-1838914.pdf) have high brightness and emit blue light at 450 nm.
