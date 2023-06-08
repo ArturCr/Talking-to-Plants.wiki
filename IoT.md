@@ -42,3 +42,6 @@ Tested to be able to do 43 kB/s with packet sizes of 6kB
 ![Picture 4](https://github.com/ArturCr/Talking-to-Plants/assets/60289997/da12ea29-7899-4642-9dbc-bc66f6f73e62)
 
 ### Distance Coverage
+![packetdrop](https://github.com/ArturCr/Talking-to-Plants/assets/60289997/5c5c514f-8f74-463f-bf58-35ef00fd60c5)
+
+Tested to have a maximum range of 20m to achieve a stable connection with a packet drop rate of 6%.
