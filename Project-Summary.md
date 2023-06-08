@@ -23,7 +23,7 @@ Technical Work:
 
 > [IoT](https://github.com/ArturCr/Talking-to-Plants/wiki/IoT)<br/>
 > > [Software](https://github.com/ArturCr/Talking-to-Plants/wiki/IoT#software-choices) <br/>
-> > [Testing] <br/>
+> > [Testing](https://github.com/ArturCr/Talking-to-Plants/wiki/IoT#testing) <br/>
 
 > [Gateway](https://github.com/ArturCr/Talking-to-Plants/wiki/Gateway) <br/>
 > > [Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#gateway-wi-fi) <br/>
