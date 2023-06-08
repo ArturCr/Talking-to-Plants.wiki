@@ -85,6 +85,21 @@ The key tables are as follows:
 
 **RunFrequency** stores the user entries from the [Schedule Data Capture](https://github.com/ArturCr/Talking-to-Plants/wiki/Website#schedule-data-capture) page, including the 3 time periods (named Frequency1,Frequency2,Frequency3 due to old applications using frequency values instead), an auto-incremented ID to allow the user to delete specific rows from the table, NumImage to store the number of images taken per time period and Time, storing the date-time stamp requested by the user.
 
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/491a969c-5b38-4b88-b6ca-a91db3c24705)
+
+**users** stores the registered username/E-mail and corresponding password required to pass the initial log-in.
+
+Finally, **WebsiteTest2** contains all captured leaf data
+
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/c93891e8-a1ab-464c-8ff1-e63bfde33872)
+
+This includes node number (using the previous **NodeIDConversion** look-up table), DateTime, Frequency (**again representing the updated measure of time period and not direct frequency**), RunNumber (a redundant column) and ImageNumber, which shows which image is being transmitted for a given time-period run. Images are stored as BLOB files, which are output on the [Gallery](https://github.com/ArturCr/Talking-to-Plants/wiki/Website#gallery) using the php commands:
+
+`$hexencodedimg = base64_encode(pack("H*", $row['Image']))` <br><br>
+`<img src="data:image/jpeg;base64,<?php echo $hexencodedimg ?>" />`
+
+
+
 
 
 
