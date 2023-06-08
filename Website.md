@@ -25,7 +25,7 @@ Firstly, there is a landing page explaining motivations of project. Following th
 -[Dashboard](https://github.com/ArturCr/Talking-to-Plants/wiki/Website#dashboard) <br>
 -[View Team](https://github.com/ArturCr/Talking-to-Plants/wiki/Website#view-team) <br>
 -[Schedule Data Capture](https://github.com/ArturCr/Talking-to-Plants/wiki/Website#schedule-data-capture) <br>
--[Gallery] (https://github.com/ArturCr/Talking-to-Plants/wiki/Website#gallery)<br>
+-[Gallery](https://github.com/ArturCr/Talking-to-Plants/wiki/Website#gallery)<br>
 
 #### Dashboard
 Here, the user is given an overview of key image capture statistics. The key statistics shown include the number of planned transmissions for the day, (headers to be sent from the website to the IoT network), number of completed transmissions, and total number of leaf images stored in the gallery/ SQL database. As well as this, there is a location-based weather widget, showing the pollutant density and air quality, as well as weather forecasts for the week. Finally, there is a carousel showing the last 5 captured images stored in the database, with date-stamps.
