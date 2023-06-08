@@ -4,7 +4,8 @@ The system is designed to work over the LTE-M network protocol, utilising Sony's
 
 However, the Sony Spresense has been substituted  with an ESP32 module to form connection via Wi-Fi. While Wi-Fi can not be assumed to work over the plantation environment, it has been utilised to to development issues.
 
-<img width="643" alt="image" src="https://github.com/ArturCr/Talking-to-Plants/assets/60289997/a3b33f47-cc87-46d0-be8c-d8556891ace6">
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/dcb9e021-fbce-495d-a784-44d62c137b2a)
+
 
 
 ## Software
