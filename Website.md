@@ -1,8 +1,5 @@
 # A. Image Processing and Compression
 
-The location of this subsystem within the overall system is shown here:
-[image showing just cloud blue]
-
 Subsystem   Related | Summary
 -- | --
 [Objectives](https://github.com/ArturCr/Talking-to-Plants/wiki) achieved/supported |  7 and 9
@@ -50,7 +47,7 @@ The user can access all stored leaf image captures, being able to filter results
 
 ## 2. Back-end
 
-PHP is used for all back-end processing. This is used in conjunction with mySQL, in order to retrieve database queries, and then to store these values as set variables to display on the front-end. For example, the dashboard uses 
+PHP is used for all back-end processing. This is used in conjunction with mySQL, in order to retrieve database queries, and then to store these values as set variables to display on the front-end. For example, the dashboard uses.
 
 `$count = $row['COUNT(*)'];` <br>
 `$count_planned = $row['COUNT(*)']` <br>
@@ -59,7 +56,7 @@ PHP is used for all back-end processing. This is used in conjunction with mySQL,
 For the respective queries generated for total database images, planned runs on the given day, and completed runs on this day.
 
 
-The image carousel containing the 5 most recent images uses
+The image carousel containing the 5 most recent images uses:
 
 `SELECT * FROM `WebsiteTest2` ORDER BY DateTime DESC LIMIT 5`
 
@@ -79,7 +76,7 @@ The following tables are present within the **icpkjhat_NodeImages** MySQL databa
 
 The key tables are as follows:
 
-**InputBuffer** stores incoming image strings, to be later combined by the **Concatenation.php** script present in the public_html directry. 
+**InputBuffer** stores incoming image strings, to be later combined by the **Concatenation.php** script present in the public_html directory. 
 
 **NodeIDConversion** Converts incoming ESP's mac addresses to simplified 'Node Numbers', on a first-come first-served basis; it acts as a look-up table where, if a new mac address is entered, the table increments node number by 1 to account for the new device.
 
