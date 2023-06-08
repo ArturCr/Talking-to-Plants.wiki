@@ -34,7 +34,7 @@ Here, the user is given an overview of key image capture statistics. The key sta
 
 
 #### View Team
-This just shows the team, and their images and E-mails.
+This simply shows the team, and their images and E-mails.
 
 #### Schedule Data Capture
 Using a slider, 3 drop-down buttons, an interactive date-time calendar, and submission button, the user can submit the next header to be sent for future image transmissions. The slider allows the user to enter the number of images to capture, per time period. The 3 drop-down buttons allow the selection of these 3 time periods, between 1 and 10 seconds. The calendar allows for the selection of the date and time of the next run. This date-time is converted to a time difference for which the micro-controller will sleep, until its image run. On a separate tab, the pre-existing schedules are shown, and scheduled runs that have passed are highlighted in purple. 
@@ -89,7 +89,7 @@ The key tables are as follows:
 
 **users** stores the registered username/E-mail and corresponding password required to pass the initial log-in.
 
-Finally, **WebsiteTest2** contains all captured leaf data
+Finally, **WebsiteTest2** contains all captured leaf data:
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/c93891e8-a1ab-464c-8ff1-e63bfde33872)
 
