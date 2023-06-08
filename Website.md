@@ -49,3 +49,9 @@ The user can access all stored leaf image captures, being able to filter results
 
 
 ## 2. Back-end
+
+PHP is used for all back-end processing. This is used in conjunction with mySQL, in order to retrieve database queries, and then to store these values as set variables to display on the front-end. For example, the dashboard uses 
+
+`mySQL COUNT()`
+
+
