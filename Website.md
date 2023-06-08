@@ -23,12 +23,12 @@ The free bootstrap admin template provides various input and page designs, that 
 Firstly, there is a landing page explaining motivations of project. Following this, a log-in page is used to encrypt sensitive leaf image data. Past this, there are 4 separate pages:
 
 -[Dashboard](https://github.com/ArturCr/Talking-to-Plants/wiki/Website#dashboard) <br>
--View Team <br>
--Schedule Data Capture <br>
--Gallery <br>
+-[View Team](https://github.com/ArturCr/Talking-to-Plants/wiki/Website#view-team) <br>
+-[Schedule Data Capture](https://github.com/ArturCr/Talking-to-Plants/wiki/Website#schedule-data-capture) <br>
+-[Gallery] (https://github.com/ArturCr/Talking-to-Plants/wiki/Website#gallery)<br>
 
 #### Dashboard
-Here, the user is given an overview of key image capture statistics. The key statistics shown include the number of planned transmissions for the day, (headers to be sent from the website to the IoT network), number of completed transmissions, and total number of leaf images stored in the gallery/ SQL database. As well as this, there is a location-based weather widget, showing the pollutant density and air quality, as well as weather forecasts for the week. Finally, there is a carousel showing the last 5 captured images stored in the database 
+Here, the user is given an overview of key image capture statistics. The key statistics shown include the number of planned transmissions for the day, (headers to be sent from the website to the IoT network), number of completed transmissions, and total number of leaf images stored in the gallery/ SQL database. As well as this, there is a location-based weather widget, showing the pollutant density and air quality, as well as weather forecasts for the week. Finally, there is a carousel showing the last 5 captured images stored in the database, with date-stamps.
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/8952eaa4-dc8f-4bf0-b164-5586e7b0eada)
 
@@ -43,7 +43,7 @@ Using a slider, 3 drop-down buttons, an interactive date-time calendar, and subm
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/e7a70d6c-2701-4ba7-bd2b-d32f2ddf8f72)
 
 #### Gallery
-The user can access all stored leaf image captures, being able to filter results by minimum and maximum time periods, node number, and date. The results table can also be copied, exported to CSV and Excel. It should be noted that the image string is exported here, not the image itself; the user must run these base64 strings through a further program to re-obtain the images.
+The user can access all stored leaf image captures, being able to filter results by minimum and maximum time periods, node number, and date. The results table can also be copied, exported to CSV and Excel. It should be noted that the image string is exported here, not the image itself; the user must run these base64 strings through a further program to re-obtain the images. Further processing can then be completed, to obtain data such as false-coloured images and fluorescence graphs
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/e256e9ee-39aa-406c-911b-6603d333f95f)
 
