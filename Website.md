@@ -2,6 +2,7 @@
 
 Subsystem   Related | Summary
 -- | --
+[Aims](https://github.com/ArturCr/Talking-to-Plants/wiki) achieved/supported |  3
 [Objectives](https://github.com/ArturCr/Talking-to-Plants/wiki) achieved/supported |  7 and 9
 Software-based or Hardware-based |  Software
 Programming   Languages | HTML, PHP, JavaScript, CSS
