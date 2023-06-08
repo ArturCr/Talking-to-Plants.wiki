@@ -21,8 +21,8 @@ Technical Work:
 > [Motherboard & Power Management](https://github.com/ArturCr/Talking-to-Plants/wiki/Motherboard-&-Power-Management) <br/>
 > > [Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#motherboard--power) <br/>
 
-> [IoT](https://github.com/ArturCr/Talking-to-Plants/wiki/IoT) (not finished)<br/>
-> > [Software] <br/>
+> [IoT](https://github.com/ArturCr/Talking-to-Plants/wiki/IoT)<br/>
+> > [Software](https://github.com/ArturCr/Talking-to-Plants/wiki/IoT#software-choices) <br/>
 > > [Testing] <br/>
 
 > [Gateway](https://github.com/ArturCr/Talking-to-Plants/wiki/Gateway) <br/>
