@@ -54,4 +54,8 @@ PHP is used for all back-end processing. This is used in conjunction with mySQL,
 
 `mySQL COUNT()`
 
+To retrieve the planned transmissions for the day, the completed transmissions for the day, and the number of leaf images stored. 
+
+In the 
+
 
