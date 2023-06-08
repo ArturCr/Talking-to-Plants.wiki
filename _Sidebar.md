@@ -14,12 +14,7 @@
 ***
 
 
-### Subsystems V1:
-
-> * [Proposed System Architecture v1](https://github.com/ArturCr/Talking-to-Plants/wiki/Proposed-System-Architecture-V1)
 ### Others:
-
-
 > * [PCB Design](https://github.com/ArturCr/Talking-to-Plants/wiki/PCB-Design)
 > * [Software Flowcharts](https://github.com/ArturCr/Talking-to-Plants/wiki/Software-Flowcharts)
 
