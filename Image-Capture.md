@@ -87,14 +87,27 @@ A later version of this PCB can be found under hardware [here](https://github.co
 * The tested configurations and their arbitrary values were detailed in Zemax OpticStudio.
 * Peak Illuminance (lumens/m²) and Total Power (lumens) were recorded. Peak Illuminance measured the incident light flux density on a surface per unit area. Total Power focused on the quantity of photosynthetic photons impacting the leaf area.
 
-
-
 Number of sources | 1, 3 and 4 LEDs
 -- | --
 Size of detector | 40 x 40 mm
 Distance from detector (no   tilt) | 5 to 50 mm in 5 mm increments
 Diameters tested for 3 and 4   LEDs | 20 mm, 25 mm and 30 mm
 
+`working distance=focal length×((size of inspected object)/(sensor size)+1)` (1)
+
+* Based on simulations, a configuration of three LEDs with a 25 mm diameter was deemed suitable for the intended application.
+* The chosen configuration met the photon flux density (PPFD) requirement of at least 45 µmol/m2/s under laboratory conditions.
+* The light was delivered uniformly with the fewest possible LEDs used until a certain threshold (approximately 25 mm from the camera lens) to accommodate power and cost considerations.
+* Additional data was required using light-meter equipment and implementing the LED arrangement.
+* The GL Spectis 1.0 Touch, a spectral analysis device, was used to perform precise measurements of illumination in Lux and other crucial parameters.
+* The device's accuracy was ensured by its cosine corrector for Lux measurements, which equalized radiation flux regardless of the angle of entry, and its dark current compensation for more accurate measurements.
+* Three distinct setups were considered to evaluate light quality for the Image Capture Subsystem: line-arrangement of LEDs with diffuser, circular-arrangement of LEDs with and without diffuser.
+* The distance between the LEDs and the leaf was varied from 5 to 35 mm in 5 mm increments.
+* The camera's working distance of 50 mm was determined based on the focal length and sensor format of the OpenMV H7 Global Shutter Camera.
+* The GL Spectis 1.0 Touch was positioned on a level surface to record illumination level in Lux and photosynthetic PPFD value in µmol/m2/s.
+* The spectral power distribution of the LEDs was assessed, considering wavelength shift due to operational parameters.
+* The measured peak reading of 450.19 nm was considered acceptable within tolerances.
+* The values of the measurands were plotted against the distance from the lens.
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/e9222c12-4157-4117-a936-b78208fd2fc5)
 
