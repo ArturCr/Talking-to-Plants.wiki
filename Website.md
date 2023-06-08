@@ -77,8 +77,13 @@ The following tables are present within the **icpkjhat_NodeImages** MySQL databa
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/08013f0f-c168-410f-a005-a7939f623c6c)
 
+The key tables are as follows:
 
+**InputBuffer** stores incoming image strings, to be later combined by the **Concatenation.php** script present in the public_html directry. 
 
+**NodeIDConversion** Converts incoming ESP's mac addresses to simplified 'Node Numbers', on a first-come first-served basis; it acts as a look-up table where, if a new mac address is entered, the table increments node number by 1 to account for the new device.
+
+**RunFrequency** stores the user entries from the [Schedule Data Capture](https://github.com/ArturCr/Talking-to-Plants/wiki/Website#schedule-data-capture) page, including the 3 time periods (named Frequency1,Frequency2,Frequency3 due to old applications using frequency values instead), an auto-incremented ID to allow the user to delete specific rows from the table, NumImage to store the number of images taken per time period and Time, storing the date-time stamp requested by the user.
 
 
 
