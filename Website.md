@@ -52,10 +52,19 @@ The user can access all stored leaf image captures, being able to filter results
 
 PHP is used for all back-end processing. This is used in conjunction with mySQL, in order to retrieve database queries, and then to store these values as set variables to display on the front-end. For example, the dashboard uses 
 
-`mySQL COUNT()`
+`$count = $row['COUNT(*)'];`
+`$count_planned = $row['COUNT(*)']`
+`$count_completed = $row['COUNT(*)']`
 
-To retrieve the planned transmissions for the day, the completed transmissions for the day, and the number of leaf images stored. 
+For the respective queries generated for total database images, planned runs on the given day, and completed runs on this day.
 
-In the 
+
+The image carousel containing the 5 most recent images uses
+
+`SELECT * FROM `WebsiteTest2` ORDER BY DateTime DESC LIMIT 5`
+
+As the stored php string, to be sent to the initial connection to the database **icpkjhat_NodeImages**
+
+
 
 
