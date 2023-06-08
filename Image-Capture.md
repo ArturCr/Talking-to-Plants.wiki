@@ -75,6 +75,27 @@ A later version of this PCB can be found under hardware [here](https://github.co
 
 ## Testing
 ### LED Characterisation Tests
+
+* Initial tests employed an oscilloscope to provide a sinusoidal signal to the LED.
+* Variation in light intensity over time was observed but not quantitatively measured in this phase.
+* Subsequent tests utilized Zemax OpticStudio software to simulate various LED configurations.
+* The goal was to evaluate the configurations' ability to provide uniform illumination and trigger fluorescence on the leaf's surface.
+* Configurations with proper uniformity and sufficient light levels were sought.
+* Simulations utilized the LED ray file provided by the manufacturer, eliminating the need to model internal components.
+* The ray file, along with a spectrum file, allowed for efficient computation of light distribution on the detector.
+* An empirical model based on a Gaussian function with a peak at 450 nm and a 20 nm width was used to describe the LED's monochromatic spectrum.
+* The tested configurations and their arbitrary values were detailed in Zemax OpticStudio.
+* Peak Illuminance (lumens/m²) and Total Power (lumens) were recorded. Peak Illuminance measured the incident light flux density on a surface per unit area. Total Power focused on the quantity of photosynthetic photons impacting the leaf area.
+
+
+
+Number of sources | 1, 3 and 4 LEDs
+-- | --
+Size of detector | 40 x 40 mm
+Distance from detector (no   tilt) | 5 to 50 mm in 5 mm increments
+Diameters tested for 3 and 4   LEDs | 20 mm, 25 mm and 30 mm
+
+
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/e9222c12-4157-4117-a936-b78208fd2fc5)
 
 LEDs Zemax OpticStudio simulations - Total Power
@@ -95,3 +116,9 @@ Tracking the brightest pixel against time
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/69b66571-480f-4723-817c-ff41e0171aae)
 
 Hotspot tests with (left) and without diffuser (right)
+
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/a894a3d0-ea27-4f1f-8d3f-839023d20bfd)
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/02e049da-1c53-41a9-98da-174001197d2a)
+
+
+Histograms of system with (left) and without diffuser (right)
