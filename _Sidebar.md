@@ -4,7 +4,6 @@
 
 ### Work in Progress
 > * [Hardware-v2](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2)
-> * [Code-v2](https://github.com/ArturCr/Talking-to-Plants/wiki/Code-v2)
 > * [A. Image Capture](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture)
 > * [B. Processing and Compression](https://github.com/ArturCr/Talking-to-Plants/wiki/Processing-and-Compression)
 > * [C. IoT](https://github.com/ArturCr/Talking-to-Plants/wiki/IoT)
