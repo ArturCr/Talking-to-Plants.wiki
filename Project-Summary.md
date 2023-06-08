@@ -36,8 +36,6 @@ Technical Work:
 
 > [Miscellaneous Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#miscellaneous-items) <br/>
 
-> [Overall System Testing] <br/>
-
 [State of the project after 1 year of development (2023)](https://github.com/ArturCr/Talking-to-Plants/wiki/State-of-the-project-after-1-year-of-development-(2023))
 > [Aims and Objectives completed so far](https://github.com/ArturCr/Talking-to-Plants/wiki/State-of-the-project-after-1-year-of-development-(2023)#aims-and-objectives-completed-so-far) <br/>
 > [System Capabilities](https://github.com/ArturCr/Talking-to-Plants/wiki/State-of-the-project-after-1-year-of-development-(2023)#system-capabilities) <br/>
