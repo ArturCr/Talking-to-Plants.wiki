@@ -52,8 +52,8 @@ The user can access all stored leaf image captures, being able to filter results
 
 PHP is used for all back-end processing. This is used in conjunction with mySQL, in order to retrieve database queries, and then to store these values as set variables to display on the front-end. For example, the dashboard uses 
 
-`$count = $row['COUNT(*)'];`
-`$count_planned = $row['COUNT(*)']`
+`$count = $row['COUNT(*)'];` <br>
+`$count_planned = $row['COUNT(*)']` <br>
 `$count_completed = $row['COUNT(*)']`
 
 For the respective queries generated for total database images, planned runs on the given day, and completed runs on this day.
