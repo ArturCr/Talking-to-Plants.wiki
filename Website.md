@@ -63,7 +63,27 @@ The image carousel containing the 5 most recent images uses
 
 `SELECT * FROM `WebsiteTest2` ORDER BY DateTime DESC LIMIT 5`
 
-As the stored php string, to be sent to the initial connection to the database **icpkjhat_NodeImages**
+As the stored php string, to be sent to the initial connection to the database **icpkjhat_NodeImages**.
+
+The Gallery also predominantly uses the `SELECT * FROM ... WHERE ...` command, with respect to the custom queries that the user has entered on the front-end, using the node number dropdown, calendar, and time period slider. 
+
+The Schedule Data Capture page stores the user's custom-generated query as a string, and utilises the command:
+
+`INSERT INTO ('a','b','c','d') ... VALUES ($a,$b,$c,$d)`
+
+To store the scheduled run in the **RunFrequency** table of **icpkjhat_NodeImages**.
+
+The following tables are present within the **icpkjhat_NodeImages** MySQL database:
+
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/08013f0f-c168-410f-a005-a7939f623c6c)
+
+
+
+
+
+
+
+
 
 
 
