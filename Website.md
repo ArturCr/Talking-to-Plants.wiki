@@ -41,7 +41,7 @@ Using a slider, 3 drop-down buttons, an interactive date-time calendar, and subm
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/e7a70d6c-2701-4ba7-bd2b-d32f2ddf8f72)
 
 #### Gallery
-The user can access all stored leaf image captures, being able to filter results by minimum and maximum time periods, node number, and date. The results table can also be copied, exported to CSV and Excel. It should be noted that the image string is exported here, not the image itself; the user must run these base64 strings through a further program to re-obtain the images. Further processing can then be completed, to obtain data such as false-coloured images and fluorescence graphs
+The user can access all stored leaf image captures, being able to filter results by minimum and maximum time periods, node number, and date. The results table can also be copied, exported to CSV and Excel. It should be noted that the image string is exported here, not the image itself; the user must run these base64 strings through a further program to re-obtain the images. Further processing can then be completed, to obtain data such as false-coloured images and fluorescence graphs.
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/e256e9ee-39aa-406c-911b-6603d333f95f)
 
