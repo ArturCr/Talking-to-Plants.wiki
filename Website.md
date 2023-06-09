@@ -5,7 +5,7 @@ Subsystem   Related | Summary
 [Aims](https://github.com/ArturCr/Talking-to-Plants/wiki) achieved/supported |  3
 [Objectives](https://github.com/ArturCr/Talking-to-Plants/wiki) achieved/supported |  7 and 9
 Software-based or Hardware-based |  Software
-Programming   Languages | HTML, PHP, JavaScript, CSS
+Programming   Languages | [HTML](https://www.w3schools.com/TAGS/default.asp), [PHP](https://www.php.net/manual/en/), [JavaScript](https://devdocs.io/javascript/), [CSS](https://devdocs.io/css/), [SQL](https://docs.oracle.com/en-us/iaas/mysql-database/doc/getting-started.html)
 Code References | [Reference]
 Framework| Bootstrap 5, jQuery
 Hardware used | 
