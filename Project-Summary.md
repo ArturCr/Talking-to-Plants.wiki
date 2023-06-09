@@ -13,7 +13,7 @@ Technical Work:
 > [Image Capture](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture) <br/>
 > > [Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#image-capture) <br/>
 > > [Software](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture#software) <br/>
-> > [Testing](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture#testing) (not finished)<br/>
+> > [Testing](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture#testing)<br/>
 
 > [Processing and Compression](https://github.com/ArturCr/Talking-to-Plants/wiki/Processing-and-Compression) <br/>
 > > [Software](https://github.com/ArturCr/Talking-to-Plants/wiki/Processing-and-Compression#software) <br/>
@@ -32,7 +32,6 @@ Technical Work:
 
 > [Website](https://github.com/ArturCr/Talking-to-Plants/wiki/Website) <br/>
 > > [Software](https://github.com/ArturCr/Talking-to-Plants/wiki/Website#software) <br/>
-> > [Testing] (backend and testing not finished)<br/>
 
 > [Miscellaneous Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#miscellaneous-items) <br/>
 
