@@ -19,10 +19,12 @@ Connections to other Subsystems |Either receives data from, or sends headers to,
 
 [StableHost](https://www.stablehost.com/) provided a 99.9% guaranteed uptime, unlimited bandwidth and storage, and daily back-ups. The integrated control panel allows for the integration of mySQL databases with website code, contained within a public_html folder in the **File Manager**. The databases are created using **MySQL Databases** and can be edited through **phpMyAdmin**.
 
+
+
 ## 2. Front-end
 ### [AdminLTE Modular Design](https://adminlte.io/)
 
-The free bootstrap admin template provides various input and page designs, that have been used for this website. This inlcudes designs for sliders, drop-downs, buttons, and calendars, all used for query modification used within tables.
+The free bootstrap admin template provides various input and page designs, that have been used for this website. This includes designs for sliders, drop-downs, buttons, and calendars, all used for query modification used within tables.
 
 Firstly, there is a landing page explaining motivations of project. Following this, a log-in page is used to encrypt sensitive leaf image data. Past this, there are 4 separate pages:
 
