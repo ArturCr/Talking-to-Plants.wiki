@@ -1,5 +1,5 @@
 ## Picture
-{...}
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/46651067/492f0675-e5b9-4f37-ada9-4518690ac6c9)
 
 ## Final Cad (exploded)
 {...}
