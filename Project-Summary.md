@@ -20,6 +20,7 @@ Technical Work:
 
 > [Motherboard & Power Management](https://github.com/ArturCr/Talking-to-Plants/wiki/Motherboard-&-Power-Management) <br/>
 > > [Power Management](https://github.com/ArturCr/Talking-to-Plants/wiki/Motherboard-&-Power-Management#power-management) <br/>
+> > [Motherboard & Base Box](https://github.com/ArturCr/Talking-to-Plants/wiki/Motherboard-&-Power-Management#motherboard) <br/>
 > > [Hardware](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2#motherboard--power) <br/>
 
 > [IoT](https://github.com/ArturCr/Talking-to-Plants/wiki/IoT)<br/>
