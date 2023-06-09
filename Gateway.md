@@ -2,7 +2,7 @@ The gateway forms the connection between the website and the IoT subsystem. The 
 
 The system is designed to work over the LTE-M network protocol, utilising Sony's LTE Extension board. Challanges optaining SIM-cards from Sony's trusted operating through the Uni resulted in using a 1nce SIM-card, it is able to connect to the server.
 
-However, the Sony Spresense has been substituted  with an ESP32 module to form connection via Wi-Fi. While Wi-Fi can not be assumed to work over the plantation environment, it has been utilised to to development issues.
+However, the Sony Spresense has been substituted  with an ESP32 module to form connection via Wi-Fi. While Wi-Fi can not be assumed to work over the plantation environment, it has been utilised due to development issues.
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/1b8f1940-4878-4773-84da-17e622fc8053)
 
