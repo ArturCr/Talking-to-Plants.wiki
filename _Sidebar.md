@@ -2,16 +2,8 @@
 * [Welcome Page](https://github.com/ArturCr/Talking-to-Plants/wiki)
 * [Project-Summary](https://github.com/ArturCr/Talking-to-Plants/wiki/Project-Summary)
 
-### Work in Progress
-> * [Hardware-v2](https://github.com/ArturCr/Talking-to-Plants/wiki/Hardware-v2)
-> * [A. Image Capture](https://github.com/ArturCr/Talking-to-Plants/wiki/Image-Capture)
-> * [B. Processing and Compression](https://github.com/ArturCr/Talking-to-Plants/wiki/Processing-and-Compression)
-> * [C. IoT](https://github.com/ArturCr/Talking-to-Plants/wiki/IoT)
-
 ***
-
 ***
-
 
 ### Others:
 > * [PCB Design](https://github.com/ArturCr/Talking-to-Plants/wiki/PCB-Design)
