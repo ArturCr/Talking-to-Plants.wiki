@@ -118,6 +118,14 @@ LEDs Zemax OpticStudio simulations - Total Power
 
 Light meter tests: Illumination level (left) and PPFD (right)
 
+* The experiments concluded that a linear combination of three LEDs with a diffuser did not provide sufficient luminance for the application, delivering less than 40 µmol/m2/s.
+* Edge-lit techniques were found to be more power-efficient than back-lit techniques but had lower brightness.
+* The experiments supported this claim, and the three-LED circular arrangement with a diffuser was chosen as the optimal configuration.
+* The values obtained from Zemax OpticStudio were significantly higher than those from the light meter experiments.
+* This difference was due to the simulations using the maximum allowed current of 150 mA for the LEDs, while the LED Driver was limited to under 50 mA due to thermal constraints affecting light levels.
+* Proper heat sinking could potentially enable the delivery of additional light, as discussed earlier.
+* While software simulations provide valuable insights, empirical tests were necessary to account for parameter differences.
+
 ### Fluorescence Detection Tests
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/5009ba7a-86a2-4235-bbb3-11d58fc26bd3)
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/35133970/d5ff4af3-b1b4-4d81-9925-f9bc469f8d67)
