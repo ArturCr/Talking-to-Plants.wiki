@@ -59,7 +59,7 @@ For the respective queries generated for total database images, planned runs on 
 
 The image carousel containing the 5 most recent images uses:
 
-`SELECT * FROM `WebsiteTest2` ORDER BY DateTime DESC LIMIT 5`
+`SELECT * FROM WebsiteTest2 ORDER BY DateTime DESC LIMIT 5`
 
 As the stored php string, to be sent to the initial connection to the database **icpkjhat_NodeImages**.
 
