@@ -22,3 +22,15 @@ States | Current Draw (mA) | Expected Run Time (hours) | Total Power Consumption
 -- | -- | -- | --
 Lighting On | 64 | 1 | 0.211
 Sleep Mode | 1 | 23 | 0.0759
+
+# Motherboard
+Part of the motherboard is the Sony Spresence, which due to it powerful hardware, it is capable of deploying machine learning model, and this later can be developed to make decisions based on the collected data.
+The other part of the motherboard is the ESP32, which is used to send the images over Wi-Fi, first through the rest of the nodes (if there are multiple) and then send them to the Gateway.
+The battery is connected to the motherboard and it power the system. The camera capture sub-system is powered through the ethernet cable connected to the LED driver and motherboard.
+The motherboard and battery are placed in the base box together.
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/24150652-2d7c-49dd-be0c-148b3e4109cb)
+
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/947b849e-3269-47bb-abc9-7451911e83a4)
+
+
+
