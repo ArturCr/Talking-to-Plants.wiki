@@ -2,7 +2,7 @@
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/46651067/492f0675-e5b9-4f37-ada9-4518690ac6c9)
 
 ## Final Cad (exploded)
-{...}
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/46651067/e0b1db84-7d1f-4d0b-8761-4fb7d14cbc8d)
 
 ## Aims and Objectives completed so far
 * The project shifted focus from delivering a product for farmers to developing a device for plant scientists to prove the viability of a networked SMFI approach.
