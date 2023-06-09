@@ -13,7 +13,13 @@ Connections to other Subsystems |Either receives data from, or sends headers to,
 
 # Software
 
-## 1. Front-end
+## 1. Hosting Used
+
+![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/5fb508e5-cd9c-457f-9d9e-05718f421687)
+
+[StableHost](https://www.stablehost.com/) provided a 99.9% guaranteed uptime, unlimited bandwidth and storage, and daily back-ups. The integrated control panel allows for the integration of mySQL databases with website code, contained within a public_html folder in the **File Manager**. The databases are created using **MySQL Databases** and can be edited through **phpMyAdmin**.
+
+## 2. Front-end
 ### [AdminLTE Modular Design](https://adminlte.io/)
 
 The free bootstrap admin template provides various input and page designs, that have been used for this website. This inlcudes designs for sliders, drop-downs, buttons, and calendars, all used for query modification used within tables.
@@ -46,7 +52,7 @@ The user can access all stored leaf image captures, being able to filter results
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/114823683/e256e9ee-39aa-406c-911b-6603d333f95f)
 
 
-## 2. Back-end
+## 3. Back-end
 
 PHP is used for all back-end processing. This is used in conjunction with mySQL, in order to retrieve database queries, and then to store these values as set variables to display on the front-end. For example, the dashboard uses.
 
