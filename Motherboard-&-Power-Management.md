@@ -31,7 +31,7 @@ The motherboard and battery are placed in the base box together.
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/24150652-2d7c-49dd-be0c-148b3e4109cb)
 
 ![image](https://github.com/ArturCr/Talking-to-Plants/assets/114815988/947b849e-3269-47bb-abc9-7451911e83a4)
-Link to the folder with the files: [here](https://livemanchesterac-my.sharepoint.com/:f:/g/personal/bruce_grieve_manchester_ac_uk/Er5J8AdlhN1OjsD6wZZKbZoBtvr_jvU5hIdf-4NMG4jSpw?e=4DMeh2)
+Link to the folder with the PCB files: [here](https://livemanchesterac-my.sharepoint.com/:f:/g/personal/bruce_grieve_manchester_ac_uk/Er5J8AdlhN1OjsD6wZZKbZoBtvr_jvU5hIdf-4NMG4jSpw?e=4DMeh2)
 
 
 
